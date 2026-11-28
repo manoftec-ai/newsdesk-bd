@@ -1,5 +1,7 @@
 ---
 title: "করাচিতে জিন্নাহর সমাধিতে শ্রদ্ধা জানালেন বাংলাদেশের স্পিকার"
+thumbnail: "/images/international-1693.webp"
+thumbnailAlt: "করাচিতে জিন্নাহর সমাধিতে শ্রদ্ধা জানালেন বাংলাদেশের স্পিকার — যাচাইডেস্ক"
 seoTitle: "করাচিতে জিন্নাহর সমাধিতে শ্রদ্ধা জানালেন বাংলাদেশের স্পিকার"
 excerpt: "Image ১৬: google news ের খবর পেতে গুগল নিউজ চ্যানেল ফলো করুন Image ১৭: Add as a preferred source on GoogleGoogle-এ পছন্দের সংবাদ উৎস হিসেবে যোগ করুন রবিবার থেকে রাজনৈতিক দলগুলোর সঙ"
 seoDescription: "Image ১৬: google news ের খবর পেতে গুগল নিউজ চ্যানেল ফলো করুন Image ১৭: Add as a preferred source on GoogleGoogle-এ পছন্দের সংবাদ উৎস হিসেবে যোগ করুন রবিবা…"
