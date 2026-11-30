@@ -1,10 +1,12 @@
 ---
 title: "যুক্তরাজ্যের স্টুডেন্ট ভিসায় নতুন শর্ত"
+thumbnail: "/images/international-2269.webp"
+thumbnailAlt: "যুক্তরাজ্যের স্টুডেন্ট ভিসায় নতুন শর্ত — ছবি: চ্যানেল আই"
 seoTitle: "যুক্তরাজ্যের স্টুডেন্ট ভিসায় নতুন শর্ত"
 excerpt: "এক মাসের খরচ বাংলাদেশি মুদ্রায় আনুমানিক ২ লাখ ৫৬ হাজার ৬৩২ টাকা ও ১ লাখ ৯৬ হাজার ৬৪২ টাকা। যুক্তরাজ্যের স্বরাষ্ট্র মন্ত্রণালয় ৩ সেপ্টেম্বর এইচসি ৫৮৪ নামের নথিতে নিয়মটি ঘোষণা করে"
 seoDescription: "এক মাসের খরচ বাংলাদেশি মুদ্রায় আনুমানিক ২ লাখ ৫৬ হাজার ৬৩২ টাকা ও ১ লাখ ৯৬ হাজার ৬৪২ টাকা। যুক্তরাজ্যের স্বরাষ্ট্র মন্ত্রণালয় ৩ সেপ্টেম্বর এইচসি ৫৮৪ নাম…"
 date: 2026-11-30T15:36:30.000Z
-publishedAt: 2026-11-30T16:57:54.012Z
+publishedAt: 2026-11-30T16:53:29.883Z
 developing: true
 category: "international"
 tags: ["education", "health"]
@@ -28,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-11-30T16:57:53.808Z"
+  evaluatedAt: "2026-11-30T16:53:29.658Z"
   clusterId: 2269
   claimIds:
     - 968043
@@ -43,7 +45,7 @@ publication:
   slug: "international-2269"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-11-30T16:57:53.808Z"
+  checkedAt: "2026-11-30T16:53:29.658Z"
   clusterId: 2269
   claimIds:
     - 968043
