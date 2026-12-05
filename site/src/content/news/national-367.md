@@ -1,10 +1,12 @@
 ---
 title: "রাষ্ট্রপতির সংলাপ প্রস্তাব কাদের জন্য?"
+thumbnail: "/images/national-367.webp"
+thumbnailAlt: "রাষ্ট্রপতির সংলাপ প্রস্তাব কাদের জন্য? — ছবি: চ্যানেল আই"
 seoTitle: "রাষ্ট্রপতির সংলাপ প্রস্তাব কাদের জন্য?"
 excerpt: "প্রধানমন্ত্রীর আগের বক্তব্যের পরিপ্রেক্ষিতে বিষয়টির রাজনৈতিক তাৎপর্য আরও বেড়েছে। শুক্রবার (৪ ডিসেম্বর) রাজধানীর ওসমানী স্মৃতি মিলনায়তনে জাতীয় বস্ত্র দিবসের অনুষ্ঠানে রাষ্ট্রপতি বিদ"
 seoDescription: "প্রধানমন্ত্রীর আগের বক্তব্যের পরিপ্রেক্ষিতে বিষয়টির রাজনৈতিক তাৎপর্য আরও বেড়েছে। শুক্রবার (৪ ডিসেম্বর) রাজধানীর ওসমানী স্মৃতি মিলনায়তনে জাতীয় বস্ত্র দিবসে…"
 date: 2026-12-05T06:47:02.000Z
-publishedAt: 2026-12-05T07:52:13.120Z
+publishedAt: 2026-12-05T07:48:11.595Z
 developing: true
 category: "national"
 tags: ["dhaka"]
@@ -28,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-05T07:52:12.909Z"
+  evaluatedAt: "2026-12-05T07:48:11.306Z"
   clusterId: 367
   claimIds:
     - 29875
@@ -43,7 +45,7 @@ publication:
   slug: "national-367"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-05T07:52:12.909Z"
+  checkedAt: "2026-12-05T07:48:11.306Z"
   clusterId: 367
   claimIds:
     - 29875

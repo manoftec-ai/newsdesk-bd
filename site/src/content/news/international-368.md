@@ -1,10 +1,12 @@
 ---
 title: "নিউইয়র্কে ১২ বছরের কিশোরের হামলায় চীনা শেফের মৃত্যু"
+thumbnail: "/images/international-368.webp"
+thumbnailAlt: "নিউইয়র্কে ১২ বছরের কিশোরের হামলায় চীনা শেফের মৃত্যু — ছবি: চ্যানেল আই"
 seoTitle: "নিউইয়র্কে ১২ বছরের কিশোরের হামলায় চীনা শেফের মৃত্যু"
 excerpt: "শনিবার (৫ ডিসেম্বর) নিউইয়র্ক পোস্টের বরাত দিয়ে ভারতীয় সংবাদমাধ্যম এনডিটিভি এ তথ্য জানিয়েছে। চীনে থাকা পরিবারের ভরণপোষণের জন্য নিউইয়র্কের একটি রেস্তোরাঁয় শেফ হিসেবে কাজ করতেন তিনি। "
 seoDescription: "শনিবার (৫ ডিসেম্বর) নিউইয়র্ক পোস্টের বরাত দিয়ে ভারতীয় সংবাদমাধ্যম এনডিটিভি এ তথ্য জানিয়েছে। চীনে থাকা পরিবারের ভরণপোষণের জন্য নিউইয়র্কের একটি রেস্তোরাঁয় শ…"
 date: 2026-12-05T06:41:19.000Z
-publishedAt: 2026-12-05T07:52:13.141Z
+publishedAt: 2026-12-05T07:48:11.623Z
 developing: true
 category: "international"
 tags: ["world"]
@@ -28,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-05T07:52:12.909Z"
+  evaluatedAt: "2026-12-05T07:48:11.306Z"
   clusterId: 368
   claimIds:
     - 29876
@@ -43,7 +45,7 @@ publication:
   slug: "international-368"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-05T07:52:12.909Z"
+  checkedAt: "2026-12-05T07:48:11.306Z"
   clusterId: 368
   claimIds:
     - 29876

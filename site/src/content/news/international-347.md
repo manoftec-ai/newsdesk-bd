@@ -1,10 +1,12 @@
 ---
 title: "উপকূলে অভিবাসীবাহী নৌকাডুবি, শিশুসহ নিহত ২৩"
+thumbnail: "/images/international-347.webp"
+thumbnailAlt: "উপকূলে অভিবাসীবাহী নৌকাডুবি, শিশুসহ নিহত ২৩ — যাচাইডেস্ক"
 seoTitle: "উপকূলে অভিবাসীবাহী নৌকাডুবি, শিশুসহ নিহত ২৩"
 excerpt: "সংস্থাটির তথ্যমতে, চলতি বছর মধ্য ভূমধ্যসাগরীয় রুটে অন্তত ১ হাজার ১৩৩ জন অভিবাসী মারা গেছেন বা নিখোঁজ হয়েছেন। ইউরোপে পৌঁছানোর আশায় সমুদ্রপথে যাত্রা করা হাজার হাজার আফ্রিকান অভিবাসীর"
 seoDescription: "সংস্থাটির তথ্যমতে, চলতি বছর মধ্য ভূমধ্যসাগরীয় রুটে অন্তত ১ হাজার ১৩৩ জন অভিবাসী মারা গেছেন বা নিখোঁজ হয়েছেন। ইউরোপে পৌঁছানোর আশায় সমুদ্রপথে যাত্রা করা হাজ…"
 date: 2026-12-05T04:32:23.000Z
-publishedAt: 2026-12-05T07:52:13.149Z
+publishedAt: 2026-12-05T07:48:11.632Z
 developing: false
 category: "international"
 tags: ["world"]
@@ -30,7 +32,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-05T07:52:12.909Z"
+  evaluatedAt: "2026-12-05T07:48:11.306Z"
   clusterId: 347
   claimIds:
     - 26820
@@ -48,7 +50,7 @@ publication:
   slug: "international-347"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-05T07:52:12.909Z"
+  checkedAt: "2026-12-05T07:48:11.306Z"
   clusterId: 347
   claimIds:
     - 26820
