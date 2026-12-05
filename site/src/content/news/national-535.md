@@ -4,7 +4,7 @@ seoTitle: "মোটরসাইকেল কিনলেই দুটি মা
 excerpt: "এ লক্ষ্যে মোটরসাইকেল, স্কুটার ও বৈদ্যুতিক দুই চাকার যানবাহনের হেলমেট উৎপাদন থেকে শুরু করে আমদানি, বাজারজাতকরণ, বিক্রি ও ব্যবহার পর্যন্ত প্রতিটি পর্যায়ে নিয়ন্ত্রণ প্রতিষ্ঠার জন্য এক"
 seoDescription: "এ লক্ষ্যে মোটরসাইকেল, স্কুটার ও বৈদ্যুতিক দুই চাকার যানবাহনের হেলমেট উৎপাদন থেকে শুরু করে আমদানি, বাজারজাতকরণ, বিক্রি ও ব্যবহার পর্যন্ত প্রতিটি পর্যায়ে নি…"
 date: 2026-12-05T13:12:37.000Z
-publishedAt: 2026-12-05T23:25:53.258Z
+publishedAt: 2026-12-05T23:20:23.749Z
 developing: false
 category: "national"
 tags: ["dhaka"]
@@ -29,7 +29,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-05T23:25:52.934Z"
+  evaluatedAt: "2026-12-05T23:20:23.428Z"
   clusterId: 535
   claimIds:
     - 62465
@@ -47,7 +47,7 @@ publication:
   slug: "national-535"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-05T23:25:52.934Z"
+  checkedAt: "2026-12-05T23:20:23.428Z"
   clusterId: 535
   claimIds:
     - 62465

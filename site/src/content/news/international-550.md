@@ -4,7 +4,7 @@ seoTitle: "ইসরায়েলের অস্ত্রবাজার থে�
 excerpt: "অক্টোবরে গুরুত্বপূর্ণ নির্বাচনে জয় পাওয়া এই আন্দোলনের দাবি, নতুন সরকার গঠিত হলে ইসরায়েলের বাজারের জন্য অস্ত্র উৎপাদন এবং দেশটিতে অস্ত্র ও সামরিক সরঞ্জাম রপ্তানি বন্ধ করা হবে। গত সে"
 seoDescription: "অক্টোবরে গুরুত্বপূর্ণ নির্বাচনে জয় পাওয়া এই আন্দোলনের দাবি, নতুন সরকার গঠিত হলে ইসরায়েলের বাজারের জন্য অস্ত্র উৎপাদন এবং দেশটিতে অস্ত্র ও সামরিক সরঞ্জাম র…"
 date: 2026-12-05T21:57:17.000Z
-publishedAt: 2026-12-05T23:25:53.243Z
+publishedAt: 2026-12-05T23:20:23.735Z
 developing: true
 category: "international"
 tags: ["world"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-05T23:25:52.934Z"
+  evaluatedAt: "2026-12-05T23:20:23.428Z"
   clusterId: 550
   claimIds:
     - 66652
@@ -43,7 +43,7 @@ publication:
   slug: "international-550"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-05T23:25:52.934Z"
+  checkedAt: "2026-12-05T23:20:23.428Z"
   clusterId: 550
   claimIds:
     - 66652

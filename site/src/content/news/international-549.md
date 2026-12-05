@@ -4,7 +4,7 @@ seoTitle: "এনভিডিয়া-কাণ্ডে বড় বিপদে �
 excerpt: "গত বৃহস্পতিবার হুয়াং যখন মার্কিন কংগ্রেসে সাক্ষ্য দিচ্ছিলেন, তখন ৬৩ জনের অপরাধ ক্ষমা ও সাজা কমানোর আদেশে সই করেন ট্রাম্প। ২০১৯ সাল থেকে চলতি বছর পর্যন্ত যুক্তরাষ্ট্রের পারমাণবিক কর"
 seoDescription: "গত বৃহস্পতিবার হুয়াং যখন মার্কিন কংগ্রেসে সাক্ষ্য দিচ্ছিলেন, তখন ৬৩ জনের অপরাধ ক্ষমা ও সাজা কমানোর আদেশে সই করেন ট্রাম্প। ২০১৯ সাল থেকে চলতি বছর পর্যন্ত য…"
 date: 2026-12-05T22:01:00.000Z
-publishedAt: 2026-12-05T23:25:53.215Z
+publishedAt: 2026-12-05T23:20:23.708Z
 developing: true
 category: "international"
 tags: ["world"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-05T23:25:52.934Z"
+  evaluatedAt: "2026-12-05T23:20:23.428Z"
   clusterId: 549
   claimIds:
     - 66651
@@ -43,7 +43,7 @@ publication:
   slug: "international-549"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-05T23:25:52.934Z"
+  checkedAt: "2026-12-05T23:20:23.428Z"
   clusterId: 549
   claimIds:
     - 66651
