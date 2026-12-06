@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "generatedBy": "tools/event_graph.mjs",
-    "storyCount": 10570,
+    "storyCount": 10573,
     "kinds": [
       "claim",
       "evidence",
@@ -1018,6 +1018,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -1056,14 +1064,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 310,
-          "slug": "national-310",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
         }
       ]
     },
@@ -2379,6 +2379,14 @@
           "headline": "শেখ হাসিনা টাকা দিয়ে জ্বালাও-পোড়াও করতে পারে, তবে দেশে ফেরা সম্ভব নয়: তথ্য উপদেষ্টা"
         },
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 603,
           "slug": "national-603",
           "actor_links": 0,
@@ -2401,14 +2409,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ভারত আক্রমণ করলে ‘চিকেন নেক’ চেপে ধরার হুঁশিয়ারি নাহিদ ইসলামের"
-        },
-        {
-          "cluster_id": 562,
-          "slug": "opinion-562",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "চীনে মহাসড়কের টানেলে ভয়াবহ আগুন, নিহত ২৬"
         }
       ]
     },
@@ -5510,6 +5510,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -5548,14 +5556,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -14371,8 +14371,8 @@
       "cluster_id": 583,
       "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
       "first_seen": "2026-12-06T06:07:26.884Z",
-      "last_update": "2026-12-06T09:23:21.163Z",
-      "claim_count": 6,
+      "last_update": "2026-12-06T10:09:53.643Z",
+      "claim_count": 7,
       "events": [
         {
           "ts": "2026-12-06T02:48:05.000Z",
@@ -14596,6 +14596,46 @@
           "kind": "verify",
           "claim_id": 86088,
           "claim_text": "কেএনএফ যেভাবে বারবার আলোচনায় এসেছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 83818,
+          "claim_text": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.176Z",
+          "kind": "claim",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
           "detail": {
             "status": "SINGLE_SOURCE",
             "from": null,
@@ -15008,7 +15048,7 @@
       "cluster_id": 599,
       "headline": "চশমার চাপে নাকের দু’পাশে কালচে দাগ, র্যাশ? জানুন ঘরোয়া সামাধান",
       "first_seen": "2026-12-06T06:53:08.651Z",
-      "last_update": "2026-12-06T09:23:21.187Z",
+      "last_update": "2026-12-06T10:09:53.658Z",
       "claim_count": 4,
       "events": [
         {
@@ -15193,6 +15233,14 @@
           "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 627,
           "slug": "national-627",
           "actor_links": 0,
@@ -15223,14 +15271,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "সুন্দরবনে নৌযান থেকে নদীতে পড়ে পর্যটক নিখোঁজ"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
         }
       ]
     },
@@ -15761,7 +15801,7 @@
       "cluster_id": 626,
       "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন",
       "first_seen": "2026-12-06T09:23:21.164Z",
-      "last_update": "2026-12-06T09:23:21.166Z",
+      "last_update": "2026-12-06T10:09:53.651Z",
       "claim_count": 2,
       "events": [
         {
@@ -15889,7 +15929,7 @@
       "cluster_id": 629,
       "headline": "নিষিদ্ধ ছাত্রলীগ নেতার বাড়িতে ‘হরিণ ভোজ’, ১১ পুলিশ সদস্য প্রত্যাহার",
       "first_seen": "2026-12-06T09:23:21.177Z",
-      "last_update": "2026-12-06T09:23:21.179Z",
+      "last_update": "2026-12-06T10:09:53.653Z",
       "claim_count": 2,
       "events": [
         {
@@ -17239,6 +17279,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -17277,14 +17325,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 310,
-          "slug": "national-310",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
         }
       ]
     },
@@ -20769,6 +20809,14 @@
           "headline": "নাম হারিয়ে সবাই শুধুই ‘বিবি’! আফগানিস্তানের ভাইরাল খবরের পেছনের অজানা সত্য"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 628,
           "slug": "national-628",
           "actor_links": 0,
@@ -20789,7 +20837,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -20799,14 +20847,6 @@
           "source_links": 2,
           "claim_count": 9,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
-        },
-        {
-          "cluster_id": 541,
-          "slug": "national-541",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ফায়ারিং স্কোয়াডে কার্যকর হলো সাবেক মার্কিন সামরিক কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড"
         }
       ]
     },
@@ -22093,6 +22133,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -22131,14 +22179,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -23687,20 +23727,20 @@
           "headline": "টাঙ্গাইলে ট্রেন দুর্ঘটনায় পাঁচটি বগি লাইনচ্যুত, ট্রাকের চালক ও হেলপার গুরুতর আহত"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 626,
           "slug": "sports-626",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন"
-        },
-        {
-          "cluster_id": 620,
-          "slug": "national-620",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "গাজীপুরে জোড় ইজতেমায় অংশ নিতে আসা দু’জনের মৃত্যু"
         }
       ]
     },
@@ -25416,6 +25456,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -25454,14 +25502,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 185,
-          "slug": "politics-185",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশের সকল শিক্ষাপ্রতিষ্ঠানের জন্য মাউশির জরুরি নির্দেশনা"
         }
       ]
     },
@@ -26190,6 +26230,14 @@
           "headline": "জীবন বাঁচাতে রূপগঞ্জে মোবাইল টাওয়ারে যুবক, ফায়ার সার্ভিসের সহায়তায় উদ্ধার"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -26220,14 +26268,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "নাটোর ও রাজশাহীর মালিকদের দ্বন্দ্বে বাস চলাচল বন্ধ"
-        },
-        {
-          "cluster_id": 396,
-          "slug": "politics-396",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
         }
       ]
     },
@@ -27682,6 +27722,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -27720,14 +27768,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -28711,12 +28751,12 @@
           "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
         },
         {
-          "cluster_id": 598,
-          "slug": "national-598",
+          "cluster_id": 639,
+          "slug": "national-639",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "কেএনএফের গুলিতে নিহত তিন বিজিবি সদস্যের মরদেহ পৌঁছাল গ্রামের বাড়িতে"
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
         }
       ]
     },
@@ -30059,6 +30099,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -30097,14 +30145,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -32117,7 +32157,7 @@
       "cluster_id": 589,
       "headline": "মার্কিন এফ-১৬ বিধ্বস্তে ইরানের হামলার আলামত নেই, তবে কে ভূপাতিত করলো",
       "first_seen": "2026-12-06T06:07:26.914Z",
-      "last_update": "2026-12-06T09:23:21.185Z",
+      "last_update": "2026-12-06T10:09:53.655Z",
       "claim_count": 3,
       "events": [
         {
@@ -32280,6 +32320,14 @@
       ],
       "related": [
         {
+          "cluster_id": 635,
+          "slug": "national-635",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল"
+        },
+        {
           "cluster_id": 442,
           "slug": "politics-442",
           "actor_links": 0,
@@ -32389,7 +32437,7 @@
       "cluster_id": 599,
       "headline": "চশমার চাপে নাকের দু’পাশে কালচে দাগ, র্যাশ? জানুন ঘরোয়া সামাধান",
       "first_seen": "2026-12-06T06:53:08.651Z",
-      "last_update": "2026-12-06T09:23:21.187Z",
+      "last_update": "2026-12-06T10:09:53.658Z",
       "claim_count": 4,
       "events": [
         {
@@ -32574,6 +32622,14 @@
           "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 627,
           "slug": "national-627",
           "actor_links": 0,
@@ -32604,14 +32660,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "সুন্দরবনে নৌযান থেকে নদীতে পড়ে পর্যটক নিখোঁজ"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
         }
       ]
     },
@@ -32919,7 +32967,7 @@
       "cluster_id": 626,
       "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন",
       "first_seen": "2026-12-06T09:23:21.164Z",
-      "last_update": "2026-12-06T09:23:21.166Z",
+      "last_update": "2026-12-06T10:09:53.651Z",
       "claim_count": 2,
       "events": [
         {
@@ -33201,38 +33249,247 @@
     },
     "entertainment-636": {
       "cluster_id": 636,
-      "headline": "রায়ট কারের সুবিধা",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+      "first_seen": "2026-12-06T10:09:53.645Z",
+      "last_update": "2026-12-06T10:09:53.646Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T02:23:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOc0ZTMUkzMVhmV3pyQlByNmxxbDVvM29FaEFQV3RlLW4yVENWaWh0cWhhYnNwenBybkQ5ODh2bVZlZGo2cVQyM2VMNGNYeWNWc0t4MG5XdDJWYmljQVlTUXNHMHVLMGk1eVZxZlhxdXBQQ3k2cTRmNFZOcG5rSi1hYXFJT0pYWmhJZlJBRmlhSUlvQ1l6VE5IR1l5dEdmdjBJSWZfdy1CNHRyYk9hSXJoNjZ0OUFtMTdNX0VmSUU0a3NUalJjVzhIYzBLeGhzQ1BoUU1ZQ1h3Z0ZFN1B1VDVucHRtd25Gdzc4aUN4SmhpVWdITXFHYUFicm0wOGc0MkFNZ3ZkYTJoM0dTY0ZPcVFGSGdOTXQ0LTFvZVhPaVZ6NG9wU0ROd3dwei1USWpGVmlLWDVEMlQzbFotZUpaN2FOZThXMGxjLXJ5OFhDSkxiTHJCYjZqRC1RNE41R25EWVp1Sm1BTjVtbktaSXpzY0hLc3FUUTlmUFR3M19DNEhPb2g2WFR6LUZhMFhCVm85NmtsaHc2SUtBM0lkTHNSeU4xLUFRVzRwZzFiNHNWZnhoZnY3X3NvRkNFWjF1SmtCT2tnOU8yYjFWSHg2TGgxVlBGQjk4dFEtNjJFdEM2TEh6T0d6Rk9KcGNHTGsybjRtWEs0UTZGS1VkWFdZd25UTUV2MnN6bXJFUkdMVUU3ZllPQnNSODlpM0QzdWc1NGVSMDFCN2c?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:31:48.000Z",
+          "kind": "evidence",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZjSEFvZUxJd2IyRk9PUWxEMFBSMkp5elhlVktPdGtqenctb0tLbzEzTHlaekFIUjdmX3BqNmFlRFlCQXRKemU2cDlqcGc?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:31:48.000Z",
+          "kind": "evidence",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZjSEFvZUxJd2IyRk9PUWxEMFBSMkp5elhlVktPdGtqenctb0tLbzEzTHlaekFIUjdmX3BqNmFlRFlCQXRKemU2cDlqcGc?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.278Z",
+          "kind": "claim",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.280Z",
+          "kind": "claim",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 230,
+          "slug": "national-230",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জয়পুরহাটে একদিন পর ডোবা থেকে বৃদ্ধের মরদেহ উদ্ধার"
+        },
+        {
+          "cluster_id": 182,
+          "slug": "politics-182",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জয়পুরহাটে শ্যামলী পরিবহন ও থ্রি-হুইলারের সংঘর্ষে নিহত ২"
+        },
+        {
+          "cluster_id": 135,
+          "slug": "national-signs-suggest-thomas",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
+        },
+        {
+          "cluster_id": 93,
+          "slug": "national-93",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
+        },
+        {
+          "cluster_id": 19,
+          "slug": "national-19",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গোপালগঞ্জে বিকাশ-নগদ-রকেটের সেবা চালুর নির্দেশনা চেয়ে হাইকোর্টে রিট"
+        },
+        {
+          "cluster_id": 16,
+          "slug": "national-16",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
+        }
+      ]
     },
     "entertainment-640": {
       "cluster_id": 640,
-      "headline": "এক পণ্ড হওয়া নাটকের গল্প",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+      "first_seen": "2026-12-06T10:09:54.063Z",
+      "last_update": "2026-12-06T10:09:54.065Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:52:25.000Z",
+          "kind": "evidence",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/britannica-dominated-knowledge-world-before-google/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.291Z",
+          "kind": "claim",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-642": {
       "cluster_id": 642,
-      "headline": "হিপহপ স্ট্রিট স্টাইল লুকে মালয়েশিয়ায় মেহজাবীন চৌধুরী",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+      "first_seen": "2026-12-06T10:09:54.068Z",
+      "last_update": "2026-12-06T10:09:54.069Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:39:08.000Z",
+          "kind": "evidence",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/politics/dddxp4fq8k"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.294Z",
+          "kind": "claim",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-644": {
       "cluster_id": 644,
-      "headline": "‘কেমোথেরাপি কঠিন ছিল, তবে আমি কঠিন’, হাসপাতাল থেকে লিখলেন অভিনেত্রী",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল",
+      "first_seen": "2026-12-06T10:09:54.071Z",
+      "last_update": "2026-12-06T10:09:54.072Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:28:57.000Z",
+          "kind": "evidence",
+          "claim_id": 95504,
+          "claim_text": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/district/oqg3l3v3y4"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.297Z",
+          "kind": "claim",
+          "claim_id": 95504,
+          "claim_text": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95504,
+          "claim_text": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-647": {
@@ -34104,6 +34361,22 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -34118,22 +34391,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কেএনএফের গুলিতে নিহত তিন বিজিবি সদস্যের মরদেহ পৌঁছাল গ্রামের বাড়িতে"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
-        },
-        {
-          "cluster_id": 458,
-          "slug": "national-458",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "প্রধানমন্ত্রী তারেক রহমানের জনসভায় প্রবেশের সময় ব্যাগে চাকু, আটক ১"
         }
       ]
     },
@@ -35924,6 +36181,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -35962,14 +36227,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 310,
-          "slug": "national-310",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
         }
       ]
     },
@@ -36732,6 +36989,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -36770,14 +37035,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -43285,6 +43542,14 @@
           "headline": "নাম হারিয়ে সবাই শুধুই ‘বিবি’! আফগানিস্তানের ভাইরাল খবরের পেছনের অজানা সত্য"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 628,
           "slug": "national-628",
           "actor_links": 0,
@@ -43305,7 +43570,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -43315,14 +43580,6 @@
           "source_links": 2,
           "claim_count": 9,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
-        },
-        {
-          "cluster_id": 541,
-          "slug": "national-541",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ফায়ারিং স্কোয়াডে কার্যকর হলো সাবেক মার্কিন সামরিক কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড"
         }
       ]
     },
@@ -45198,6 +45455,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -45236,14 +45501,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
-        },
-        {
-          "cluster_id": 199,
-          "slug": "national-199",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
         }
       ]
     },
@@ -46103,20 +46360,20 @@
           "headline": "শেখ হাসিনা টাকা দিয়ে জ্বালাও-পোড়াও করতে পারে, তবে দেশে ফেরা সম্ভব নয়: তথ্য উপদেষ্টা"
         },
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 603,
           "slug": "national-603",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "ভারত থেকে প্রশিক্ষণ নিয়ে সেনাবাহিনী-বিজিবি সদস্যদের হত্যা করা হচ্ছে: স্পিকার"
-        },
-        {
-          "cluster_id": 591,
-          "slug": "national-591",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "পাকিস্তানে খনি প্রকল্পে সন্ত্রাসী হামলা, তিন বিদেশিসহ নিহত ৮"
         }
       ]
     },
@@ -47133,6 +47390,14 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 602,
           "slug": "politics-602",
           "actor_links": 0,
@@ -47163,14 +47428,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আজ রাজধানীর যেসব এলাকার মার্কেট-দোকানপাট বন্ধ"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
         }
       ]
     },
@@ -47532,6 +47789,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -47570,14 +47835,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -48906,6 +49163,14 @@
           "headline": "গ্রাম পুলিশের ছেলে হয়েছিলেন বিজিবি সদস্য, সীমান্ত রক্ষায় দিলেন প্রাণ"
         },
         {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 182,
           "slug": "politics-182",
           "actor_links": 0,
@@ -48936,14 +49201,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "গোপালগঞ্জে বিকাশ-নগদ-রকেটের সেবা চালুর নির্দেশনা চেয়ে হাইকোর্টে রিট"
-        },
-        {
-          "cluster_id": 16,
-          "slug": "national-16",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
         }
       ]
     },
@@ -50163,6 +50420,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -50201,14 +50466,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -55818,6 +56075,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -55856,14 +56121,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 185,
-          "slug": "politics-185",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশের সকল শিক্ষাপ্রতিষ্ঠানের জন্য মাউশির জরুরি নির্দেশনা"
         }
       ]
     },
@@ -57986,6 +58243,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -58024,14 +58289,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -66121,6 +66378,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -66159,14 +66424,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -69276,7 +69533,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -72895,7 +73152,7 @@
       "cluster_id": 560,
       "headline": "প্রধানমন্ত্রীর জনসভাকে সফল করতে নেতাকর্মীদের ঐক্যবদ্ধভাবে কাজ করতে হবে",
       "first_seen": "2026-12-06T02:48:42.717Z",
-      "last_update": "2026-12-06T09:23:21.187Z",
+      "last_update": "2026-12-06T10:09:53.658Z",
       "claim_count": 2,
       "events": [
         {
@@ -73552,7 +73809,7 @@
       "cluster_id": 577,
       "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা",
       "first_seen": "2026-12-06T05:17:44.720Z",
-      "last_update": "2026-12-06T09:23:21.186Z",
+      "last_update": "2026-12-06T10:09:53.657Z",
       "claim_count": 2,
       "events": [
         {
@@ -73627,6 +73884,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -73665,14 +73930,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -73959,7 +74216,7 @@
       "cluster_id": 586,
       "headline": "স্বামীকে জিম্মি করে পোশাকশ্রমিককে ধর্ষণের অভিযোগ, আটক ২",
       "first_seen": "2026-12-06T06:07:26.899Z",
-      "last_update": "2026-12-06T09:23:21.182Z",
+      "last_update": "2026-12-06T10:09:53.654Z",
       "claim_count": 3,
       "events": [
         {
@@ -74172,7 +74429,7 @@
       "cluster_id": 589,
       "headline": "মার্কিন এফ-১৬ বিধ্বস্তে ইরানের হামলার আলামত নেই, তবে কে ভূপাতিত করলো",
       "first_seen": "2026-12-06T06:07:26.914Z",
-      "last_update": "2026-12-06T09:23:21.185Z",
+      "last_update": "2026-12-06T10:09:53.655Z",
       "claim_count": 3,
       "events": [
         {
@@ -74334,6 +74591,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 635,
+          "slug": "national-635",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল"
+        },
         {
           "cluster_id": 442,
           "slug": "politics-442",
@@ -75142,7 +75407,7 @@
       "cluster_id": 609,
       "headline": "গম্ভীরের মন্তব্যে দুই রাত ঘুম হয়নি কপিলের, বললেন, ‘নিচু মানসিকতার পরিচয়’",
       "first_seen": "2026-12-06T07:44:49.915Z",
-      "last_update": "2026-12-06T09:23:21.180Z",
+      "last_update": "2026-12-06T10:09:53.653Z",
       "claim_count": 2,
       "events": [
         {
@@ -75704,7 +75969,7 @@
       "cluster_id": 627,
       "headline": "তথ্য মন্ত্রণালয়ের নতুন ভারপ্রাপ্ত সচিব আকনুর রহমান",
       "first_seen": "2026-12-06T09:23:21.167Z",
-      "last_update": "2026-12-06T09:23:21.170Z",
+      "last_update": "2026-12-06T10:09:53.651Z",
       "claim_count": 2,
       "events": [
         {
@@ -75832,7 +76097,7 @@
       "cluster_id": 628,
       "headline": "ভোরে ঘুম থেকে ডেকে তোলায় ছুরিকাঘাতে বাবাকে খুন, ছেলেকে খুঁজছে পুলিশ",
       "first_seen": "2026-12-06T09:23:21.171Z",
-      "last_update": "2026-12-06T09:23:21.173Z",
+      "last_update": "2026-12-06T10:09:53.652Z",
       "claim_count": 2,
       "events": [
         {
@@ -76036,21 +76301,259 @@
     },
     "international-636": {
       "cluster_id": 636,
-      "headline": "সৌদি আরবে বিমানবন্দরে হামলায় নিহত ও আহত ২৬ বাংলাদেশির পরিচয় জানা গেছে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+      "first_seen": "2026-12-06T10:09:53.645Z",
+      "last_update": "2026-12-06T10:09:53.646Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T02:23:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOc0ZTMUkzMVhmV3pyQlByNmxxbDVvM29FaEFQV3RlLW4yVENWaWh0cWhhYnNwenBybkQ5ODh2bVZlZGo2cVQyM2VMNGNYeWNWc0t4MG5XdDJWYmljQVlTUXNHMHVLMGk1eVZxZlhxdXBQQ3k2cTRmNFZOcG5rSi1hYXFJT0pYWmhJZlJBRmlhSUlvQ1l6VE5IR1l5dEdmdjBJSWZfdy1CNHRyYk9hSXJoNjZ0OUFtMTdNX0VmSUU0a3NUalJjVzhIYzBLeGhzQ1BoUU1ZQ1h3Z0ZFN1B1VDVucHRtd25Gdzc4aUN4SmhpVWdITXFHYUFicm0wOGc0MkFNZ3ZkYTJoM0dTY0ZPcVFGSGdOTXQ0LTFvZVhPaVZ6NG9wU0ROd3dwei1USWpGVmlLWDVEMlQzbFotZUpaN2FOZThXMGxjLXJ5OFhDSkxiTHJCYjZqRC1RNE41R25EWVp1Sm1BTjVtbktaSXpzY0hLc3FUUTlmUFR3M19DNEhPb2g2WFR6LUZhMFhCVm85NmtsaHc2SUtBM0lkTHNSeU4xLUFRVzRwZzFiNHNWZnhoZnY3X3NvRkNFWjF1SmtCT2tnOU8yYjFWSHg2TGgxVlBGQjk4dFEtNjJFdEM2TEh6T0d6Rk9KcGNHTGsybjRtWEs0UTZGS1VkWFdZd25UTUV2MnN6bXJFUkdMVUU3ZllPQnNSODlpM0QzdWc1NGVSMDFCN2c?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:31:48.000Z",
+          "kind": "evidence",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZjSEFvZUxJd2IyRk9PUWxEMFBSMkp5elhlVktPdGtqenctb0tLbzEzTHlaekFIUjdmX3BqNmFlRFlCQXRKemU2cDlqcGc?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:31:48.000Z",
+          "kind": "evidence",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZjSEFvZUxJd2IyRk9PUWxEMFBSMkp5elhlVktPdGtqenctb0tLbzEzTHlaekFIUjdmX3BqNmFlRFlCQXRKemU2cDlqcGc?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.278Z",
+          "kind": "claim",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.280Z",
+          "kind": "claim",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 230,
+          "slug": "national-230",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জয়পুরহাটে একদিন পর ডোবা থেকে বৃদ্ধের মরদেহ উদ্ধার"
+        },
+        {
+          "cluster_id": 182,
+          "slug": "politics-182",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জয়পুরহাটে শ্যামলী পরিবহন ও থ্রি-হুইলারের সংঘর্ষে নিহত ২"
+        },
+        {
+          "cluster_id": 135,
+          "slug": "national-signs-suggest-thomas",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
+        },
+        {
+          "cluster_id": 93,
+          "slug": "national-93",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
+        },
+        {
+          "cluster_id": 19,
+          "slug": "national-19",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গোপালগঞ্জে বিকাশ-নগদ-রকেটের সেবা চালুর নির্দেশনা চেয়ে হাইকোর্টে রিট"
+        },
+        {
+          "cluster_id": 16,
+          "slug": "national-16",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
+        }
+      ]
     },
     "international-638": {
       "cluster_id": 638,
-      "headline": "রিয়াদ বিমানবন্দরে ক্ষেপণাস্ত্র হামলার দাবি হুথিদের",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+      "first_seen": "2026-12-06T10:09:53.649Z",
+      "last_update": "2026-12-06T10:09:53.650Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T08:19:58.000Z",
+          "kind": "evidence",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WR1BZRGRtSmlwNTYzNzI4MTJWbTExdzNzTWg0M3VlNEZUWWJqZk5HWk5ETTdsMjhGTmFuWnB6UkdrN3l2UDgwcWhkaGpiNTBVaXlN?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:19:34.000Z",
+          "kind": "evidence",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UbXhsMXlNRDlBU21IZXBHZzU3QXQtQjgtNlc5ajdIbnM4TUNrQm91VW8yZTlQaWljQy1RZ0kyamhack1neWh1amMxbUhpd28?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:19:34.000Z",
+          "kind": "evidence",
+          "claim_id": 95497,
+          "claim_text": "কেএনএফের সঙ্গে কাদের-নানকদের সম্পর্ক থাকতে পারে: রাশেদ খাঁন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UbXhsMXlNRDlBU21IZXBHZzU3QXQtQjgtNlc5ajdIbnM4TUNrQm91VW8yZTlQaWljQy1RZ0kyamhack1neWh1amMxbUhpd28?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.286Z",
+          "kind": "claim",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.287Z",
+          "kind": "claim",
+          "claim_id": 95497,
+          "claim_text": "কেএনএফের সঙ্গে কাদের-নানকদের সম্পর্ক থাকতে পারে: রাশেদ খাঁন"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95497,
+          "claim_text": "কেএনএফের সঙ্গে কাদের-নানকদের সম্পর্ক থাকতে পারে: রাশেদ খাঁন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 432,
+          "slug": "politics-432",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মোটরসাইকেলের হেলমেট ব্যবহার নিয়ে মানতে হবে যেসব নির্দেশনা"
+        },
+        {
+          "cluster_id": 373,
+          "slug": "politics-373",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ঢাবি শিক্ষার্থী থেকে যেভাবে পাহাড়ি সশস্ত্র সংগঠনের নেতৃত্বে নাথান বম"
+        },
+        {
+          "cluster_id": 243,
+          "slug": "national-243",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বাংলাদেশ সীমান্তে ‘দেখামাত্র গুলির’ নির্দেশ জারির সুপারিশ ভারতে"
+        },
+        {
+          "cluster_id": 213,
+          "slug": "sports-213",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "পরিচয় মিলেছে বান্দরবানে নিহত সেনাসদস্যের"
+        },
+        {
+          "cluster_id": 209,
+          "slug": "opinion-209",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
+        },
+        {
+          "cluster_id": 199,
+          "slug": "national-199",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
+        }
+      ]
     },
     "international-64": {
       "cluster_id": 64,
@@ -76133,20 +76636,119 @@
     },
     "international-641": {
       "cluster_id": 641,
-      "headline": "সেনা কর্মকর্তাদের সঙ্গে মোজতবা খামেনির প্রথম আনুষ্ঠানিক বৈঠক, কী নির্দেশ দিলেন",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+      "first_seen": "2026-12-06T10:09:54.066Z",
+      "last_update": "2026-12-06T10:09:54.067Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:46:24.000Z",
+          "kind": "evidence",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/rohingya-repatriation-needs-national-consensus/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.293Z",
+          "kind": "claim",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-642": {
       "cluster_id": 642,
-      "headline": "রিয়াদ বিমানবন্দরে ক্ষেপণাস্ত্র হামলার দাবি হুথিদের",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+      "first_seen": "2026-12-06T10:09:54.068Z",
+      "last_update": "2026-12-06T10:09:54.069Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:39:08.000Z",
+          "kind": "evidence",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/politics/dddxp4fq8k"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.294Z",
+          "kind": "claim",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
+    "international-643": {
+      "cluster_id": 643,
+      "headline": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর",
+      "first_seen": "2026-12-06T10:09:54.070Z",
+      "last_update": "2026-12-06T10:09:54.070Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:38:50.000Z",
+          "kind": "evidence",
+          "claim_id": 95503,
+          "claim_text": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/washington-post-149-years/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.296Z",
+          "kind": "claim",
+          "claim_id": 95503,
+          "claim_text": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95503,
+          "claim_text": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-645": {
@@ -76708,6 +77310,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -76746,14 +77356,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -78784,11 +79386,41 @@
     },
     "international-andy-burnham-to": {
       "cluster_id": 641,
-      "headline": "Andy Burnham to fight next election with plan for NHS-style care service",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+      "first_seen": "2026-12-06T10:09:54.066Z",
+      "last_update": "2026-12-06T10:09:54.067Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:46:24.000Z",
+          "kind": "evidence",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/rohingya-repatriation-needs-national-consensus/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.293Z",
+          "kind": "claim",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-at-least-11": {
@@ -79917,12 +80549,99 @@
     },
     "international-trump-announces-partial": {
       "cluster_id": 635,
-      "headline": "Trump announces partial ceasefire in Ukraine war as Zelenskyy says deal is ‘news to me’",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+      "first_seen": "2026-12-06T10:09:53.643Z",
+      "last_update": "2026-12-06T10:09:53.645Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T08:17:08.000Z",
+          "kind": "evidence",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/ctg/c8fumh0kmb"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:57:17.000Z",
+          "kind": "evidence",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/chitagong/985568/%E0%A6%9A%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95-%E0%A6%A6%E0%A6%AB%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:57:17.000Z",
+          "kind": "evidence",
+          "claim_id": 95490,
+          "claim_text": "চুয়েটের উপাচার্য নিয়োগে শিক্ষকদের এক দফা দাবি",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/chitagong/985568/%E0%A6%9A%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95-%E0%A6%A6%E0%A6%AB%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.275Z",
+          "kind": "claim",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.277Z",
+          "kind": "claim",
+          "claim_id": 95490,
+          "claim_text": "চুয়েটের উপাচার্য নিয়োগে শিক্ষকদের এক দফা দাবি"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95490,
+          "claim_text": "চুয়েটের উপাচার্য নিয়োগে শিক্ষকদের এক দফা দাবি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 589,
+          "slug": "national-589",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "মার্কিন এফ-১৬ বিধ্বস্তে ইরানের হামলার আলামত নেই, তবে কে ভূপাতিত করলো"
+        },
+        {
+          "cluster_id": 442,
+          "slug": "politics-442",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
+        }
+      ]
     },
     "international-trump-faces-criticism": {
       "cluster_id": 2517,
@@ -81899,6 +82618,14 @@
           "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
         },
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 590,
           "slug": "national-trump-reportedly-rejects",
           "actor_links": 0,
@@ -81929,14 +82656,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "মোকামতলা উপজেলা, পৌরসভা ও থানার উদ্বোধন করলেন প্রধানমন্ত্রী"
-        },
-        {
-          "cluster_id": 432,
-          "slug": "politics-432",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "মোটরসাইকেলের হেলমেট ব্যবহার নিয়ে মানতে হবে যেসব নির্দেশনা"
         }
       ]
     },
@@ -82327,6 +83046,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -82365,14 +83092,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 310,
-          "slug": "national-310",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
         }
       ]
     },
@@ -83963,6 +84682,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -84001,14 +84728,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -91650,6 +92369,14 @@
           "headline": "শেখ হাসিনা টাকা দিয়ে জ্বালাও-পোড়াও করতে পারে, তবে দেশে ফেরা সম্ভব নয়: তথ্য উপদেষ্টা"
         },
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 603,
           "slug": "national-603",
           "actor_links": 0,
@@ -91672,14 +92399,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ভারত আক্রমণ করলে ‘চিকেন নেক’ চেপে ধরার হুঁশিয়ারি নাহিদ ইসলামের"
-        },
-        {
-          "cluster_id": 562,
-          "slug": "opinion-562",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "চীনে মহাসড়কের টানেলে ভয়াবহ আগুন, নিহত ২৬"
         }
       ]
     },
@@ -93264,6 +93983,14 @@
           "headline": "ককটেল নিয়ে নাশকতার চেষ্টা, বিস্ফোরণে নিজেরাই আহত কার্যক্রম নিষিদ্ধ আ. লীগের নেতাকর্মীরা"
         },
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -93294,14 +94021,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "পরিচয় মিলেছে বান্দরবানে নিহত সেনাসদস্যের"
-        },
-        {
-          "cluster_id": 209,
-          "slug": "opinion-209",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
         }
       ]
     },
@@ -95727,6 +96446,14 @@
           "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
         },
         {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 590,
           "slug": "national-trump-reportedly-rejects",
           "actor_links": 0,
@@ -95757,14 +96484,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "গুলিস্তানে বিএনপি নেতাকে ছুরিকাঘাতে হত্যা"
-        },
-        {
-          "cluster_id": 297,
-          "slug": "national-297",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "সার্বভৌমত্ব রক্ষায় শহীদ বীরদের আত্মত্যাগ জাতি শ্রদ্ধার সঙ্গে স্মরণ করবে: স্বরাষ্ট্রমন্ত্রী"
         }
       ]
     },
@@ -97967,6 +98686,14 @@
           "headline": "নাম হারিয়ে সবাই শুধুই ‘বিবি’! আফগানিস্তানের ভাইরাল খবরের পেছনের অজানা সত্য"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 628,
           "slug": "national-628",
           "actor_links": 0,
@@ -97987,7 +98714,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -97997,14 +98724,6 @@
           "source_links": 2,
           "claim_count": 9,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
-        },
-        {
-          "cluster_id": 541,
-          "slug": "national-541",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ফায়ারিং স্কোয়াডে কার্যকর হলো সাবেক মার্কিন সামরিক কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড"
         }
       ]
     },
@@ -100081,6 +100800,14 @@
       ],
       "related": [
         {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 230,
           "slug": "national-230",
           "actor_links": 0,
@@ -100119,14 +100846,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
-        },
-        {
-          "cluster_id": 442,
-          "slug": "politics-442",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         }
       ]
     },
@@ -100777,6 +101496,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -100815,14 +101542,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 310,
-          "slug": "national-310",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
         }
       ]
     },
@@ -101551,6 +102270,22 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 443,
           "slug": "sports-443",
           "actor_links": 0,
@@ -101581,22 +102316,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "গুলিস্তানে বিএনপি নেতাকে ছুরিকাঘাতে হত্যা"
-        },
-        {
-          "cluster_id": 243,
-          "slug": "national-243",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বাংলাদেশ সীমান্তে ‘দেখামাত্র গুলির’ নির্দেশ জারির সুপারিশ ভারতে"
-        },
-        {
-          "cluster_id": 230,
-          "slug": "national-230",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "জয়পুরহাটে একদিন পর ডোবা থেকে বৃদ্ধের মরদেহ উদ্ধার"
         }
       ]
     },
@@ -101808,6 +102527,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -101846,14 +102573,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
-        },
-        {
-          "cluster_id": 199,
-          "slug": "national-199",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
         }
       ]
     },
@@ -103792,20 +104511,20 @@
           "headline": "শেখ হাসিনা টাকা দিয়ে জ্বালাও-পোড়াও করতে পারে, তবে দেশে ফেরা সম্ভব নয়: তথ্য উপদেষ্টা"
         },
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 603,
           "slug": "national-603",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "ভারত থেকে প্রশিক্ষণ নিয়ে সেনাবাহিনী-বিজিবি সদস্যদের হত্যা করা হচ্ছে: স্পিকার"
-        },
-        {
-          "cluster_id": 591,
-          "slug": "national-591",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "পাকিস্তানে খনি প্রকল্পে সন্ত্রাসী হামলা, তিন বিদেশিসহ নিহত ৮"
         }
       ]
     },
@@ -106082,6 +106801,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -106120,14 +106847,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -106641,6 +107360,14 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 602,
           "slug": "politics-602",
           "actor_links": 0,
@@ -106671,14 +107398,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আজ রাজধানীর যেসব এলাকার মার্কেট-দোকানপাট বন্ধ"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
         }
       ]
     },
@@ -107238,6 +107957,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -107276,14 +108003,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -110673,6 +111392,14 @@
           "headline": "গ্রাম পুলিশের ছেলে হয়েছিলেন বিজিবি সদস্য, সীমান্ত রক্ষায় দিলেন প্রাণ"
         },
         {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 182,
           "slug": "politics-182",
           "actor_links": 0,
@@ -110703,14 +111430,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "গোপালগঞ্জে বিকাশ-নগদ-রকেটের সেবা চালুর নির্দেশনা চেয়ে হাইকোর্টে রিট"
-        },
-        {
-          "cluster_id": 16,
-          "slug": "national-16",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
         }
       ]
     },
@@ -112101,20 +112820,20 @@
           "headline": "টাঙ্গাইলে ট্রেন দুর্ঘটনায় পাঁচটি বগি লাইনচ্যুত, ট্রাকের চালক ও হেলপার গুরুতর আহত"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 626,
           "slug": "sports-626",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন"
-        },
-        {
-          "cluster_id": 620,
-          "slug": "national-620",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "গাজীপুরে জোড় ইজতেমায় অংশ নিতে আসা দু’জনের মৃত্যু"
         }
       ]
     },
@@ -113413,6 +114132,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -113451,14 +114178,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -114468,6 +115187,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
         {
           "cluster_id": 173,
           "slug": "sports-173",
@@ -120777,6 +121504,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -120815,14 +121550,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
-        },
-        {
-          "cluster_id": 199,
-          "slug": "national-199",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
         }
       ]
     },
@@ -127029,6 +127756,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -127067,14 +127802,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 185,
-          "slug": "politics-185",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশের সকল শিক্ষাপ্রতিষ্ঠানের জন্য মাউশির জরুরি নির্দেশনা"
         }
       ]
     },
@@ -130466,6 +131193,14 @@
           "headline": "জীবন বাঁচাতে রূপগঞ্জে মোবাইল টাওয়ারে যুবক, ফায়ার সার্ভিসের সহায়তায় উদ্ধার"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -130496,14 +131231,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "নাটোর ও রাজশাহীর মালিকদের দ্বন্দ্বে বাস চলাচল বন্ধ"
-        },
-        {
-          "cluster_id": 396,
-          "slug": "politics-396",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
         }
       ]
     },
@@ -133185,6 +133912,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -133223,14 +133958,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
-        },
-        {
-          "cluster_id": 185,
-          "slug": "politics-185",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশের সকল শিক্ষাপ্রতিষ্ঠানের জন্য মাউশির জরুরি নির্দেশনা"
         }
       ]
     },
@@ -135002,6 +135729,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -135040,14 +135775,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -139568,6 +140295,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -139606,14 +140341,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -139786,6 +140513,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -139824,14 +140559,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -145888,6 +146615,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -145926,14 +146661,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -148113,12 +148840,12 @@
           "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
         },
         {
-          "cluster_id": 598,
-          "slug": "national-598",
+          "cluster_id": 639,
+          "slug": "national-639",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "কেএনএফের গুলিতে নিহত তিন বিজিবি সদস্যের মরদেহ পৌঁছাল গ্রামের বাড়িতে"
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
         }
       ]
     },
@@ -150704,6 +151431,22 @@
           "headline": "মোটরসাইকেল কিনলেই দুটি মানসম্মত হেলমেট, ব্যবহারের মেয়াদ পাঁচ বছর"
         },
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -150726,22 +151469,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "মোকামতলা উপজেলা, পৌরসভা ও থানার উদ্বোধন করলেন প্রধানমন্ত্রী"
-        },
-        {
-          "cluster_id": 498,
-          "slug": "national-498",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "গোপালগঞ্জে অনুকূল পরিবেশ নেই : জুনিয়র বৃত্তি পরীক্ষাও সরল মাদারীপুর-ফরিদপুরে"
-        },
-        {
-          "cluster_id": 497,
-          "slug": "national-497",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "প্রতিটি ফোঁটা রক্তের বদলা নেওয়া হবে, বিজিবি সদস্যদের জানাজায় স্বরাষ্ট্রমন্ত্রী"
         }
       ]
     },
@@ -153025,20 +153752,20 @@
           "headline": "বান্দরবানে সন্ত্রাসী হামলায় নিরাপত্তা বাহিনীর সদস্য নিহতের প্রতিবাদে খাগড়াছড়িতে বিক্ষোভ"
         },
         {
-          "cluster_id": 602,
-          "slug": "politics-602",
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
+          "cluster_id": 636,
+          "slug": "national-636",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "বাসের ধাক্কায় প্রাণ গেল ব্যাংক কর্মকর্তা ও তাঁর স্ত্রী, বেঁচে গেল দুই বছরের শিশু"
-        },
-        {
-          "cluster_id": 599,
-          "slug": "national-599",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "চশমার চাপে নাকের দু’পাশে কালচে দাগ, র্যাশ? জানুন ঘরোয়া সামাধান"
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
         }
       ]
     },
@@ -155873,6 +156600,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -155911,14 +156646,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -164312,7 +165039,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -168402,7 +169129,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -169868,6 +170595,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 514,
           "slug": "politics-514",
           "actor_links": 0,
@@ -169906,14 +170641,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
-        },
-        {
-          "cluster_id": 185,
-          "slug": "politics-185",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশের সকল শিক্ষাপ্রতিষ্ঠানের জন্য মাউশির জরুরি নির্দেশনা"
         }
       ]
     },
@@ -177144,7 +177871,7 @@
       "cluster_id": 560,
       "headline": "প্রধানমন্ত্রীর জনসভাকে সফল করতে নেতাকর্মীদের ঐক্যবদ্ধভাবে কাজ করতে হবে",
       "first_seen": "2026-12-06T02:48:42.717Z",
-      "last_update": "2026-12-06T09:23:21.187Z",
+      "last_update": "2026-12-06T10:09:53.658Z",
       "claim_count": 2,
       "events": [
         {
@@ -180067,7 +180794,7 @@
       "cluster_id": 577,
       "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা",
       "first_seen": "2026-12-06T05:17:44.720Z",
-      "last_update": "2026-12-06T09:23:21.186Z",
+      "last_update": "2026-12-06T10:09:53.657Z",
       "claim_count": 2,
       "events": [
         {
@@ -180142,6 +180869,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -180180,14 +180915,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
-        },
-        {
-          "cluster_id": 365,
-          "slug": "national-365",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         }
       ]
     },
@@ -180816,8 +181543,8 @@
       "cluster_id": 583,
       "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
       "first_seen": "2026-12-06T06:07:26.884Z",
-      "last_update": "2026-12-06T09:23:21.163Z",
-      "claim_count": 6,
+      "last_update": "2026-12-06T10:09:53.643Z",
+      "claim_count": 7,
       "events": [
         {
           "ts": "2026-12-06T02:48:05.000Z",
@@ -181041,6 +181768,46 @@
           "kind": "verify",
           "claim_id": 86088,
           "claim_text": "কেএনএফ যেভাবে বারবার আলোচনায় এসেছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 83818,
+          "claim_text": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.176Z",
+          "kind": "claim",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
           "detail": {
             "status": "SINGLE_SOURCE",
             "from": null,
@@ -181550,7 +182317,7 @@
       "cluster_id": 586,
       "headline": "স্বামীকে জিম্মি করে পোশাকশ্রমিককে ধর্ষণের অভিযোগ, আটক ২",
       "first_seen": "2026-12-06T06:07:26.899Z",
-      "last_update": "2026-12-06T09:23:21.182Z",
+      "last_update": "2026-12-06T10:09:53.654Z",
       "claim_count": 3,
       "events": [
         {
@@ -182163,7 +182930,7 @@
       "cluster_id": 589,
       "headline": "মার্কিন এফ-১৬ বিধ্বস্তে ইরানের হামলার আলামত নেই, তবে কে ভূপাতিত করলো",
       "first_seen": "2026-12-06T06:07:26.914Z",
-      "last_update": "2026-12-06T09:23:21.185Z",
+      "last_update": "2026-12-06T10:09:53.655Z",
       "claim_count": 3,
       "events": [
         {
@@ -182325,6 +183092,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 635,
+          "slug": "national-635",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল"
+        },
         {
           "cluster_id": 442,
           "slug": "politics-442",
@@ -183890,7 +184665,7 @@
       "cluster_id": 599,
       "headline": "চশমার চাপে নাকের দু’পাশে কালচে দাগ, র্যাশ? জানুন ঘরোয়া সামাধান",
       "first_seen": "2026-12-06T06:53:08.651Z",
-      "last_update": "2026-12-06T09:23:21.187Z",
+      "last_update": "2026-12-06T10:09:53.658Z",
       "claim_count": 4,
       "events": [
         {
@@ -184075,6 +184850,14 @@
           "headline": "আইসিজের রায়ের পর রোহিঙ্গা ইস্যুতে বসছে জাতিসংঘ মানবাধিকার পরিষদের বিশেষ অধিবেশন"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 627,
           "slug": "national-627",
           "actor_links": 0,
@@ -184105,14 +184888,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "সুন্দরবনে নৌযান থেকে নদীতে পড়ে পর্যটক নিখোঁজ"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
         }
       ]
     },
@@ -185711,7 +186486,7 @@
       "cluster_id": 609,
       "headline": "গম্ভীরের মন্তব্যে দুই রাত ঘুম হয়নি কপিলের, বললেন, ‘নিচু মানসিকতার পরিচয়’",
       "first_seen": "2026-12-06T07:44:49.915Z",
-      "last_update": "2026-12-06T09:23:21.180Z",
+      "last_update": "2026-12-06T10:09:53.653Z",
       "claim_count": 2,
       "events": [
         {
@@ -187376,7 +188151,7 @@
       "cluster_id": 620,
       "headline": "গাজীপুরে জোড় ইজতেমায় অংশ নিতে আসা দু’জনের মৃত্যু",
       "first_seen": "2026-12-06T08:30:16.052Z",
-      "last_update": "2026-12-06T09:23:21.184Z",
+      "last_update": "2026-12-06T10:09:53.654Z",
       "claim_count": 4,
       "events": [
         {
@@ -188166,7 +188941,7 @@
       "cluster_id": 626,
       "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন",
       "first_seen": "2026-12-06T09:23:21.164Z",
-      "last_update": "2026-12-06T09:23:21.166Z",
+      "last_update": "2026-12-06T10:09:53.651Z",
       "claim_count": 2,
       "events": [
         {
@@ -188294,7 +189069,7 @@
       "cluster_id": 627,
       "headline": "তথ্য মন্ত্রণালয়ের নতুন ভারপ্রাপ্ত সচিব আকনুর রহমান",
       "first_seen": "2026-12-06T09:23:21.167Z",
-      "last_update": "2026-12-06T09:23:21.170Z",
+      "last_update": "2026-12-06T10:09:53.651Z",
       "claim_count": 2,
       "events": [
         {
@@ -188422,7 +189197,7 @@
       "cluster_id": 628,
       "headline": "ভোরে ঘুম থেকে ডেকে তোলায় ছুরিকাঘাতে বাবাকে খুন, ছেলেকে খুঁজছে পুলিশ",
       "first_seen": "2026-12-06T09:23:21.171Z",
-      "last_update": "2026-12-06T09:23:21.173Z",
+      "last_update": "2026-12-06T10:09:53.652Z",
       "claim_count": 2,
       "events": [
         {
@@ -188550,7 +189325,7 @@
       "cluster_id": 629,
       "headline": "নিষিদ্ধ ছাত্রলীগ নেতার বাড়িতে ‘হরিণ ভোজ’, ১১ পুলিশ সদস্য প্রত্যাহার",
       "first_seen": "2026-12-06T09:23:21.177Z",
-      "last_update": "2026-12-06T09:23:21.179Z",
+      "last_update": "2026-12-06T10:09:53.653Z",
       "claim_count": 2,
       "events": [
         {
@@ -188950,48 +189725,651 @@
     },
     "national-635": {
       "cluster_id": 635,
-      "headline": "বেনাপোল সীমান্তে বিজিবির বাড়তি নজরদারি, রাতে সার্চলাইটে টহল",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+      "first_seen": "2026-12-06T10:09:53.643Z",
+      "last_update": "2026-12-06T10:09:53.645Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T08:17:08.000Z",
+          "kind": "evidence",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/ctg/c8fumh0kmb"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:57:17.000Z",
+          "kind": "evidence",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/chitagong/985568/%E0%A6%9A%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95-%E0%A6%A6%E0%A6%AB%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:57:17.000Z",
+          "kind": "evidence",
+          "claim_id": 95490,
+          "claim_text": "চুয়েটের উপাচার্য নিয়োগে শিক্ষকদের এক দফা দাবি",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/chitagong/985568/%E0%A6%9A%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%AA%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95-%E0%A6%A6%E0%A6%AB%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.275Z",
+          "kind": "claim",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.277Z",
+          "kind": "claim",
+          "claim_id": 95490,
+          "claim_text": "চুয়েটের উপাচার্য নিয়োগে শিক্ষকদের এক দফা দাবি"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95489,
+          "claim_text": "উপাচার্য নিয়োগ: চুয়েট শিক্ষক সমিতির কর্মবিরতি বাড়ল",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95490,
+          "claim_text": "চুয়েটের উপাচার্য নিয়োগে শিক্ষকদের এক দফা দাবি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 589,
+          "slug": "national-589",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "মার্কিন এফ-১৬ বিধ্বস্তে ইরানের হামলার আলামত নেই, তবে কে ভূপাতিত করলো"
+        },
+        {
+          "cluster_id": 442,
+          "slug": "politics-442",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
+        }
+      ]
     },
     "national-636": {
       "cluster_id": 636,
-      "headline": "জেমস বন্ড সিরিজ যেভাবে বাংলা গোয়েন্দা গল্পকে প্রভাবিত করেছে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+      "first_seen": "2026-12-06T10:09:53.645Z",
+      "last_update": "2026-12-06T10:09:53.646Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T02:23:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOc0ZTMUkzMVhmV3pyQlByNmxxbDVvM29FaEFQV3RlLW4yVENWaWh0cWhhYnNwenBybkQ5ODh2bVZlZGo2cVQyM2VMNGNYeWNWc0t4MG5XdDJWYmljQVlTUXNHMHVLMGk1eVZxZlhxdXBQQ3k2cTRmNFZOcG5rSi1hYXFJT0pYWmhJZlJBRmlhSUlvQ1l6VE5IR1l5dEdmdjBJSWZfdy1CNHRyYk9hSXJoNjZ0OUFtMTdNX0VmSUU0a3NUalJjVzhIYzBLeGhzQ1BoUU1ZQ1h3Z0ZFN1B1VDVucHRtd25Gdzc4aUN4SmhpVWdITXFHYUFicm0wOGc0MkFNZ3ZkYTJoM0dTY0ZPcVFGSGdOTXQ0LTFvZVhPaVZ6NG9wU0ROd3dwei1USWpGVmlLWDVEMlQzbFotZUpaN2FOZThXMGxjLXJ5OFhDSkxiTHJCYjZqRC1RNE41R25EWVp1Sm1BTjVtbktaSXpzY0hLc3FUUTlmUFR3M19DNEhPb2g2WFR6LUZhMFhCVm85NmtsaHc2SUtBM0lkTHNSeU4xLUFRVzRwZzFiNHNWZnhoZnY3X3NvRkNFWjF1SmtCT2tnOU8yYjFWSHg2TGgxVlBGQjk4dFEtNjJFdEM2TEh6T0d6Rk9KcGNHTGsybjRtWEs0UTZGS1VkWFdZd25UTUV2MnN6bXJFUkdMVUU3ZllPQnNSODlpM0QzdWc1NGVSMDFCN2c?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:31:48.000Z",
+          "kind": "evidence",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZjSEFvZUxJd2IyRk9PUWxEMFBSMkp5elhlVktPdGtqenctb0tLbzEzTHlaekFIUjdmX3BqNmFlRFlCQXRKemU2cDlqcGc?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:31:48.000Z",
+          "kind": "evidence",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZjSEFvZUxJd2IyRk9PUWxEMFBSMkp5elhlVktPdGtqenctb0tLbzEzTHlaekFIUjdmX3BqNmFlRFlCQXRKemU2cDlqcGc?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.278Z",
+          "kind": "claim",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.280Z",
+          "kind": "claim",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95491,
+          "claim_text": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95492,
+          "claim_text": "জিয়া হত্যা নিয়ে বেরিয়ে এলো চাঞ্চল্যকর তথ্য",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 230,
+          "slug": "national-230",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জয়পুরহাটে একদিন পর ডোবা থেকে বৃদ্ধের মরদেহ উদ্ধার"
+        },
+        {
+          "cluster_id": 182,
+          "slug": "politics-182",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জয়পুরহাটে শ্যামলী পরিবহন ও থ্রি-হুইলারের সংঘর্ষে নিহত ২"
+        },
+        {
+          "cluster_id": 135,
+          "slug": "national-signs-suggest-thomas",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
+        },
+        {
+          "cluster_id": 93,
+          "slug": "national-93",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
+        },
+        {
+          "cluster_id": 19,
+          "slug": "national-19",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গোপালগঞ্জে বিকাশ-নগদ-রকেটের সেবা চালুর নির্দেশনা চেয়ে হাইকোর্টে রিট"
+        },
+        {
+          "cluster_id": 16,
+          "slug": "national-16",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
+        }
+      ]
     },
     "national-637": {
       "cluster_id": 637,
-      "headline": "জলবায়ু সম্মেলন: ১ হাজার ৫৫ কোটি টাকার প্রতিশ্রুতি পেল বাংলাদেশ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের",
+      "first_seen": "2026-12-06T10:09:53.647Z",
+      "last_update": "2026-12-06T10:09:53.648Z",
+      "claim_count": 3,
+      "events": [
+        {
+          "ts": "2026-12-06T07:43:25.000Z",
+          "kind": "evidence",
+          "claim_id": 95493,
+          "claim_text": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/dhaka/985538/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87"
+          }
+        },
+        {
+          "ts": "2026-12-06T07:43:25.000Z",
+          "kind": "evidence",
+          "claim_id": 95494,
+          "claim_text": "কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, আহত ১০",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/dhaka/985538/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86.%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AA%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:29:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95493,
+          "claim_text": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxOMGw2amduRWVsRE1jQjY5RUU0cGhISmtuQXZKeWFuNTliOGhnaktMaUJQbHJRMEhETUI4WFl6Nmd4WGFRakdmX2tVbjhlUC1VckxEbjJtQ0Uya2thYi1DdHJqaU1BYzNLY2ZNalBsZm9wUTgxaVBnR01iUVNINVlVMWxPTjVlNjdCQjN1SmhrYzVsc19yVVpCd1RTdUx6RXI1cWF1NWkzVEFRc3ZmT051TGYxVmFzenQtVlJTZUxaaTgyYnpsYWJ0aXpMNnpqeDNpZlI2WDY0RXcwZ3FzVFRKSHRpMTBJZDA3NnVRT2oyaHdNQTVqdmo0aVB6WkpWRVo5ck41ZjRPdG9FOVBxTWF2aXZaZVdkN3BIU19aVklOLU5HdmdDbG1RRDA2Y3YyLXhqX21EUEFyelRPQ2pZNzNjUTYwaFU5WWo2U1FadFVCNVJ3TlJTNFgzN0pSRWJaZWZGTThSWm0tcVcwWUZpN3RSTkszV2JiYmZ3RzZpYVMtWndvS3h3aGt6LUkyNjR4UENZUDE4Y1RudGV5SFliallUWUEwTnJYRWw3cFA3UjhqVWZldEc3OGs5cVl1R3V2S0pnWWFVMHVDdmFGaDF3VXRxRU9EZkszWk5WcGtSUHQ5X0d5SGVaLXNwU2dPUzgtMXpsMF9Scnkwam54NVFWU2JEeDNoNzczcTNYTjk5N0VQSXRERmZtaUFybg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:29:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95495,
+          "claim_text": "ফরিদপুরে দুই পক্ষের সংঘর্ষে কৃষক নিহত, আহত ৩০",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxOMGw2amduRWVsRE1jQjY5RUU0cGhISmtuQXZKeWFuNTliOGhnaktMaUJQbHJRMEhETUI4WFl6Nmd4WGFRakdmX2tVbjhlUC1VckxEbjJtQ0Uya2thYi1DdHJqaU1BYzNLY2ZNalBsZm9wUTgxaVBnR01iUVNINVlVMWxPTjVlNjdCQjN1SmhrYzVsc19yVVpCd1RTdUx6RXI1cWF1NWkzVEFRc3ZmT051TGYxVmFzenQtVlJTZUxaaTgyYnpsYWJ0aXpMNnpqeDNpZlI2WDY0RXcwZ3FzVFRKSHRpMTBJZDA3NnVRT2oyaHdNQTVqdmo0aVB6WkpWRVo5ck41ZjRPdG9FOVBxTWF2aXZaZVdkN3BIU19aVklOLU5HdmdDbG1RRDA2Y3YyLXhqX21EUEFyelRPQ2pZNzNjUTYwaFU5WWo2U1FadFVCNVJ3TlJTNFgzN0pSRWJaZWZGTThSWm0tcVcwWUZpN3RSTkszV2JiYmZ3RzZpYVMtWndvS3h3aGt6LUkyNjR4UENZUDE4Y1RudGV5SFliallUWUEwTnJYRWw3cFA3UjhqVWZldEc3OGs5cVl1R3V2S0pnWWFVMHVDdmFGaDF3VXRxRU9EZkszWk5WcGtSUHQ5X0d5SGVaLXNwU2dPUzgtMXpsMF9Scnkwam54NVFWU2JEeDNoNzczcTNYTjk5N0VQSXRERmZtaUFybg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.281Z",
+          "kind": "claim",
+          "claim_id": 95493,
+          "claim_text": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.282Z",
+          "kind": "evidence",
+          "claim_id": 95493,
+          "claim_text": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের",
+          "detail": {
+            "source_id": "bbc-bengali",
+            "relation": "supports",
+            "url": "https://www.bbc.com/bengali/live/cm7427p17yd7t"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.283Z",
+          "kind": "claim",
+          "claim_id": 95494,
+          "claim_text": "কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, আহত ১০"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.284Z",
+          "kind": "claim",
+          "claim_id": 95495,
+          "claim_text": "ফরিদপুরে দুই পক্ষের সংঘর্ষে কৃষক নিহত, আহত ৩০"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95493,
+          "claim_text": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 100,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95494,
+          "claim_text": "কার্যক্রম নিষিদ্ধ আ.লীগ-বিএনপির সংঘর্ষে নিহত ১, আহত ১০",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95495,
+          "claim_text": "ফরিদপুরে দুই পক্ষের সংঘর্ষে কৃষক নিহত, আহত ৩০",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 599,
+          "slug": "national-599",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "চশমার চাপে নাকের দু’পাশে কালচে দাগ, র্যাশ? জানুন ঘরোয়া সামাধান"
+        },
+        {
+          "cluster_id": 577,
+          "slug": "national-577",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
+        },
+        {
+          "cluster_id": 458,
+          "slug": "national-458",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "প্রধানমন্ত্রী তারেক রহমানের জনসভায় প্রবেশের সময় ব্যাগে চাকু, আটক ১"
+        },
+        {
+          "cluster_id": 404,
+          "slug": "national-404",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "নাটোর ও রাজশাহীর মালিকদের দ্বন্দ্বে বাস চলাচল বন্ধ"
+        },
+        {
+          "cluster_id": 396,
+          "slug": "politics-396",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
+        },
+        {
+          "cluster_id": 372,
+          "slug": "national-372",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
+        }
+      ]
     },
     "national-638": {
       "cluster_id": 638,
-      "headline": "টানা ৯ দফা কমার পর এবার সোনার দাম বাড়ল",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+      "first_seen": "2026-12-06T10:09:53.649Z",
+      "last_update": "2026-12-06T10:09:53.650Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T08:19:58.000Z",
+          "kind": "evidence",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WR1BZRGRtSmlwNTYzNzI4MTJWbTExdzNzTWg0M3VlNEZUWWJqZk5HWk5ETTdsMjhGTmFuWnB6UkdrN3l2UDgwcWhkaGpiNTBVaXlN?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:19:34.000Z",
+          "kind": "evidence",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UbXhsMXlNRDlBU21IZXBHZzU3QXQtQjgtNlc5ajdIbnM4TUNrQm91VW8yZTlQaWljQy1RZ0kyamhack1neWh1amMxbUhpd28?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:19:34.000Z",
+          "kind": "evidence",
+          "claim_id": 95497,
+          "claim_text": "কেএনএফের সঙ্গে কাদের-নানকদের সম্পর্ক থাকতে পারে: রাশেদ খাঁন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UbXhsMXlNRDlBU21IZXBHZzU3QXQtQjgtNlc5ajdIbnM4TUNrQm91VW8yZTlQaWljQy1RZ0kyamhack1neWh1amMxbUhpd28?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.286Z",
+          "kind": "claim",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.287Z",
+          "kind": "claim",
+          "claim_id": 95497,
+          "claim_text": "কেএনএফের সঙ্গে কাদের-নানকদের সম্পর্ক থাকতে পারে: রাশেদ খাঁন"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95496,
+          "claim_text": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95497,
+          "claim_text": "কেএনএফের সঙ্গে কাদের-নানকদের সম্পর্ক থাকতে পারে: রাশেদ খাঁন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 432,
+          "slug": "politics-432",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মোটরসাইকেলের হেলমেট ব্যবহার নিয়ে মানতে হবে যেসব নির্দেশনা"
+        },
+        {
+          "cluster_id": 373,
+          "slug": "politics-373",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ঢাবি শিক্ষার্থী থেকে যেভাবে পাহাড়ি সশস্ত্র সংগঠনের নেতৃত্বে নাথান বম"
+        },
+        {
+          "cluster_id": 243,
+          "slug": "national-243",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বাংলাদেশ সীমান্তে ‘দেখামাত্র গুলির’ নির্দেশ জারির সুপারিশ ভারতে"
+        },
+        {
+          "cluster_id": 213,
+          "slug": "sports-213",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "পরিচয় মিলেছে বান্দরবানে নিহত সেনাসদস্যের"
+        },
+        {
+          "cluster_id": 209,
+          "slug": "opinion-209",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
+        },
+        {
+          "cluster_id": 199,
+          "slug": "national-199",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
+        }
+      ]
     },
     "national-639": {
       "cluster_id": 639,
-      "headline": "বিদেশে বসে বাংলাদেশকে অস্থিতিশীল করার ষড়যন্ত্রের বিরুদ্ধে রুখে দাঁড়াতে হবে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস",
+      "first_seen": "2026-12-06T10:09:53.656Z",
+      "last_update": "2026-12-06T10:09:53.657Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-06T02:28:30.000Z",
+          "kind": "evidence",
+          "claim_id": 95498,
+          "claim_text": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZ1VWVGQ5dG1DMld5N2NzWUFFeHpFNkRYYlNraTR0QVdYZ0VmQ29zVFNQUHFhV1pOMUR1MXF5YlFaUV9pTF9tbXBHZVMtRWY0elh0VlM4djFEUks2dUNBYk40ZHE2ZThZNkZv?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T02:28:30.000Z",
+          "kind": "evidence",
+          "claim_id": 95499,
+          "claim_text": "ঢাকায় কেমন শীত থাকবে, জানাল আবহাওয়া অফিস",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZ1VWVGQ5dG1DMld5N2NzWUFFeHpFNkRYYlNraTR0QVdYZ0VmQ29zVFNQUHFhV1pOMUR1MXF5YlFaUV9pTF9tbXBHZVMtRWY0elh0VlM4djFEUks2dUNBYk40ZHE2ZThZNkZv?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T04:58:20.000Z",
+          "kind": "evidence",
+          "claim_id": 95498,
+          "claim_text": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xVFV3bWNzdXVZTy1wTVlGMGdhUDhwUDFPNFhsRndaaWVnZm1MQmFmS2draFBkRE1LWkx4Rm5TeDN4X1ZGTXNrWC12WWxpUTg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.288Z",
+          "kind": "claim",
+          "claim_id": 95498,
+          "claim_text": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.290Z",
+          "kind": "claim",
+          "claim_id": 95499,
+          "claim_text": "ঢাকায় কেমন শীত থাকবে, জানাল আবহাওয়া অফিস"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95498,
+          "claim_text": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95499,
+          "claim_text": "ঢাকায় কেমন শীত থাকবে, জানাল আবহাওয়া অফিস",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 523,
+          "slug": "national-523",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আ.লীগের শিক্ষাবিষয়ক সম্পাদক গ্রেপ্তার"
+        },
+        {
+          "cluster_id": 514,
+          "slug": "politics-514",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "বান্দরবান সীমান্তে অভিযান চলছে, স্বরাষ্ট্রমন্ত্রী বললেন দুই দেশ জড়িত, নতুন ভিডিও কেএনএফ-এর"
+        },
+        {
+          "cluster_id": 432,
+          "slug": "politics-432",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "মোটরসাইকেলের হেলমেট ব্যবহার নিয়ে মানতে হবে যেসব নির্দেশনা"
+        },
+        {
+          "cluster_id": 418,
+          "slug": "politics-418",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "সীমান্তে হামলার জবাব দেওয়া হবে, শহীদদের রক্তের বদলা নেওয়ার ঘোষণা"
+        },
+        {
+          "cluster_id": 337,
+          "slug": "national-337",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
+        },
+        {
+          "cluster_id": 310,
+          "slug": "national-310",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
+        }
+      ]
     },
     "national-64": {
       "cluster_id": 64,
@@ -189074,47 +190452,197 @@
     },
     "national-640": {
       "cluster_id": 640,
-      "headline": "গোপালগঞ্জ সদরের পর কোটালীপাড়াতেও কার্যক্রম নিষিদ্ধ আওয়ামী লীগের দুই পক্ষে সংঘর্ষ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+      "first_seen": "2026-12-06T10:09:54.063Z",
+      "last_update": "2026-12-06T10:09:54.065Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:52:25.000Z",
+          "kind": "evidence",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/britannica-dominated-knowledge-world-before-google/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.291Z",
+          "kind": "claim",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-641": {
       "cluster_id": 641,
-      "headline": "শিক্ষার অধিকারবিষয়ক জাতিসংঘের বিশেষ র্যাপোর্টিয়ারের প্রথম বাংলাদেশ সফর শুরু",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+      "first_seen": "2026-12-06T10:09:54.066Z",
+      "last_update": "2026-12-06T10:09:54.067Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:46:24.000Z",
+          "kind": "evidence",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/rohingya-repatriation-needs-national-consensus/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.293Z",
+          "kind": "claim",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-642": {
       "cluster_id": 642,
-      "headline": "এইচএসসির উত্তরপত্র পুনঃনিরীক্ষণের ফল আজ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+      "first_seen": "2026-12-06T10:09:54.068Z",
+      "last_update": "2026-12-06T10:09:54.069Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:39:08.000Z",
+          "kind": "evidence",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/politics/dddxp4fq8k"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.294Z",
+          "kind": "claim",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-643": {
       "cluster_id": 643,
-      "headline": "যৌথ সামরিক মহড়া পরিদর্শনে স্বর্ণদ্বীপ যাচ্ছেন প্রধানমন্ত্রী",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর",
+      "first_seen": "2026-12-06T10:09:54.070Z",
+      "last_update": "2026-12-06T10:09:54.070Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:38:50.000Z",
+          "kind": "evidence",
+          "claim_id": 95503,
+          "claim_text": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/washington-post-149-years/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.296Z",
+          "kind": "claim",
+          "claim_id": 95503,
+          "claim_text": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95503,
+          "claim_text": "কাগজের পাতা থেকে ডিজিটাল দুনিয়া: ওয়াশিংটন পোস্টের ১৪৯ বছর",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-644": {
       "cluster_id": 644,
-      "headline": "শ্রমিকদের মজুরি বোর্ড গঠন ও কার্যক্রম রোববার থেকে শুরু: শ্রমমন্ত্রী",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল",
+      "first_seen": "2026-12-06T10:09:54.071Z",
+      "last_update": "2026-12-06T10:09:54.072Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:28:57.000Z",
+          "kind": "evidence",
+          "claim_id": 95504,
+          "claim_text": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/district/oqg3l3v3y4"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.297Z",
+          "kind": "claim",
+          "claim_id": 95504,
+          "claim_text": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95504,
+          "claim_text": "চট্টগ্রাম বিশ্ববিদ্যালয়ে ভর্তির যোগ্যতা কমল, থাকছে পোষ্য কোটা, আরও যা জানা গেল",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-645": {
@@ -190185,6 +191713,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -190223,14 +191759,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -194414,6 +195942,22 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -194428,22 +195972,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কেএনএফের গুলিতে নিহত তিন বিজিবি সদস্যের মরদেহ পৌঁছাল গ্রামের বাড়িতে"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
-        },
-        {
-          "cluster_id": 458,
-          "slug": "national-458",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "প্রধানমন্ত্রী তারেক রহমানের জনসভায় প্রবেশের সময় ব্যাগে চাকু, আটক ১"
         }
       ]
     },
@@ -195550,11 +197078,41 @@
     },
     "national-andy-burnham-to": {
       "cluster_id": 641,
-      "headline": "Andy Burnham to fight next election with plan for NHS-style care service",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+      "first_seen": "2026-12-06T10:09:54.066Z",
+      "last_update": "2026-12-06T10:09:54.067Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:46:24.000Z",
+          "kind": "evidence",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/rohingya-repatriation-needs-national-consensus/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.293Z",
+          "kind": "claim",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95501,
+          "claim_text": "রোহিঙ্গা প্রত্যাবাসনে জাতীয় ঐকমত্য গড়ে তোলার আহ্বান, প্রয়োজনে লংমার্চ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-apec-summit-live": {
@@ -197572,6 +199130,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
         {
           "cluster_id": 173,
           "slug": "sports-173",
@@ -201588,7 +203154,7 @@
       "cluster_id": 560,
       "headline": "প্রধানমন্ত্রীর জনসভাকে সফল করতে নেতাকর্মীদের ঐক্যবদ্ধভাবে কাজ করতে হবে",
       "first_seen": "2026-12-06T02:48:42.717Z",
-      "last_update": "2026-12-06T09:23:21.187Z",
+      "last_update": "2026-12-06T10:09:53.658Z",
       "claim_count": 2,
       "events": [
         {
@@ -203025,6 +204591,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -203063,14 +204637,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -206812,6 +208378,14 @@
           "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
         },
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 590,
           "slug": "national-trump-reportedly-rejects",
           "actor_links": 0,
@@ -206842,14 +208416,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "মোকামতলা উপজেলা, পৌরসভা ও থানার উদ্বোধন করলেন প্রধানমন্ত্রী"
-        },
-        {
-          "cluster_id": 432,
-          "slug": "politics-432",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "মোটরসাইকেলের হেলমেট ব্যবহার নিয়ে মানতে হবে যেসব নির্দেশনা"
         }
       ]
     },
@@ -209687,6 +211253,14 @@
       ],
       "related": [
         {
+          "cluster_id": 636,
+          "slug": "national-636",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
+        },
+        {
           "cluster_id": 230,
           "slug": "national-230",
           "actor_links": 0,
@@ -209725,14 +211299,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "এটিএম-সিআরএম বুথের নিরাপত্তা বাড়াতে বাংলাদেশ ব্যাংকের নির্দেশ"
-        },
-        {
-          "cluster_id": 442,
-          "slug": "politics-442",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         }
       ]
     },
@@ -209842,6 +211408,14 @@
       ],
       "related": [
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -209880,14 +211454,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ঢাকা ও আশপাশের এলাকার শীত নিয়ে নতুন বার্তা"
-        },
-        {
-          "cluster_id": 310,
-          "slug": "national-310",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নীলফামারীতে সড়কে প্রাণ গেল মেধাবী ছাত্রের"
         }
       ]
     },
@@ -210063,6 +211629,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -210101,14 +211675,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "দেশে ফের বাড়ল স্বর্ণের দাম"
-        },
-        {
-          "cluster_id": 199,
-          "slug": "national-199",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
         }
       ]
     },
@@ -211170,6 +212736,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -211208,14 +212782,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -211903,20 +213469,20 @@
           "headline": "টাঙ্গাইলে ট্রেন দুর্ঘটনায় পাঁচটি বগি লাইনচ্যুত, ট্রাকের চালক ও হেলপার গুরুতর আহত"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 626,
           "slug": "sports-626",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন"
-        },
-        {
-          "cluster_id": 620,
-          "slug": "national-620",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "গাজীপুরে জোড় ইজতেমায় অংশ নিতে আসা দু’জনের মৃত্যু"
         }
       ]
     },
@@ -215613,6 +217179,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -215651,14 +217225,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -216068,6 +217634,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -216106,14 +217680,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -217582,12 +219148,12 @@
           "headline": "বান্দরবান সীমান্তে কেএনএফের সঙ্গে গোলাগুলিতে সেনাসদস্য নিহত, বিজিবির ৪ সদস্যসহ নিখোঁজ ৬"
         },
         {
-          "cluster_id": 598,
-          "slug": "national-598",
+          "cluster_id": 639,
+          "slug": "national-639",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "কেএনএফের গুলিতে নিহত তিন বিজিবি সদস্যের মরদেহ পৌঁছাল গ্রামের বাড়িতে"
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
         }
       ]
     },
@@ -218048,6 +219614,22 @@
           "headline": "মোটরসাইকেল কিনলেই দুটি মানসম্মত হেলমেট, ব্যবহারের মেয়াদ পাঁচ বছর"
         },
         {
+          "cluster_id": 639,
+          "slug": "national-639",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "শীতের মধ্যেই বৃষ্টি নিয়ে দুঃসংবাদ দিল আবহাওয়া অফিস"
+        },
+        {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 523,
           "slug": "national-523",
           "actor_links": 0,
@@ -218070,22 +219652,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "মোকামতলা উপজেলা, পৌরসভা ও থানার উদ্বোধন করলেন প্রধানমন্ত্রী"
-        },
-        {
-          "cluster_id": 498,
-          "slug": "national-498",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "গোপালগঞ্জে অনুকূল পরিবেশ নেই : জুনিয়র বৃত্তি পরীক্ষাও সরল মাদারীপুর-ফরিদপুরে"
-        },
-        {
-          "cluster_id": 497,
-          "slug": "national-497",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "প্রতিটি ফোঁটা রক্তের বদলা নেওয়া হবে, বিজিবি সদস্যদের জানাজায় স্বরাষ্ট্রমন্ত্রী"
         }
       ]
     },
@@ -218440,20 +220006,20 @@
           "headline": "বান্দরবানে সন্ত্রাসী হামলায় নিরাপত্তা বাহিনীর সদস্য নিহতের প্রতিবাদে খাগড়াছড়িতে বিক্ষোভ"
         },
         {
-          "cluster_id": 602,
-          "slug": "politics-602",
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
+          "cluster_id": 636,
+          "slug": "national-636",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "বাসের ধাক্কায় প্রাণ গেল ব্যাংক কর্মকর্তা ও তাঁর স্ত্রী, বেঁচে গেল দুই বছরের শিশু"
-        },
-        {
-          "cluster_id": 599,
-          "slug": "national-599",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "চশমার চাপে নাকের দু’পাশে কালচে দাগ, র্যাশ? জানুন ঘরোয়া সামাধান"
+          "headline": "জামিনে বেরিয়ে টাকা নিয়ে বিরোধে পিটিয়ে হত্যা"
         }
       ]
     },
@@ -220141,7 +221707,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -223057,8 +224623,8 @@
       "cluster_id": 583,
       "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
       "first_seen": "2026-12-06T06:07:26.884Z",
-      "last_update": "2026-12-06T09:23:21.163Z",
-      "claim_count": 6,
+      "last_update": "2026-12-06T10:09:53.643Z",
+      "claim_count": 7,
       "events": [
         {
           "ts": "2026-12-06T02:48:05.000Z",
@@ -223282,6 +224848,46 @@
           "kind": "verify",
           "claim_id": 86088,
           "claim_text": "কেএনএফ যেভাবে বারবার আলোচনায় এসেছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 83818,
+          "claim_text": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.176Z",
+          "kind": "claim",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
           "detail": {
             "status": "SINGLE_SOURCE",
             "from": null,
@@ -223768,7 +225374,7 @@
       "cluster_id": 609,
       "headline": "গম্ভীরের মন্তব্যে দুই রাত ঘুম হয়নি কপিলের, বললেন, ‘নিচু মানসিকতার পরিচয়’",
       "first_seen": "2026-12-06T07:44:49.915Z",
-      "last_update": "2026-12-06T09:23:21.180Z",
+      "last_update": "2026-12-06T10:09:53.653Z",
       "claim_count": 2,
       "events": [
         {
@@ -224335,11 +225941,80 @@
     },
     "politics-640": {
       "cluster_id": 640,
-      "headline": "দিল্লিতে আন্দোলনে দমন ও গণগ্রেফতার বন্ধে শাহবাগে মশাল মিছিল",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+      "first_seen": "2026-12-06T10:09:54.063Z",
+      "last_update": "2026-12-06T10:09:54.065Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:52:25.000Z",
+          "kind": "evidence",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/britannica-dominated-knowledge-world-before-google/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.291Z",
+          "kind": "claim",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
+    "politics-642": {
+      "cluster_id": 642,
+      "headline": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+      "first_seen": "2026-12-06T10:09:54.068Z",
+      "last_update": "2026-12-06T10:09:54.069Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:39:08.000Z",
+          "kind": "evidence",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/politics/dddxp4fq8k"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.294Z",
+          "kind": "claim",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95502,
+          "claim_text": "সরকারের উদ্দেশে জামায়াত আমির: বিভক্তির পথে হাঁটতে চাইলে ঐক্যের ডাক দিবেন না",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-653": {
@@ -224753,6 +226428,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -224791,14 +226474,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -227585,6 +229260,14 @@
           "headline": "নাম হারিয়ে সবাই শুধুই ‘বিবি’! আফগানিস্তানের ভাইরাল খবরের পেছনের অজানা সত্য"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 628,
           "slug": "national-628",
           "actor_links": 0,
@@ -227605,7 +229288,7 @@
           "slug": "sports-583",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 6,
+          "claim_count": 7,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
         },
         {
@@ -227615,14 +229298,6 @@
           "source_links": 2,
           "claim_count": 9,
           "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী"
-        },
-        {
-          "cluster_id": 541,
-          "slug": "national-541",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "ফায়ারিং স্কোয়াডে কার্যকর হলো সাবেক মার্কিন সামরিক কর্মকর্তা নিদাল হাসানের মৃত্যুদণ্ড"
         }
       ]
     },
@@ -229277,6 +230952,14 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 602,
           "slug": "politics-602",
           "actor_links": 0,
@@ -229307,14 +230990,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আজ রাজধানীর যেসব এলাকার মার্কেট-দোকানপাট বন্ধ"
-        },
-        {
-          "cluster_id": 577,
-          "slug": "national-577",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইফোনের লোভে ভাতিজাকে হত্যা, বিক্রি করতে গিয়ে আটক চাচা"
         }
       ]
     },
@@ -229415,6 +231090,14 @@
       ],
       "related": [
         {
+          "cluster_id": 638,
+          "slug": "national-638",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "‘কাদের-নানকদের সঙ্গে কেএনএফের সন্ত্রাসীদের সমঝোতার সন্দেহ এড়ানো যায় না’"
+        },
+        {
           "cluster_id": 432,
           "slug": "politics-432",
           "actor_links": 0,
@@ -229453,14 +231136,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "ভারতে বিভিন্ন মেয়াদে কারাভোগ শেষে দেশে ফিরলেন ৪১ বাংলাদেশি"
-        },
-        {
-          "cluster_id": 191,
-          "slug": "politics-191",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মাদ্রাসায় দুই শিক্ষকের সঙ্গে আপত্তিকর ভিডিও ভাইরাল, মুখ খুললেন সেই নারী"
         }
       ]
     },
@@ -230075,20 +231750,20 @@
           "headline": "টাঙ্গাইলে ট্রেন দুর্ঘটনায় পাঁচটি বগি লাইনচ্যুত, ট্রাকের চালক ও হেলপার গুরুতর আহত"
         },
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 626,
           "slug": "sports-626",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন"
-        },
-        {
-          "cluster_id": 620,
-          "slug": "national-620",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "গাজীপুরে জোড় ইজতেমায় অংশ নিতে আসা দু’জনের মৃত্যু"
         }
       ]
     },
@@ -232567,6 +234242,14 @@
       ],
       "related": [
         {
+          "cluster_id": 637,
+          "slug": "national-637",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ইসরায়েলি হামলায় হামাসের সামরিক প্রধান নিহত, দাবি আইডিএফের"
+        },
+        {
           "cluster_id": 599,
           "slug": "national-599",
           "actor_links": 0,
@@ -232605,14 +234288,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "হোয়াইট হাউসের নতুন প্রেস সেক্রেটারি হিসেবে মাইকেল ওয়ালৎসকে নিয়োগ দিলেন ট্রাম্প"
-        },
-        {
-          "cluster_id": 372,
-          "slug": "national-372",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "লক্ষ্মীপুরে বিয়েবাড়িতে মুখোশধারীদের হামলা-গুলি ও গাড়ি ভাঙচুর"
         }
       ]
     },
@@ -235639,8 +237314,8 @@
       "cluster_id": 583,
       "headline": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
       "first_seen": "2026-12-06T06:07:26.884Z",
-      "last_update": "2026-12-06T09:23:21.163Z",
-      "claim_count": 6,
+      "last_update": "2026-12-06T10:09:53.643Z",
+      "claim_count": 7,
       "events": [
         {
           "ts": "2026-12-06T02:48:05.000Z",
@@ -235870,6 +237545,46 @@
             "confidence": 33,
             "reason": "verify"
           }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 83818,
+          "claim_text": "ফায়ারিং স্কোয়াডে গুলি করে সেই নিদাল হাসানের মৃত্যুদণ্ড কার্যকর করল মার্কিন সামরিক বাহিনী",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T09:30:00.000Z",
+          "kind": "evidence",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/54c7xyhvox"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.176Z",
+          "kind": "claim",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95413,
+          "claim_text": "পার্কে মাটিচাপা দেওয়া ছিল উর্বশীর মরদেহ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
         }
       ],
       "related": [
@@ -235954,7 +237669,7 @@
       "cluster_id": 609,
       "headline": "গম্ভীরের মন্তব্যে দুই রাত ঘুম হয়নি কপিলের, বললেন, ‘নিচু মানসিকতার পরিচয়’",
       "first_seen": "2026-12-06T07:44:49.915Z",
-      "last_update": "2026-12-06T09:23:21.180Z",
+      "last_update": "2026-12-06T10:09:53.653Z",
       "claim_count": 2,
       "events": [
         {
@@ -236166,7 +237881,7 @@
       "cluster_id": 626,
       "headline": "তারেক মাসুদের জন্মবার্ষিকীতে ভাঙ্গায় ম্যুরাল উদ্বোধন",
       "first_seen": "2026-12-06T09:23:21.164Z",
-      "last_update": "2026-12-06T09:23:21.166Z",
+      "last_update": "2026-12-06T10:09:53.651Z",
       "claim_count": 2,
       "events": [
         {
@@ -240159,6 +241874,45 @@
           "kind": "verify",
           "claim_id": 90769,
           "claim_text": "অর্থনৈতিক প্রবৃদ্ধি কমতে পারে, স্থিতিশীলতাকে অগ্রাধিকার দিচ্ছে সরকার: অর্থমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
+    "tech-640": {
+      "cluster_id": 640,
+      "headline": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+      "first_seen": "2026-12-06T10:09:54.063Z",
+      "last_update": "2026-12-06T10:09:54.065Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-06T09:52:25.000Z",
+          "kind": "evidence",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/britannica-dominated-knowledge-world-before-google/"
+          }
+        },
+        {
+          "ts": "2026-12-06T10:31:13.291Z",
+          "kind": "claim",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা"
+        },
+        {
+          "ts": "2026-12-06T10:31:13.383Z",
+          "kind": "verify",
+          "claim_id": 95500,
+          "claim_text": "গুগলের আগে জ্ঞানের দুনিয়ায় রাজত্ব করত যে ব্রিটানিকা",
           "detail": {
             "status": "SINGLE_SOURCE",
             "from": null,
