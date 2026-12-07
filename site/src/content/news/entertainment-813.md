@@ -4,7 +4,7 @@ seoTitle: "বিগ বসের ফাইনালে ‘সা রে গা 
 excerpt: "সব মিলিয়ে ২০ জন প্রতিযোগীর মধ্য থেকে আজ ৬ ডিসেম্বর শেষ পর্যন্ত টিকে ছিলেন দুর্নিবার সাহা ও রাজবীর দে। ২০১৫ সালে জি বাংলার জনপ্রিয় গানের প্রতিযোগিতা ‘সা রে গা মা পা’য় অংশ নিয়ে দর্শক"
 seoDescription: "সব মিলিয়ে ২০ জন প্রতিযোগীর মধ্য থেকে আজ ৬ ডিসেম্বর শেষ পর্যন্ত টিকে ছিলেন দুর্নিবার সাহা ও রাজবীর দে। ২০১৫ সালে জি বাংলার জনপ্রিয় গানের প্রতিযোগিতা ‘সা রে…"
 date: 2026-12-07T02:00:00.000Z
-publishedAt: 2026-12-07T03:36:07.961Z
+publishedAt: 2026-12-07T03:30:54.093Z
 developing: true
 category: "entertainment"
 tags: ["barishal"]
@@ -25,7 +25,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-07T03:36:07.645Z"
+  evaluatedAt: "2026-12-07T03:30:53.780Z"
   clusterId: 813
   claimIds:
     - 149072
@@ -40,7 +40,7 @@ publication:
   slug: "entertainment-813"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-07T03:36:07.645Z"
+  checkedAt: "2026-12-07T03:30:53.780Z"
   clusterId: 813
   claimIds:
     - 149072

@@ -4,7 +4,7 @@ seoTitle: "চ্যাটজিপিটি প্লাস ব্যবহা�
 excerpt: "চ্যাটজিপিটি প্লাস ব্যবহারকারীদের জন্য ‘ডটস’ নামের নতুন এআই এজেন্ট ব্যবহারের সুযোগ চালু করেছে ওপেনএআই। জিপিটি-৬ অ্যাস্ট্রা মডেলচালিত এসব এজেন্টের প্রতিটির জন্য রয়েছে আলাদা ক্লাউড কম"
 seoDescription: "চ্যাটজিপিটি প্লাস ব্যবহারকারীদের জন্য ‘ডটস’ নামের নতুন এআই এজেন্ট ব্যবহারের সুযোগ চালু করেছে ওপেনএআই। জিপিটি-৬ অ্যাস্ট্রা মডেলচালিত এসব এজেন্টের প্রতিটির …"
 date: 2026-12-07T02:00:00.000Z
-publishedAt: 2026-12-07T03:36:07.932Z
+publishedAt: 2026-12-07T03:30:54.064Z
 developing: true
 category: "tech"
 tags: ["technology"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-07T03:36:07.645Z"
+  evaluatedAt: "2026-12-07T03:30:53.780Z"
   clusterId: 814
   claimIds:
     - 149073
@@ -43,7 +43,7 @@ publication:
   slug: "tech-814"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-07T03:36:07.645Z"
+  checkedAt: "2026-12-07T03:30:53.780Z"
   clusterId: 814
   claimIds:
     - 149073
