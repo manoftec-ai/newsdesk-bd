@@ -4,7 +4,7 @@ seoTitle: "আধিপত্যবাদ ও ফ্যাসিবাদ মো
 excerpt: "ভারতীয় আধিপত্যবাদ ও আওয়ামী লীগের ফ্যাসিবাদ মোকাবিলায় রাজনৈতিক দলগুলোর মধ্যে শর্তহীন জাতীয় ঐক্য গড়ে তোলার আহ্বান জানিয়েছেন প্রধানমন্ত্রী তারেক রহমানের রাজনৈতিক সহকারী মুহাম্মদ রাশেদ"
 seoDescription: "ভারতীয় আধিপত্যবাদ ও আওয়ামী লীগের ফ্যাসিবাদ মোকাবিলায় রাজনৈতিক দলগুলোর মধ্যে শর্তহীন জাতীয় ঐক্য গড়ে তোলার আহ্বান জানিয়েছেন প্রধানমন্ত্রী তারেক রহমানের রাজন…"
 date: 2026-12-07T13:52:53.000Z
-publishedAt: 2026-12-07T15:27:07.685Z
+publishedAt: 2026-12-07T15:20:45.731Z
 developing: true
 category: "national"
 tags: ["bangladesh"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-07T15:27:07.408Z"
+  evaluatedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 940
   claimIds:
     - 192588
@@ -43,7 +43,7 @@ publication:
   slug: "national-940"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-07T15:27:07.408Z"
+  checkedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 940
   claimIds:
     - 192588

@@ -4,7 +4,7 @@ seoTitle: "সাকার ফিশ আমদানি, প্রজনন ও 
 excerpt: "সারাদেশের স্থানীয় বাজারে সাকার ফিশ আমদানি, প্রজনন, বিক্রি, প্রদর্শন, মজুত ও সংরক্ষণের বিরুদ্ধে আইনগত ব্যবস্থা নিতে নির্দেশ দিয়েছেন হাইকোর্ট। অন্তর্বর্তীকালীন নির্দেশনা ছাড়াও ‘প্রট"
 seoDescription: "সারাদেশের স্থানীয় বাজারে সাকার ফিশ আমদানি, প্রজনন, বিক্রি, প্রদর্শন, মজুত ও সংরক্ষণের বিরুদ্ধে আইনগত ব্যবস্থা নিতে নির্দেশ দিয়েছেন হাইকোর্ট। অন্তর্বর্তীকা…"
 date: 2026-12-07T08:29:00.000Z
-publishedAt: 2026-12-07T15:27:07.720Z
+publishedAt: 2026-12-07T15:20:45.773Z
 developing: false
 category: "national"
 tags: ["education", "economy", "dhaka"]
@@ -30,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-07T15:27:07.408Z"
+  evaluatedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 885
   claimIds:
     - 176300
@@ -48,7 +48,7 @@ publication:
   slug: "national-885"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-07T15:27:07.408Z"
+  checkedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 885
   claimIds:
     - 176300

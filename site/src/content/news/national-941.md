@@ -4,7 +4,7 @@ seoTitle: "ছাত্রদলের পরিচয়ে চাঁদা চা
 excerpt: "নিজেকে ছাত্রদলের নেতা পরিচয় দিয়ে রাজশাহী নগরের মালোপাড়ায় একটি কোচিং সেন্টারে গিয়ে এক লাখ টাকা চাঁদা দাবি করেন এক যুবক। গতকাল রোববার সন্ধ্যায় ওই যুবক চাঁদার জন্য আবার কোচিং সেন্টারে"
 seoDescription: "নিজেকে ছাত্রদলের নেতা পরিচয় দিয়ে রাজশাহী নগরের মালোপাড়ায় একটি কোচিং সেন্টারে গিয়ে এক লাখ টাকা চাঁদা দাবি করেন এক যুবক। গতকাল রোববার সন্ধ্যায় ওই যুবক চাঁদা…"
 date: 2026-12-07T13:43:56.000Z
-publishedAt: 2026-12-07T15:27:07.711Z
+publishedAt: 2026-12-07T15:20:45.764Z
 developing: true
 category: "national"
 tags: ["education", "chattogram", "rajshahi"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-07T15:27:07.408Z"
+  evaluatedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 941
   claimIds:
     - 192589
@@ -43,7 +43,7 @@ publication:
   slug: "national-941"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-07T15:27:07.408Z"
+  checkedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 941
   claimIds:
     - 192589

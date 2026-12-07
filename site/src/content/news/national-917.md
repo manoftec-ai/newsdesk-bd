@@ -4,7 +4,7 @@ seoTitle: "রূপসা নদীতে ট্রলারের গতির
 excerpt: "গুলির ঘটনায় আহত চারজনকে উদ্ধার করে প্রথমে নগরীর বেসরকারি সিটি মেডিকেলে নেওয়া হয়। খুলনা জেলা বিএনপির ভারপ্রাপ্ত সদস্যসচিব মনিরুল হাসান বাপ্পী জানান, যশোরে যুবদলের একটি কর্মসূচি শেষে"
 seoDescription: "গুলির ঘটনায় আহত চারজনকে উদ্ধার করে প্রথমে নগরীর বেসরকারি সিটি মেডিকেলে নেওয়া হয়। খুলনা জেলা বিএনপির ভারপ্রাপ্ত সদস্যসচিব মনিরুল হাসান বাপ্পী জানান, যশোরে …"
 date: 2026-12-07T03:42:23.000Z
-publishedAt: 2026-12-07T15:27:07.729Z
+publishedAt: 2026-12-07T15:20:45.782Z
 developing: false
 category: "national"
 tags: ["education", "economy", "khulna", "jashore"]
@@ -30,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-07T15:27:07.408Z"
+  evaluatedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 917
   claimIds:
     - 185964
@@ -48,7 +48,7 @@ publication:
   slug: "national-917"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-07T15:27:07.408Z"
+  checkedAt: "2026-12-07T15:20:45.440Z"
   clusterId: 917
   claimIds:
     - 185964
