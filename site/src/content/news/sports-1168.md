@@ -4,7 +4,7 @@ seoTitle: "ম্যাচ পাতানো ঠেকাতে সিআইড
 excerpt: "’ ম্যাচ ফিক্সিং বন্ধ করার জন্য বাফুফে চেষ্টা করছে জানালেন ফেডারেশন সভাপতি, ‘এবার আমরা খুব চেষ্টা করছি এই অ্যান্টি-ম্যাচ ফিক্সিং বা প্রতিরোধের জায়গাটা আরেকটু জোরদার করার জন্য। ’ .ন"
 seoDescription: "’ ম্যাচ ফিক্সিং বন্ধ করার জন্য বাফুফে চেষ্টা করছে জানালেন ফেডারেশন সভাপতি, ‘এবার আমরা খুব চেষ্টা করছি এই অ্যান্টি-ম্যাচ ফিক্সিং বা প্রতিরোধের জায়গাটা আরে…"
 date: 2026-12-08T10:55:03.000Z
-publishedAt: 2026-12-08T16:49:31.455Z
+publishedAt: 2026-12-08T16:44:55.276Z
 developing: false
 category: "sports"
 tags: ["chattogram"]
@@ -31,7 +31,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-08T16:49:31.237Z"
+  evaluatedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1168
   claimIds:
     - 281841
@@ -52,7 +52,7 @@ publication:
   slug: "sports-1168"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-08T16:49:31.237Z"
+  checkedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1168
   claimIds:
     - 281841

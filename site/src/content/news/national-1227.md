@@ -4,7 +4,7 @@ seoTitle: "প্লাস্টিক বর্জ্য জমা দিয়ে
 excerpt: "বোতলজাতীয় প্লাস্টিক বর্জ্য জমা দিয়ে পাওয়া যাচ্ছে চাল, ডাল, তেল, মাছ, মুরগিসহ ১৮ ধরনের পণ্য। নাগরিকেরা পুনর্ব্যবহারযোগ্য বর্জ্য আলাদা করে জমা দিয়ে এর বিনিময়ে প্রয়োজনীয় পণ্য সংগ্রহ ক"
 seoDescription: "বোতলজাতীয় প্লাস্টিক বর্জ্য জমা দিয়ে পাওয়া যাচ্ছে চাল, ডাল, তেল, মাছ, মুরগিসহ ১৮ ধরনের পণ্য। নাগরিকেরা পুনর্ব্যবহারযোগ্য বর্জ্য আলাদা করে জমা দিয়ে এর বিনিম…"
 date: 2026-12-08T14:32:16.000Z
-publishedAt: 2026-12-08T16:49:31.432Z
+publishedAt: 2026-12-08T16:44:55.236Z
 developing: true
 category: "national"
 tags: ["dhaka"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-08T16:49:31.237Z"
+  evaluatedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1227
   claimIds:
     - 298698
@@ -43,7 +43,7 @@ publication:
   slug: "national-1227"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-08T16:49:31.237Z"
+  checkedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1227
   claimIds:
     - 298698

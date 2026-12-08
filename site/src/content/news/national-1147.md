@@ -4,7 +4,7 @@ seoTitle: "সাঁতরে তুরাগ নদ পার হওয়ার �
 excerpt: "মরদেহ উদ্ধার হওয়া ব্যক্তিরা হলেন নরসিংদীর রায়পুরা উপজেলার দড়িহারমারা গ্রামের আমির হোসেনের ছেলে মো. পারভেজ (৩২), ময়মনসিংহ সদর উপজেলার হারটি এলাকার লাল মিয়ার ছেলে শরিফুল ইসলাম (৩২), "
 seoDescription: "মরদেহ উদ্ধার হওয়া ব্যক্তিরা হলেন নরসিংদীর রায়পুরা উপজেলার দড়িহারমারা গ্রামের আমির হোসেনের ছেলে মো. পারভেজ (৩২), ময়মনসিংহ সদর উপজেলার হারটি এলাকার লাল মিয়া…"
 date: 2026-12-06T13:44:17.000Z
-publishedAt: 2026-12-08T16:49:31.469Z
+publishedAt: 2026-12-08T16:44:55.303Z
 developing: false
 category: "national"
 tags: ["transport", "dhaka", "khulna"]
@@ -33,7 +33,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-08T16:49:31.237Z"
+  evaluatedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1147
   claimIds:
     - 273704
@@ -57,7 +57,7 @@ publication:
   slug: "national-1147"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-08T16:49:31.237Z"
+  checkedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1147
   claimIds:
     - 273704

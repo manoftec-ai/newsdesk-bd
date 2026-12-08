@@ -4,7 +4,7 @@ seoTitle: "দেশের আকাশসীমায় ভারতের ড
 excerpt: "বাংলাদেশের আকাশে ভারতের ৯ ড্রোন, যে প্রতিক্রিয়া এনসিপির পরাজিত শক্তির ষড়যন্ত্রের বিষয়ে সতর্ক থাকার আহ্বান রিজভীর মৃত্যুদণ্ডপ্রাপ্ত হাসিনার পক্ষে বয়ান তৈরির চেষ্টা, মস্কো ফেরত তরুণী"
 seoDescription: "বাংলাদেশের আকাশে ভারতের ৯ ড্রোন, যে প্রতিক্রিয়া এনসিপির পরাজিত শক্তির ষড়যন্ত্রের বিষয়ে সতর্ক থাকার আহ্বান রিজভীর মৃত্যুদণ্ডপ্রাপ্ত হাসিনার পক্ষে বয়ান তৈরি…"
 date: 2026-12-08T11:53:36.000Z
-publishedAt: 2026-12-08T16:49:31.447Z
+publishedAt: 2026-12-08T16:44:55.261Z
 developing: false
 category: "politics"
 tags: ["dhaka"]
@@ -30,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-08T16:49:31.237Z"
+  evaluatedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1188
   claimIds:
     - 290156
@@ -48,7 +48,7 @@ publication:
   slug: "politics-1188"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-08T16:49:31.237Z"
+  checkedAt: "2026-12-08T16:44:54.922Z"
   clusterId: 1188
   claimIds:
     - 290156
