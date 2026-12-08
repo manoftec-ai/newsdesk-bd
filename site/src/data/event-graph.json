@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "generatedBy": "tools/event_graph.mjs",
-    "storyCount": 10665,
+    "storyCount": 10667,
     "kinds": [
       "claim",
       "evidence",
@@ -1262,8 +1262,8 @@
       "cluster_id": 1025,
       "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার",
       "first_seen": "2026-12-07T21:56:38.900Z",
-      "last_update": "2026-12-07T21:56:38.903Z",
-      "claim_count": 3,
+      "last_update": "2026-12-08T00:35:33.833Z",
+      "claim_count": 4,
       "events": [
         {
           "ts": "2026-12-06T17:18:32.000Z",
@@ -1307,6 +1307,28 @@
             "source_id": "kalerkantho",
             "relation": "supports",
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pN051NTJkOTEzSmUwUWVIcVdnNWZEOXlSeWx3c2xSX08tcElUMVpoaFpkeHp6bDJvUVlaZTRZQ3hPaFFBNGFSQnNrbGloWWt3VllDU0lKZHRyVENSdjJmNGhpa0xmNm1NX1l3TU40a0VnRkQy?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T16:36:45.000Z",
+          "kind": "evidence",
+          "claim_id": 220566,
+          "claim_text": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/ecz88sffz5"
+          }
+        },
+        {
+          "ts": "2026-12-07T16:36:45.000Z",
+          "kind": "evidence",
+          "claim_id": 227824,
+          "claim_text": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/ecz88sffz5"
           }
         },
         {
@@ -1373,16 +1395,42 @@
             "confidence": 33,
             "reason": "verify"
           }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.648Z",
+          "kind": "claim",
+          "claim_id": 227824,
+          "claim_text": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227824,
+          "claim_text": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
         }
       ],
       "related": [
         {
           "cluster_id": 1034,
           "slug": "national-1034",
-          "actor_links": 0,
+          "actor_links": 1,
           "source_links": 3,
-          "claim_count": 6,
+          "claim_count": 8,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
+        },
+        {
+          "cluster_id": 901,
+          "slug": "national-901",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার"
         },
         {
           "cluster_id": 939,
@@ -1415,14 +1463,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "পার্বত্য চট্টগ্রামে সশস্ত্র গোষ্ঠীর বিরুদ্ধে অভিযান অব্যাহত রাখার নির্দেশ সেনাপ্রধানের"
-        },
-        {
-          "cluster_id": 1016,
-          "slug": "politics-1016",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "যুবলীগ নেতা রবিউল ইসলাম গ্রেপ্তার"
         }
       ]
     },
@@ -1762,20 +1802,169 @@
     },
     "economy-1044": {
       "cluster_id": 1044,
-      "headline": "অর্থমন্ত্রী: বিশ্বব্যাংক থেকে অতিরিক্ত ১০ বিলিয়ন ডলার ঋণ নিয়ে আলোচনা চলছে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+      "first_seen": "2026-12-08T00:35:33.829Z",
+      "last_update": "2026-12-08T00:35:33.830Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzUHhGa3ZQU1hfYkh2VThKSWVrMDBYMEFZTTFGSmFuZnM1a0cwV0JIUjN3cEdsZ1RLRld2LTlTMGh3RVdjOGkyYktQYmJpNmZLeEE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227858,
+          "claim_text": "গণপূর্ত কমপ্লেক্সে তালা দিলেন শেকৃবি শিক্ষার্থীরা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzUHhGa3ZQU1hfYkh2VThKSWVrMDBYMEFZTTFGSmFuZnM1a0cwV0JIUjN3cEdsZ1RLRld2LTlTMGh3RVdjOGkyYktQYmJpNmZLeEE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T19:03:38.000Z",
+          "kind": "evidence",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/635hneyaz8"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.691Z",
+          "kind": "claim",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.692Z",
+          "kind": "claim",
+          "claim_id": 227858,
+          "claim_text": "গণপূর্ত কমপ্লেক্সে তালা দিলেন শেকৃবি শিক্ষার্থীরা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227858,
+          "claim_text": "গণপূর্ত কমপ্লেক্সে তালা দিলেন শেকৃবি শিক্ষার্থীরা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1011,
+          "slug": "sports-1011",
+          "actor_links": 3,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা"
+        },
+        {
+          "cluster_id": 989,
+          "slug": "national-989",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "তুরাগ নদ থেকে ২ মরদেহ উদ্ধার"
+        },
+        {
+          "cluster_id": 975,
+          "slug": "national-975",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গঙ্গার পানিবণ্টন চুক্তি নবায়ন নিয়ে চিঠির জবাব দিয়েছে ভারত ও অন্যান্য খবর"
+        },
+        {
+          "cluster_id": 939,
+          "slug": "national-939",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "আমাদের লোকজনকে ফেরত দাও, না হলে পরিণাম ভালো হবে না, কেএনএফের উদ্দেশে পররাষ্ট্র প্রতিমন্ত্রী"
+        },
+        {
+          "cluster_id": 497,
+          "slug": "national-497",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "প্রতিটি ফোঁটা রক্তের বদলা নেওয়া হবে, বিজিবি সদস্যদের জানাজায় স্বরাষ্ট্রমন্ত্রী"
+        },
+        {
+          "cluster_id": 453,
+          "slug": "politics-453",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গঙ্গা চুক্তির অগ্রগতি না হলে ভারতের সঙ্গে কোনো কূটনৈতিক সম্পর্ক রাখা সম্ভব হবে না: নাহিদ"
+        }
+      ]
     },
     "economy-1049": {
       "cluster_id": 1049,
-      "headline": "শপিং মল ও দোকানপাট খোলার রাখার সময় বাড়াতে চায় মালিক সমিতি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+      "first_seen": "2026-12-08T00:35:34.336Z",
+      "last_update": "2026-12-08T00:35:34.337Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-01T15:40:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/cricket/8g391i841y"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.702Z",
+          "kind": "claim",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "economy-1052": {
@@ -2860,6 +3049,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -2898,14 +3095,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -12320,6 +12509,14 @@
           "headline": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপির প্রার্থী সাবেক এমপির ছেলে সাইফুল ইসলাম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -12342,14 +12539,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আমাদের লোকজনকে ফেরত দাও, না হলে পরিণাম ভালো হবে না, কেএনএফের উদ্দেশে পররাষ্ট্র প্রতিমন্ত্রী"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -15734,6 +15923,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -15772,14 +15969,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -17674,6 +17863,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -17712,14 +17909,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -21052,7 +21241,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -26829,7 +27018,7 @@
       "cluster_id": 1033,
       "headline": "দুই মাস পেছাল নতুন সচিবালয়ের ভিত্তিপ্রস্তর স্থাপন, জানা গেল নতুন তারিখ",
       "first_seen": "2026-12-07T23:19:46.736Z",
-      "last_update": "2026-12-07T23:19:46.739Z",
+      "last_update": "2026-12-08T00:35:33.831Z",
       "claim_count": 2,
       "events": [
         {
@@ -26957,7 +27146,7 @@
       "cluster_id": 1040,
       "headline": "সশস্ত্র সংগঠন কেএনএফ-এর সঙ্গে যেভাবে চলছে আলোচনা",
       "first_seen": "2026-12-07T23:19:46.770Z",
-      "last_update": "2026-12-07T23:19:46.773Z",
+      "last_update": "2026-12-08T00:35:33.839Z",
       "claim_count": 2,
       "events": [
         {
@@ -27122,11 +27311,41 @@
     },
     "entertainment-1047": {
       "cluster_id": 1047,
-      "headline": "শিউলি চরিত্রে খ্যাতির পর বিষণ্নতার সঙ্গে লড়াই—অভিনেত্রী বানিতা এখন কী করছেন",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+      "first_seen": "2026-12-08T00:35:34.332Z",
+      "last_update": "2026-12-08T00:35:34.334Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:57:19.000Z",
+          "kind": "evidence",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/uk-bans-social-media-under-16s/"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.699Z",
+          "kind": "claim",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-1056": {
@@ -40435,6 +40654,14 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -40449,14 +40676,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "গঙ্গার পানিবণ্টন চুক্তি নবায়ন নিয়ে চিঠির জবাব দিয়েছে ভারত ও অন্যান্য খবর"
-        },
-        {
-          "cluster_id": 952,
-          "slug": "national-952",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "নেতানিয়াহুর পতন, নতুন সরকার গঠনের ঘোষণা আইজেনকোটের"
         }
       ]
     },
@@ -44874,6 +45093,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -44912,14 +45139,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -48236,7 +48455,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -51924,7 +52143,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 3,
-          "claim_count": 3,
+          "claim_count": 4,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -55092,6 +55311,14 @@
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1036,
           "slug": "national-1036",
           "actor_links": 0,
@@ -55122,14 +55349,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "পার্বত্য চট্টগ্রামে সশস্ত্র গোষ্ঠীর বিরুদ্ধে অভিযান অব্যাহত রাখার নির্দেশ সেনাপ্রধানের"
-        },
-        {
-          "cluster_id": 948,
-          "slug": "national-948",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
         }
       ]
     },
@@ -55343,7 +55562,7 @@
       "cluster_id": 1033,
       "headline": "দুই মাস পেছাল নতুন সচিবালয়ের ভিত্তিপ্রস্তর স্থাপন, জানা গেল নতুন তারিখ",
       "first_seen": "2026-12-07T23:19:46.736Z",
-      "last_update": "2026-12-07T23:19:46.739Z",
+      "last_update": "2026-12-08T00:35:33.831Z",
       "claim_count": 2,
       "events": [
         {
@@ -55599,7 +55818,7 @@
       "cluster_id": 1037,
       "headline": "কাল শুরু জুনিয়র বৃত্তি পরীক্ষা, অংশ নেবে ৩ লাখ ৮১ হাজার শিক্ষার্থী",
       "first_seen": "2026-12-07T23:19:46.755Z",
-      "last_update": "2026-12-07T23:19:46.757Z",
+      "last_update": "2026-12-08T00:35:33.838Z",
       "claim_count": 2,
       "events": [
         {
@@ -55806,7 +56025,7 @@
       "cluster_id": 1040,
       "headline": "সশস্ত্র সংগঠন কেএনএফ-এর সঙ্গে যেভাবে চলছে আলোচনা",
       "first_seen": "2026-12-07T23:19:46.770Z",
-      "last_update": "2026-12-07T23:19:46.773Z",
+      "last_update": "2026-12-08T00:35:33.839Z",
       "claim_count": 2,
       "events": [
         {
@@ -56049,20 +56268,247 @@
     },
     "international-1045": {
       "cluster_id": 1045,
-      "headline": "মধ্যবর্তী নির্বাচনে ডেমোক্র্যাটদের জয়ের সম্ভাবনা প্রবল, তবে জরিপ নিয়ে আশঙ্কাও কি নেই",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+      "first_seen": "2026-12-08T00:35:33.833Z",
+      "last_update": "2026-12-08T00:35:33.835Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-07T17:27:02.000Z",
+          "kind": "evidence",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/mymensing/985889/%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A6%9C%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%80%E0%A7%9F-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B6%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaFhvQXNJVkdjSU9hM0FHbzYxU3Q3SXRCNDJqdGh3VzJsZ2pFN3N4YXFxMnRYUGdGVVpuQ1A4WmtldnpXMmtyY2RpZTg1aFhwRVE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaFhvQXNJVkdjSU9hM0FHbzYxU3Q3SXRCNDJqdGh3VzJsZ2pFN3N4YXFxMnRYUGdGVVpuQ1A4WmtldnpXMmtyY2RpZTg1aFhwRVE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.694Z",
+          "kind": "claim",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.695Z",
+          "kind": "claim",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1024,
+          "slug": "politics-1024",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মাদকাসক্ত ছেলের হাত থেকে মাকে বাঁচাতে গিয়ে আহত পুলিশ কর্মকর্তা"
+        },
+        {
+          "cluster_id": 948,
+          "slug": "national-948",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
+        },
+        {
+          "cluster_id": 937,
+          "slug": "national-937",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
+        },
+        {
+          "cluster_id": 883,
+          "slug": "national-883",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বিতাড়িত শক্তির আড্ডাখানা হয়েছে পার্শ্ববর্তী দেশ: ডেপুটি স্পিকার"
+        },
+        {
+          "cluster_id": 699,
+          "slug": "politics-699",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 7,
+          "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
+        },
+        {
+          "cluster_id": 697,
+          "slug": "national-we-have-time",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
+        }
+      ]
+    },
+    "international-1047": {
+      "cluster_id": 1047,
+      "headline": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+      "first_seen": "2026-12-08T00:35:34.332Z",
+      "last_update": "2026-12-08T00:35:34.334Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:57:19.000Z",
+          "kind": "evidence",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/uk-bans-social-media-under-16s/"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.699Z",
+          "kind": "claim",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
+    "international-1048": {
+      "cluster_id": 1048,
+      "headline": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+      "first_seen": "2026-12-08T00:35:34.335Z",
+      "last_update": "2026-12-08T00:35:34.336Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:52:38.000Z",
+          "kind": "evidence",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/world/usa/na9rbodqbu"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.700Z",
+          "kind": "claim",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1049": {
       "cluster_id": 1049,
-      "headline": "স্পেনে দুই ট্রেনের সংঘর্ষে নিহতের সংখ্যা বেড়ে ৬৪",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+      "first_seen": "2026-12-08T00:35:34.336Z",
+      "last_update": "2026-12-08T00:35:34.337Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-01T15:40:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/cricket/8g391i841y"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.702Z",
+          "kind": "claim",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-105": {
@@ -67106,6 +67552,14 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -67128,14 +67582,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -68035,6 +68481,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -68073,14 +68527,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -86660,6 +87106,14 @@
           "headline": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপির প্রার্থী সাবেক এমপির ছেলে সাইফুল ইসলাম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -86682,14 +87136,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আমাদের লোকজনকে ফেরত দাও, না হলে পরিণাম ভালো হবে না, কেএনএফের উদ্দেশে পররাষ্ট্র প্রতিমন্ত্রী"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -88728,6 +89174,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -88766,14 +89220,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -99610,6 +100056,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -99648,14 +100102,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -103814,6 +104260,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -103852,14 +104306,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -104191,7 +104637,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 3,
-          "claim_count": 3,
+          "claim_count": 4,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -107883,7 +108329,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -121292,7 +121738,16 @@
           }
         }
       ],
-      "related": []
+      "related": [
+        {
+          "cluster_id": 1044,
+          "slug": "national-1044",
+          "actor_links": 3,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা"
+        }
+      ]
     },
     "national-1012": {
       "cluster_id": 1012,
@@ -121614,7 +122069,7 @@
       "cluster_id": 1014,
       "headline": "হামলার শিকার হলাম, হামলা করলো বিএনপির কিছু ছোট ভাই: রাশেদ প্রধান",
       "first_seen": "2026-12-07T20:53:05.083Z",
-      "last_update": "2026-12-07T23:19:46.734Z",
+      "last_update": "2026-12-08T00:35:33.827Z",
       "claim_count": 2,
       "events": [
         {
@@ -121742,7 +122197,7 @@
       "cluster_id": 1015,
       "headline": "যুদ্ধজাহাজ নির্মাণে নাগরিকদের কাছ থেকে অর্থ সংগ্রহ করছে উত্তর কোরিয়া",
       "first_seen": "2026-12-07T20:53:05.096Z",
-      "last_update": "2026-12-07T23:19:46.769Z",
+      "last_update": "2026-12-08T00:35:33.838Z",
       "claim_count": 2,
       "events": [
         {
@@ -122564,6 +123019,14 @@
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1036,
           "slug": "national-1036",
           "actor_links": 0,
@@ -122594,14 +123057,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "পার্বত্য চট্টগ্রামে সশস্ত্র গোষ্ঠীর বিরুদ্ধে অভিযান অব্যাহত রাখার নির্দেশ সেনাপ্রধানের"
-        },
-        {
-          "cluster_id": 948,
-          "slug": "national-948",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
         }
       ]
     },
@@ -122609,8 +123064,8 @@
       "cluster_id": 1025,
       "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার",
       "first_seen": "2026-12-07T21:56:38.900Z",
-      "last_update": "2026-12-07T21:56:38.903Z",
-      "claim_count": 3,
+      "last_update": "2026-12-08T00:35:33.833Z",
+      "claim_count": 4,
       "events": [
         {
           "ts": "2026-12-06T17:18:32.000Z",
@@ -122654,6 +123109,28 @@
             "source_id": "kalerkantho",
             "relation": "supports",
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pN051NTJkOTEzSmUwUWVIcVdnNWZEOXlSeWx3c2xSX08tcElUMVpoaFpkeHp6bDJvUVlaZTRZQ3hPaFFBNGFSQnNrbGloWWt3VllDU0lKZHRyVENSdjJmNGhpa0xmNm1NX1l3TU40a0VnRkQy?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T16:36:45.000Z",
+          "kind": "evidence",
+          "claim_id": 220566,
+          "claim_text": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/ecz88sffz5"
+          }
+        },
+        {
+          "ts": "2026-12-07T16:36:45.000Z",
+          "kind": "evidence",
+          "claim_id": 227824,
+          "claim_text": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/ecz88sffz5"
           }
         },
         {
@@ -122720,16 +123197,42 @@
             "confidence": 33,
             "reason": "verify"
           }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.648Z",
+          "kind": "claim",
+          "claim_id": 227824,
+          "claim_text": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227824,
+          "claim_text": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
         }
       ],
       "related": [
         {
           "cluster_id": 1034,
           "slug": "national-1034",
-          "actor_links": 0,
+          "actor_links": 1,
           "source_links": 3,
-          "claim_count": 6,
+          "claim_count": 8,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
+        },
+        {
+          "cluster_id": 901,
+          "slug": "national-901",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার"
         },
         {
           "cluster_id": 939,
@@ -122762,14 +123265,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "পার্বত্য চট্টগ্রামে সশস্ত্র গোষ্ঠীর বিরুদ্ধে অভিযান অব্যাহত রাখার নির্দেশ সেনাপ্রধানের"
-        },
-        {
-          "cluster_id": 1016,
-          "slug": "politics-1016",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "যুবলীগ নেতা রবিউল ইসলাম গ্রেপ্তার"
         }
       ]
     },
@@ -123061,7 +123556,7 @@
       "cluster_id": 1030,
       "headline": "কেএনএফের তৎপরতা: স্বাধীনতা সংগ্রাম নাকি ভূরাজনৈতিক হিসাব-নিকাশ?",
       "first_seen": "2026-12-07T23:19:46.722Z",
-      "last_update": "2026-12-07T23:19:46.726Z",
+      "last_update": "2026-12-08T00:35:33.826Z",
       "claim_count": 0,
       "events": [],
       "related": []
@@ -123070,7 +123565,7 @@
       "cluster_id": 1031,
       "headline": "কার্যক্রম নিষিদ্ধ আ.লীগ নেতাকে গ্রেফতার করায় ‘গভীর উদ্বেগ ও তীব্র নিন্দা’ জানালেন এমপির ছেলে",
       "first_seen": "2026-12-07T23:19:46.727Z",
-      "last_update": "2026-12-07T23:19:46.729Z",
+      "last_update": "2026-12-08T00:35:33.827Z",
       "claim_count": 2,
       "events": [
         {
@@ -123228,7 +123723,7 @@
       "cluster_id": 1033,
       "headline": "দুই মাস পেছাল নতুন সচিবালয়ের ভিত্তিপ্রস্তর স্থাপন, জানা গেল নতুন তারিখ",
       "first_seen": "2026-12-07T23:19:46.736Z",
-      "last_update": "2026-12-07T23:19:46.739Z",
+      "last_update": "2026-12-08T00:35:33.831Z",
       "claim_count": 2,
       "events": [
         {
@@ -123591,20 +124086,20 @@
       ],
       "related": [
         {
+          "cluster_id": 1025,
+          "slug": "national-1025",
+          "actor_links": 1,
+          "source_links": 3,
+          "claim_count": 6,
+          "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
+        },
+        {
           "cluster_id": 901,
           "slug": "national-901",
           "actor_links": 1,
           "source_links": 0,
           "claim_count": 1,
           "headline": "নাশকতার অভিযোগে মাদারীপুর জেলা আওয়ামী লীগের প্রচার সম্পাদক ঢাকায় গ্রেপ্তার"
-        },
-        {
-          "cluster_id": 1025,
-          "slug": "national-1025",
-          "actor_links": 0,
-          "source_links": 3,
-          "claim_count": 3,
-          "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
           "cluster_id": 939,
@@ -123980,7 +124475,7 @@
       "cluster_id": 1037,
       "headline": "কাল শুরু জুনিয়র বৃত্তি পরীক্ষা, অংশ নেবে ৩ লাখ ৮১ হাজার শিক্ষার্থী",
       "first_seen": "2026-12-07T23:19:46.755Z",
-      "last_update": "2026-12-07T23:19:46.757Z",
+      "last_update": "2026-12-08T00:35:33.838Z",
       "claim_count": 2,
       "events": [
         {
@@ -124443,7 +124938,7 @@
       "cluster_id": 1040,
       "headline": "সশস্ত্র সংগঠন কেএনএফ-এর সঙ্গে যেভাবে চলছে আলোচনা",
       "first_seen": "2026-12-07T23:19:46.770Z",
-      "last_update": "2026-12-07T23:19:46.773Z",
+      "last_update": "2026-12-08T00:35:33.839Z",
       "claim_count": 2,
       "events": [
         {
@@ -124686,56 +125181,454 @@
     },
     "national-1044": {
       "cluster_id": 1044,
-      "headline": "মজুরি বৃদ্ধির পরও আন্দোলনে পোশাক শ্রমিকরা, হেমায়েতপুরে সংঘর্ষ, ২২ কারখানা বন্ধ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+      "first_seen": "2026-12-08T00:35:33.829Z",
+      "last_update": "2026-12-08T00:35:33.830Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzUHhGa3ZQU1hfYkh2VThKSWVrMDBYMEFZTTFGSmFuZnM1a0cwV0JIUjN3cEdsZ1RLRld2LTlTMGh3RVdjOGkyYktQYmJpNmZLeEE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227858,
+          "claim_text": "গণপূর্ত কমপ্লেক্সে তালা দিলেন শেকৃবি শিক্ষার্থীরা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzUHhGa3ZQU1hfYkh2VThKSWVrMDBYMEFZTTFGSmFuZnM1a0cwV0JIUjN3cEdsZ1RLRld2LTlTMGh3RVdjOGkyYktQYmJpNmZLeEE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T19:03:38.000Z",
+          "kind": "evidence",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/635hneyaz8"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.691Z",
+          "kind": "claim",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.692Z",
+          "kind": "claim",
+          "claim_id": 227858,
+          "claim_text": "গণপূর্ত কমপ্লেক্সে তালা দিলেন শেকৃবি শিক্ষার্থীরা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227857,
+          "claim_text": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227858,
+          "claim_text": "গণপূর্ত কমপ্লেক্সে তালা দিলেন শেকৃবি শিক্ষার্থীরা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1011,
+          "slug": "sports-1011",
+          "actor_links": 3,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা"
+        },
+        {
+          "cluster_id": 989,
+          "slug": "national-989",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "তুরাগ নদ থেকে ২ মরদেহ উদ্ধার"
+        },
+        {
+          "cluster_id": 975,
+          "slug": "national-975",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গঙ্গার পানিবণ্টন চুক্তি নবায়ন নিয়ে চিঠির জবাব দিয়েছে ভারত ও অন্যান্য খবর"
+        },
+        {
+          "cluster_id": 939,
+          "slug": "national-939",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "আমাদের লোকজনকে ফেরত দাও, না হলে পরিণাম ভালো হবে না, কেএনএফের উদ্দেশে পররাষ্ট্র প্রতিমন্ত্রী"
+        },
+        {
+          "cluster_id": 497,
+          "slug": "national-497",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "প্রতিটি ফোঁটা রক্তের বদলা নেওয়া হবে, বিজিবি সদস্যদের জানাজায় স্বরাষ্ট্রমন্ত্রী"
+        },
+        {
+          "cluster_id": 453,
+          "slug": "politics-453",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "গঙ্গা চুক্তির অগ্রগতি না হলে ভারতের সঙ্গে কোনো কূটনৈতিক সম্পর্ক রাখা সম্ভব হবে না: নাহিদ"
+        }
+      ]
     },
     "national-1045": {
       "cluster_id": 1045,
-      "headline": "বগুড়ায় বিএনপি কার্যালয়ের সামনে আগুন নিয়ে বিভ্রান্তি, অপপ্রচার বললেন এমপি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+      "first_seen": "2026-12-08T00:35:33.833Z",
+      "last_update": "2026-12-08T00:35:33.835Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-07T17:27:02.000Z",
+          "kind": "evidence",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/mymensing/985889/%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A6%9C%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%80%E0%A7%9F-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B6%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaFhvQXNJVkdjSU9hM0FHbzYxU3Q3SXRCNDJqdGh3VzJsZ2pFN3N4YXFxMnRYUGdGVVpuQ1A4WmtldnpXMmtyY2RpZTg1aFhwRVE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaFhvQXNJVkdjSU9hM0FHbzYxU3Q3SXRCNDJqdGh3VzJsZ2pFN3N4YXFxMnRYUGdGVVpuQ1A4WmtldnpXMmtyY2RpZTg1aFhwRVE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.694Z",
+          "kind": "claim",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.695Z",
+          "kind": "claim",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1024,
+          "slug": "politics-1024",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মাদকাসক্ত ছেলের হাত থেকে মাকে বাঁচাতে গিয়ে আহত পুলিশ কর্মকর্তা"
+        },
+        {
+          "cluster_id": 948,
+          "slug": "national-948",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
+        },
+        {
+          "cluster_id": 937,
+          "slug": "national-937",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
+        },
+        {
+          "cluster_id": 883,
+          "slug": "national-883",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বিতাড়িত শক্তির আড্ডাখানা হয়েছে পার্শ্ববর্তী দেশ: ডেপুটি স্পিকার"
+        },
+        {
+          "cluster_id": 699,
+          "slug": "politics-699",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 7,
+          "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
+        },
+        {
+          "cluster_id": 697,
+          "slug": "national-we-have-time",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
+        }
+      ]
     },
     "national-1046": {
       "cluster_id": 1046,
-      "headline": "একদিনের ব্যবধানে আবারও কমলো স্বর্ণের দাম",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "সাদুল্লাপুরে চুরির অভিযোগে গণপিটুনিতে যুবকের মৃত্যু",
+      "first_seen": "2026-12-08T00:35:33.835Z",
+      "last_update": "2026-12-08T00:35:33.837Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-07T16:40:31.000Z",
+          "kind": "evidence",
+          "claim_id": 227861,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে গণপিটুনিতে যুবকের মৃত্যু",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZzlfekZ4YUdVYzN5SmlHTG5WRW9mODljUFl1SUJwZ3QyS1IweFNEYU8wck1iUFI0ZEljUnoxcmQ2WThqbFdGTEI1MzE3TWZoMDJBZ2phZUs?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227861,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে গণপিটুনিতে যুবকের মৃত্যু",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Rmc1ZXRoZ0p5R2JkX2VfcXJJZUF2U0RuaXp0eS1uZ0lOZG5GenBEXy1JSFZDN0plZTFzNTdoQ1l1XzJpZ2pycEcybzRka1VBMjNmSGIwOXlZOEk?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227862,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে যুবককে পিটিয়ে হত্যা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Rmc1ZXRoZ0p5R2JkX2VfcXJJZUF2U0RuaXp0eS1uZ0lOZG5GenBEXy1JSFZDN0plZTFzNTdoQ1l1XzJpZ2pycEcybzRka1VBMjNmSGIwOXlZOEk?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.696Z",
+          "kind": "claim",
+          "claim_id": 227861,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে গণপিটুনিতে যুবকের মৃত্যু"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.698Z",
+          "kind": "claim",
+          "claim_id": 227862,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে যুবককে পিটিয়ে হত্যা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227861,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে গণপিটুনিতে যুবকের মৃত্যু",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227862,
+          "claim_text": "সাদুল্লাপুরে চুরির অভিযোগে যুবককে পিটিয়ে হত্যা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1047": {
       "cluster_id": 1047,
-      "headline": "চিত্রনায়িকা পপির মা আর নেই",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+      "first_seen": "2026-12-08T00:35:34.332Z",
+      "last_update": "2026-12-08T00:35:34.334Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:57:19.000Z",
+          "kind": "evidence",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/uk-bans-social-media-under-16s/"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.699Z",
+          "kind": "claim",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1048": {
       "cluster_id": 1048,
-      "headline": "পদ্মায় নাব্য সংকট: ৪২ দিন পর ফেরি চলল জৌকুড়া-নাজিরগঞ্জ নৌপথে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+      "first_seen": "2026-12-08T00:35:34.335Z",
+      "last_update": "2026-12-08T00:35:34.336Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:52:38.000Z",
+          "kind": "evidence",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/world/usa/na9rbodqbu"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.700Z",
+          "kind": "claim",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1049": {
       "cluster_id": 1049,
-      "headline": "প্রধানমন্ত্রীর সভাপতিত্বে একনেকের বৈঠক শুরু",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+      "first_seen": "2026-12-08T00:35:34.336Z",
+      "last_update": "2026-12-08T00:35:34.337Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-01T15:40:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/cricket/8g391i841y"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.702Z",
+          "kind": "claim",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227865,
+          "claim_text": "নেপালে ঝড় তুলে প্রথমবার টি-টোয়েন্টি দলে আরিফুল",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-105": {
@@ -124868,11 +125761,41 @@
     },
     "national-1050": {
       "cluster_id": 1050,
-      "headline": "২৫ বছর পর প্যারোলে বাড়ি ফিরলেন শাহিদুল",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক",
+      "first_seen": "2026-12-08T00:35:34.338Z",
+      "last_update": "2026-12-08T00:35:34.339Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-11-28T11:34:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227866,
+          "claim_text": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/cricket/216lnir5vc"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.703Z",
+          "kind": "claim",
+          "claim_id": 227866,
+          "claim_text": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227866,
+          "claim_text": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1051": {
@@ -133495,6 +134418,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -133533,14 +134464,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -137008,12 +137931,12 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
-          "cluster_id": 1038,
-          "slug": "national-1038",
+          "cluster_id": 1045,
+          "slug": "politics-1045",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "মন্ত্রিপরিষদ বিভাগে নিয়োগ পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ"
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
         }
       ]
     },
@@ -148862,6 +149785,14 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -148884,14 +149815,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -151038,6 +151961,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -151076,14 +152007,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -197447,12 +198370,12 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
-          "cluster_id": 1038,
-          "slug": "national-1038",
+          "cluster_id": 1045,
+          "slug": "politics-1045",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "মন্ত্রিপরিষদ বিভাগে নিয়োগ পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ"
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
         }
       ]
     },
@@ -199807,6 +200730,14 @@
           "headline": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপির প্রার্থী সাবেক এমপির ছেলে সাইফুল ইসলাম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -199829,14 +200760,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আমাদের লোকজনকে ফেরত দাও, না হলে পরিণাম ভালো হবে না, কেএনএফের উদ্দেশে পররাষ্ট্র প্রতিমন্ত্রী"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -204926,6 +205849,14 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -204940,14 +205871,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "গঙ্গার পানিবণ্টন চুক্তি নবায়ন নিয়ে চিঠির জবাব দিয়েছে ভারত ও অন্যান্য খবর"
-        },
-        {
-          "cluster_id": 952,
-          "slug": "national-952",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "নেতানিয়াহুর পতন, নতুন সরকার গঠনের ঘোষণা আইজেনকোটের"
         }
       ]
     },
@@ -208803,6 +209726,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -208841,14 +209772,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -221800,6 +222723,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -221838,14 +222769,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -224772,6 +225695,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -224810,14 +225741,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -227239,6 +228162,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -227277,14 +228208,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -236757,6 +237680,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -236795,14 +237726,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -237450,6 +238373,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -237488,14 +238419,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -244554,6 +245477,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -244592,14 +245523,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -245175,7 +246098,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 3,
-          "claim_count": 3,
+          "claim_count": 4,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -247823,7 +248746,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -252107,7 +253030,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -260432,6 +261355,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -260470,14 +261401,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
-        },
-        {
-          "cluster_id": 677,
-          "slug": "national-677",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "এমপক্স নিয়ে সতর্ক সরকার, বিমানবন্দরসহ সব বন্দরে সতর্কতা"
         }
       ]
     },
@@ -262683,6 +263606,14 @@
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
+          "cluster_id": 1025,
+          "slug": "national-1025",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 2,
+          "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
+        },
+        {
           "cluster_id": 1038,
           "slug": "national-1038",
           "actor_links": 0,
@@ -262713,14 +263644,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "হামলার শিকার হলাম, হামলা করলো বিএনপির কিছু ছোট ভাই: রাশেদ প্রধান"
-        },
-        {
-          "cluster_id": 978,
-          "slug": "national-978",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "কেরানীগঞ্জে ‘দুই বস্তায় ৭৬টি ককটেল’ উদ্ধার: নিষিদ্ধ ছাত্রলীগের ৩ নেতা রিমান্ডে, কারাগারে ৪"
         }
       ]
     },
@@ -266602,7 +267525,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 3,
-          "claim_count": 3,
+          "claim_count": 4,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -270903,7 +271826,7 @@
       "cluster_id": 978,
       "headline": "কেরানীগঞ্জে ‘দুই বস্তায় ৭৬টি ককটেল’ উদ্ধার: নিষিদ্ধ ছাত্রলীগের ৩ নেতা রিমান্ডে, কারাগারে ৪",
       "first_seen": "2026-12-07T17:12:07.105Z",
-      "last_update": "2026-12-07T23:19:46.735Z",
+      "last_update": "2026-12-08T00:35:33.828Z",
       "claim_count": 3,
       "events": [
         {
@@ -274515,11 +275438,41 @@
     },
     "national-democrats-condemn-haley": {
       "cluster_id": 1048,
-      "headline": "Democrats condemn Haley Stevens’ ‘betrayal’ following endorsement of Republican Mike Rogers – US politics live",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+      "first_seen": "2026-12-08T00:35:34.335Z",
+      "last_update": "2026-12-08T00:35:34.336Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:52:38.000Z",
+          "kind": "evidence",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/world/usa/na9rbodqbu"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.700Z",
+          "kind": "claim",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227864,
+          "claim_text": "সরকার শাটডাউনে গেলে বিশ্বজুড়ে মার্কিন সেনা প্রত্যাহার, ইউক্রেনে সহায়তা বন্ধের হুমকি ট্রাম্পের",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-dfc-opens-door": {
@@ -276558,7 +277511,7 @@
       "cluster_id": 1014,
       "headline": "হামলার শিকার হলাম, হামলা করলো বিএনপির কিছু ছোট ভাই: রাশেদ প্রধান",
       "first_seen": "2026-12-07T20:53:05.083Z",
-      "last_update": "2026-12-07T23:19:46.734Z",
+      "last_update": "2026-12-08T00:35:33.827Z",
       "claim_count": 2,
       "events": [
         {
@@ -283228,7 +284181,7 @@
       "cluster_id": 1030,
       "headline": "কেএনএফের তৎপরতা: স্বাধীনতা সংগ্রাম নাকি ভূরাজনৈতিক হিসাব-নিকাশ?",
       "first_seen": "2026-12-07T23:19:46.722Z",
-      "last_update": "2026-12-07T23:19:46.726Z",
+      "last_update": "2026-12-08T00:35:33.826Z",
       "claim_count": 0,
       "events": [],
       "related": []
@@ -283237,7 +284190,7 @@
       "cluster_id": 1033,
       "headline": "দুই মাস পেছাল নতুন সচিবালয়ের ভিত্তিপ্রস্তর স্থাপন, জানা গেল নতুন তারিখ",
       "first_seen": "2026-12-07T23:19:46.736Z",
-      "last_update": "2026-12-07T23:19:46.739Z",
+      "last_update": "2026-12-08T00:35:33.831Z",
       "claim_count": 2,
       "events": [
         {
@@ -287336,6 +288289,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -287374,14 +288335,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -291930,6 +292883,14 @@
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1036,
           "slug": "national-1036",
           "actor_links": 0,
@@ -291960,14 +292921,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "পার্বত্য চট্টগ্রামে সশস্ত্র গোষ্ঠীর বিরুদ্ধে অভিযান অব্যাহত রাখার নির্দেশ সেনাপ্রধানের"
-        },
-        {
-          "cluster_id": 948,
-          "slug": "national-948",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
         }
       ]
     },
@@ -291975,7 +292928,7 @@
       "cluster_id": 1037,
       "headline": "কাল শুরু জুনিয়র বৃত্তি পরীক্ষা, অংশ নেবে ৩ লাখ ৮১ হাজার শিক্ষার্থী",
       "first_seen": "2026-12-07T23:19:46.755Z",
-      "last_update": "2026-12-07T23:19:46.757Z",
+      "last_update": "2026-12-08T00:35:33.838Z",
       "claim_count": 2,
       "events": [
         {
@@ -292101,29 +293054,208 @@
     },
     "politics-1045": {
       "cluster_id": 1045,
-      "headline": "দুটি রাজনৈতিক দল একই বিষয়কে ভিন্নভাবে চিহ্নিত করেছে: অ্যাটর্নি জেনারেল",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+      "first_seen": "2026-12-08T00:35:33.833Z",
+      "last_update": "2026-12-08T00:35:33.835Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-07T17:27:02.000Z",
+          "kind": "evidence",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "source_id": "banglatribune",
+            "relation": "supports",
+            "url": "https://www.banglatribune.com/country/mymensing/985889/%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A6%9C%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%97%E0%A7%80%E0%A7%9F-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF-%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B6%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaFhvQXNJVkdjSU9hM0FHbzYxU3Q3SXRCNDJqdGh3VzJsZ2pFN3N4YXFxMnRYUGdGVVpuQ1A4WmtldnpXMmtyY2RpZTg1aFhwRVE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-07T18:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaFhvQXNJVkdjSU9hM0FHbzYxU3Q3SXRCNDJqdGh3VzJsZ2pFN3N4YXFxMnRYUGdGVVpuQ1A4WmtldnpXMmtyY2RpZTg1aFhwRVE?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.694Z",
+          "kind": "claim",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.695Z",
+          "kind": "claim",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227859,
+          "claim_text": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227860,
+          "claim_text": "রিকশাচালককে পেটাল কমিশনারের দেহরক্ষী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1024,
+          "slug": "politics-1024",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মাদকাসক্ত ছেলের হাত থেকে মাকে বাঁচাতে গিয়ে আহত পুলিশ কর্মকর্তা"
+        },
+        {
+          "cluster_id": 948,
+          "slug": "national-948",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
+        },
+        {
+          "cluster_id": 937,
+          "slug": "national-937",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
+        },
+        {
+          "cluster_id": 883,
+          "slug": "national-883",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বিতাড়িত শক্তির আড্ডাখানা হয়েছে পার্শ্ববর্তী দেশ: ডেপুটি স্পিকার"
+        },
+        {
+          "cluster_id": 699,
+          "slug": "politics-699",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 7,
+          "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
+        },
+        {
+          "cluster_id": 697,
+          "slug": "national-we-have-time",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
+        }
+      ]
     },
     "politics-1047": {
       "cluster_id": 1047,
-      "headline": "৫০ বছর আগের যুদ্ধাপরাধের দায়ে যদি ফাঁসি হয়, শেখ হাসিনারও ফাঁসি হবে: দুলু",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+      "first_seen": "2026-12-08T00:35:34.332Z",
+      "last_update": "2026-12-08T00:35:34.334Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:57:19.000Z",
+          "kind": "evidence",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/uk-bans-social-media-under-16s/"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.699Z",
+          "kind": "claim",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1050": {
       "cluster_id": 1050,
-      "headline": "দুর্গাপূজা ঘিরে বিএনপির নেতাকর্মীদের সতর্ক থাকার নির্দেশ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক",
+      "first_seen": "2026-12-08T00:35:34.338Z",
+      "last_update": "2026-12-08T00:35:34.339Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-11-28T11:34:00.000Z",
+          "kind": "evidence",
+          "claim_id": 227866,
+          "claim_text": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক",
+          "detail": {
+            "source_id": "bdnews24",
+            "relation": "supports",
+            "url": "https://bangla.bdnews24.com/cricket/216lnir5vc"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.703Z",
+          "kind": "claim",
+          "claim_id": 227866,
+          "claim_text": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227866,
+          "claim_text": "বর্ণাঢ্য ক্যারিয়ারের ইতি টানছেন মুশফিক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1053": {
@@ -293190,6 +294322,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -293228,14 +294368,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -303986,12 +305118,12 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
-          "cluster_id": 1038,
-          "slug": "national-1038",
+          "cluster_id": 1045,
+          "slug": "politics-1045",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
-          "headline": "মন্ত্রিপরিষদ বিভাগে নিয়োগ পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ"
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
         }
       ]
     },
@@ -304930,6 +306062,14 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -304944,14 +306084,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "গঙ্গার পানিবণ্টন চুক্তি নবায়ন নিয়ে চিঠির জবাব দিয়েছে ভারত ও অন্যান্য খবর"
-        },
-        {
-          "cluster_id": 952,
-          "slug": "national-952",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "নেতানিয়াহুর পতন, নতুন সরকার গঠনের ঘোষণা আইজেনকোটের"
         }
       ]
     },
@@ -307997,6 +309129,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -308035,14 +309175,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -317046,13 +318178,22 @@
           }
         }
       ],
-      "related": []
+      "related": [
+        {
+          "cluster_id": 1044,
+          "slug": "national-1044",
+          "actor_links": 3,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "গণপূর্তর কমপ্লেক্সে তালা দিলেন শেরেবাংলা কৃষি বিশ্ববিদ্যালয়ের শিক্ষার্থীরা"
+        }
+      ]
     },
     "sports-1014": {
       "cluster_id": 1014,
       "headline": "হামলার শিকার হলাম, হামলা করলো বিএনপির কিছু ছোট ভাই: রাশেদ প্রধান",
       "first_seen": "2026-12-07T20:53:05.083Z",
-      "last_update": "2026-12-07T23:19:46.734Z",
+      "last_update": "2026-12-08T00:35:33.827Z",
       "claim_count": 2,
       "events": [
         {
@@ -318273,6 +319414,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -318311,14 +319460,6 @@
           "source_links": 2,
           "claim_count": 7,
           "headline": "ইউপি নির্বাচনে প্রতিটি কেন্দ্রে সেনা মোতায়েনের দাবি ১১ দলীয় ঐক্যের"
-        },
-        {
-          "cluster_id": 697,
-          "slug": "national-we-have-time",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ব্যাংককে আরাকান আর্মির শীর্ষ নেতা জেনারেল কিয়াও হান আটক"
         }
       ]
     },
@@ -320645,6 +321786,14 @@
           "headline": "কার্যক্রম নিষিদ্ধ আ.লীগের সন্ত্রাসী কর্মকাণ্ডের প্রতিবাদ ঢাবি ছাত্রদলের"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -320667,14 +321816,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ডিবি পুলিশের ওপর হামলা করে ছিনিয়ে নেওয়া নিষিদ্ধ ছাত্রলীগ নেতা আবার গ্রেফতার"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -325758,6 +326899,14 @@
           "headline": "আরেকটি মার্কিন বিমান থেকে ভুলবশত হামলায় হরমুজে এফ-১৬ যুদ্ধিবমান বিধ্বস্ত: সেন্টকম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -325772,14 +326921,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "গঙ্গার পানিবণ্টন চুক্তি নবায়ন নিয়ে চিঠির জবাব দিয়েছে ভারত ও অন্যান্য খবর"
-        },
-        {
-          "cluster_id": 952,
-          "slug": "national-952",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "নেতানিয়াহুর পতন, নতুন সরকার গঠনের ঘোষণা আইজেনকোটের"
         }
       ]
     },
@@ -329113,7 +330254,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -331185,7 +332326,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
+          "claim_count": 3,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
@@ -333857,7 +334998,7 @@
       "cluster_id": 1014,
       "headline": "হামলার শিকার হলাম, হামলা করলো বিএনপির কিছু ছোট ভাই: রাশেদ প্রধান",
       "first_seen": "2026-12-07T20:53:05.083Z",
-      "last_update": "2026-12-07T23:19:46.734Z",
+      "last_update": "2026-12-08T00:35:33.827Z",
       "claim_count": 2,
       "events": [
         {
@@ -333994,7 +335135,7 @@
       "cluster_id": 1014,
       "headline": "হামলার শিকার হলাম, হামলা করলো বিএনপির কিছু ছোট ভাই: রাশেদ প্রধান",
       "first_seen": "2026-12-07T20:53:05.083Z",
-      "last_update": "2026-12-07T23:19:46.734Z",
+      "last_update": "2026-12-08T00:35:33.827Z",
       "claim_count": 2,
       "events": [
         {
@@ -334248,11 +335389,41 @@
     },
     "tech-1047": {
       "cluster_id": 1047,
-      "headline": "ল্যাপটপের পাওয়ার বাটন চেপে বন্ধ করলে কেন আপনার দরকারি ফাইল নষ্ট হতে পারে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+      "first_seen": "2026-12-08T00:35:34.332Z",
+      "last_update": "2026-12-08T00:35:34.334Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-07T23:57:19.000Z",
+          "kind": "evidence",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/uk-bans-social-media-under-16s/"
+          }
+        },
+        {
+          "ts": "2026-12-08T00:58:13.699Z",
+          "kind": "claim",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা"
+        },
+        {
+          "ts": "2026-12-08T00:58:13.783Z",
+          "kind": "verify",
+          "claim_id": 227863,
+          "claim_text": "যুক্তরাজ্যে ২৬ মে থেকে ১৬ বছরের কম বয়সীদের সোশ্যাল মিডিয়া অ্যাকাউন্টে নিষেধাজ্ঞা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "tech-1067": {
@@ -336450,6 +337621,14 @@
           "headline": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপির প্রার্থী সাবেক এমপির ছেলে সাইফুল ইসলাম"
         },
         {
+          "cluster_id": 1045,
+          "slug": "politics-1045",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "যানজটে বিভাগীয় কমিশনারের গাড়ি, রিকশাচালককে পেটালেন দেহরক্ষী: ঘিরে ধরলো জনতা"
+        },
+        {
           "cluster_id": 1024,
           "slug": "politics-1024",
           "actor_links": 0,
@@ -336472,14 +337651,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আমাদের লোকজনকে ফেরত দাও, না হলে পরিণাম ভালো হবে না, কেএনএফের উদ্দেশে পররাষ্ট্র প্রতিমন্ত্রী"
-        },
-        {
-          "cluster_id": 937,
-          "slug": "national-937",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান সীমান্তের সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান"
         }
       ]
     },
@@ -338681,7 +339852,7 @@
           "slug": "national-1025",
           "actor_links": 0,
           "source_links": 3,
-          "claim_count": 3,
+          "claim_count": 4,
           "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার"
         },
         {
