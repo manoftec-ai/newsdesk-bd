@@ -4,7 +4,7 @@ seoTitle: "ভারতে নিপাহ ভাইরাসে ২ জনে�
 excerpt: "ভারতের তেলেঙ্গানায় নিপাহ ভাইরাসে আক্রান্ত হয়ে দুজনের মৃত্যুর পর রাজ্যের স্বাস্থ্য বিভাগ সর্বোচ্চ সতর্ক অবস্থায় রয়েছে। নিপাহ ভাইরাস শুধু মস্তিষ্ক ও শ্বাসতন্ত্রের ক্ষতি করে না, গুরুত"
 seoDescription: "ভারতের তেলেঙ্গানায় নিপাহ ভাইরাসে আক্রান্ত হয়ে দুজনের মৃত্যুর পর রাজ্যের স্বাস্থ্য বিভাগ সর্বোচ্চ সতর্ক অবস্থায় রয়েছে। নিপাহ ভাইরাস শুধু মস্তিষ্ক ও শ্বাসতন…"
 date: 2026-12-08T09:53:19.000Z
-publishedAt: 2026-12-08T11:05:52.444Z
+publishedAt: 2026-12-08T11:00:39.217Z
 developing: true
 category: "international"
 tags: ["health", "health"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-08T11:05:52.200Z"
+  evaluatedAt: "2026-12-08T11:00:38.930Z"
   clusterId: 1150
   claimIds:
     - 273710
@@ -43,7 +43,7 @@ publication:
   slug: "international-1150"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-08T11:05:52.200Z"
+  checkedAt: "2026-12-08T11:00:38.930Z"
   clusterId: 1150
   claimIds:
     - 273710

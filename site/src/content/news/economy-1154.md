@@ -4,7 +4,7 @@ seoTitle: "আন্তর্জাতিক কার্ডে অনুমো�
 excerpt: "বিদেশে আন্তর্জাতিক কার্ডের মাধ্যমে অনলাইন লেনদেনে প্রতি লেনদেনে ৩০০ ডলারের সীমা থাকলেও শিক্ষা, চিকিৎসা, ভিসা ফি, ভ্রমণসহ অনুমোদিত বিভিন্ন খাতে এই সীমা প্রযোজ্য হবে না। সার্কুলারে আ"
 seoDescription: "বিদেশে আন্তর্জাতিক কার্ডের মাধ্যমে অনলাইন লেনদেনে প্রতি লেনদেনে ৩০০ ডলারের সীমা থাকলেও শিক্ষা, চিকিৎসা, ভিসা ফি, ভ্রমণসহ অনুমোদিত বিভিন্ন খাতে এই সীমা প্র…"
 date: 2026-12-08T09:29:15.000Z
-publishedAt: 2026-12-08T11:05:52.462Z
+publishedAt: 2026-12-08T11:00:39.244Z
 developing: true
 category: "economy"
 tags: ["education", "health"]
@@ -27,7 +27,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-08T11:05:52.200Z"
+  evaluatedAt: "2026-12-08T11:00:38.930Z"
   clusterId: 1154
   claimIds:
     - 273714
@@ -42,7 +42,7 @@ publication:
   slug: "economy-1154"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-08T11:05:52.200Z"
+  checkedAt: "2026-12-08T11:00:38.930Z"
   clusterId: 1154
   claimIds:
     - 273714
