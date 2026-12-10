@@ -1,5 +1,7 @@
 ---
 title: "ভারতের পররাষ্ট্র সচিব বিক্রম মিশ্রির স্থলাভিষিক্ত হচ্ছেন পবন কাপুর"
+thumbnail: "/images/international-1525.webp"
+thumbnailAlt: "ভারতের পররাষ্ট্র সচিব বিক্রম মিশ্রির স্থলাভিষিক্ত হচ্ছেন পবন কাপুর — ছবি: প্রথম আলো"
 seoTitle: "ভারতের পররাষ্ট্র সচিব বিক্রম মিশ্রির স্থলাভিষিক্ত হচ্ছেন পবন কাপুর"
 excerpt: "Ambassador Pavan K oor pointed next foreign secretary of @MEAIndia — Abhishek Jha (@abhishekjha১৫৭) ডিসেম্বর ৯, ২০২৬ ১৯৬৬ সালে জন্ম নেয়া পবন কাপুর ভারতের ইন্ডিয়ান ইনস্টিটিউট অব ম্য"
 seoDescription: "Ambassador Pavan K oor pointed next foreign secretary of @MEAIndia — Abhishek Jha (@abhishekjha১৫৭) ডিসেম্বর ৯, ২০২৬ ১৯৬৬ সালে জন্ম নেয়া পবন কাপুর ভারতের …"
