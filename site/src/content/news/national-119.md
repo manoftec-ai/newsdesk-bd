@@ -8,7 +8,7 @@ seoDescription: "চট্টগ্রাম বন্দর জাতীয়�
 date: 2026-09-19T10:02:43.000Z
 updated: 2026-10-15T14:40:56.000Z
 tracked: true
-lastChecked: 2026-12-09T14:26:40.260Z
+lastChecked: 2026-12-10T16:32:33.120Z
 category: "national"
 tags:
   - chattogram
