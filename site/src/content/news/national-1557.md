@@ -4,7 +4,7 @@ seoTitle: "ছিলেন চারুকলার ছাত্র, সেখ�
 excerpt: "পড়াশোনা শেষে নিজ এলাকায় ফিরে গিয়ে প্রথমে রাজনীতি করার চেষ্টা করেন, তারপর প্রতিষ্ঠা করেন একটি এনজিও। বিশ্ববিদ্যালয় কর্তৃপক্ষের দেওয়া তথ্য বলছে, নাথানের ভর্তির সেশন ছিল ১৯৯৫-৯৬ সাল।"
 seoDescription: "পড়াশোনা শেষে নিজ এলাকায় ফিরে গিয়ে প্রথমে রাজনীতি করার চেষ্টা করেন, তারপর প্রতিষ্ঠা করেন একটি এনজিও। বিশ্ববিদ্যালয় কর্তৃপক্ষের দেওয়া তথ্য বলছে, নাথানের ভর…"
 date: 2026-12-09T20:42:32.000Z
-publishedAt: 2026-12-10T07:01:41.978Z
+publishedAt: 2026-12-10T06:55:46.824Z
 developing: false
 category: "national"
 tags: ["education", "dhaka", "chattogram"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-10T07:01:41.655Z"
+  evaluatedAt: "2026-12-10T06:55:46.506Z"
   clusterId: 1557
   claimIds:
     - 510947
@@ -46,7 +46,7 @@ publication:
   slug: "national-1557"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-10T07:01:41.655Z"
+  checkedAt: "2026-12-10T06:55:46.506Z"
   clusterId: 1557
   claimIds:
     - 510947

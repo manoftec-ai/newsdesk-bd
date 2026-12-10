@@ -4,7 +4,7 @@ seoTitle: "পেঙ্গুইন সিরিজে হুমায়ূন: �
 excerpt: "হুমায়ূন প্রসঙ্গে একটি লেখায় (‘হুমায়ূন ফেনোমেননের ভাষ্য’, ২১ জুলাই ২০২৬, দৈনিক , অনলাইন সংস্করণ) কিছুট লিখেওছি আমি সে প্রসঙ্গে। হুমায়ূনের সাহিত্যের মৌলিক এই অবদানটি অবশ্য অনুল্লেখ্য"
 seoDescription: "হুমায়ূন প্রসঙ্গে একটি লেখায় (‘হুমায়ূন ফেনোমেননের ভাষ্য’, ২১ জুলাই ২০২৬, দৈনিক , অনলাইন সংস্করণ) কিছুট লিখেওছি আমি সে প্রসঙ্গে। হুমায়ূনের সাহিত্যের মৌলিক এ…"
 date: 2026-12-10T05:17:31.000Z
-publishedAt: 2026-12-10T07:01:41.953Z
+publishedAt: 2026-12-10T06:55:46.798Z
 developing: true
 category: "opinion"
 tags: ["opinion"]
@@ -28,7 +28,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-10T07:01:41.655Z"
+  evaluatedAt: "2026-12-10T06:55:46.506Z"
   clusterId: 1581
   claimIds:
     - 521807
@@ -43,7 +43,7 @@ publication:
   slug: "opinion-1581"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-10T07:01:41.655Z"
+  checkedAt: "2026-12-10T06:55:46.506Z"
   clusterId: 1581
   claimIds:
     - 521807
