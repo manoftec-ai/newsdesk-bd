@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "generatedBy": "tools/event_graph.mjs",
-    "storyCount": 10915,
+    "storyCount": 10916,
     "kinds": [
       "claim",
       "evidence",
@@ -15,8 +15,8 @@
       "cluster_id": 1,
       "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
       "first_seen": "2026-12-12T02:06:40.424Z",
-      "last_update": "2026-12-12T09:16:45.386Z",
-      "claim_count": 47,
+      "last_update": "2026-12-12T09:49:21.807Z",
+      "claim_count": 49,
       "events": [
         {
           "ts": "2026-12-07T05:35:13.000Z",
@@ -3482,6 +3482,28 @@
           }
         },
         {
+          "ts": "2026-12-12T09:19:24.000Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/new-era-cyber-insecurity-bangladesh/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:19:24.000Z",
+          "kind": "evidence",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/new-era-cyber-insecurity-bangladesh/"
+          }
+        },
+        {
           "ts": "2026-12-12T09:37:29.941Z",
           "kind": "evidence",
           "claim_id": 2041,
@@ -3532,6 +3554,76 @@
             "sources": "[\"c2041\",\"c2042\"]",
             "resolution": "unresolved"
           }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.229Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91171"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.296Z",
+          "kind": "claim",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ"
+        },
+        {
+          "ts": "2026-12-12T10:22:14.297Z",
+          "kind": "evidence",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91171"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.335Z",
+          "kind": "claim",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:19.331Z",
+          "kind": "conflict",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "conflict_type": "polarity",
+            "field": "সমর্থন",
+            "sources": "[\"c2041\",\"c2042\"]",
+            "resolution": "unresolved"
+          }
         }
       ],
       "related": [
@@ -3544,6 +3636,14 @@
           "headline": "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে আনন্দঘন সময় কাটালেন প্রধানমন্ত্রী"
         },
         {
+          "cluster_id": 66,
+          "slug": "politics-66",
+          "actor_links": 1,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১"
+        },
+        {
           "cluster_id": 141,
           "slug": "sports-141",
           "actor_links": 1,
@@ -3552,18 +3652,10 @@
           "headline": "ক্ষমতাসীন দলকে ‘ওন’ করেন, এমন ব্যক্তিদের সরকারি প্রতিষ্ঠানে দায়িত্ব দেওয়া উচিত: শাহে আলম"
         },
         {
-          "cluster_id": 66,
-          "slug": "politics-66",
-          "actor_links": 1,
-          "source_links": 0,
-          "claim_count": 1,
-          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১"
-        },
-        {
           "cluster_id": 132,
           "slug": "national-132",
           "actor_links": 0,
-          "source_links": 2,
+          "source_links": 3,
           "claim_count": 3,
           "headline": "কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু, এখন পর্যন্ত যা জানা যাচ্ছে"
         },
@@ -3576,12 +3668,12 @@
           "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
         },
         {
-          "cluster_id": 122,
-          "slug": "national-122",
+          "cluster_id": 129,
+          "slug": "sports-129",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
-          "headline": "রাশিয়ার ভয়াবহ হামলায় রক্তাক্ত ইউক্রেন, এক দিনেই নিহত ২৯"
+          "claim_count": 3,
+          "headline": "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি হয়েছে: সামরিক উপদেষ্টা"
         }
       ]
     },
@@ -4805,7 +4897,7 @@
       "cluster_id": 139,
       "headline": "চাঁপাইনবাবগঞ্জে বিদ্যুৎস্পৃষ্টে মা-মেয়ের মৃত্যু",
       "first_seen": "2026-12-12T08:34:32.088Z",
-      "last_update": "2026-12-12T09:16:45.398Z",
+      "last_update": "2026-12-12T09:49:21.832Z",
       "claim_count": 2,
       "events": [
         {
@@ -5172,7 +5264,7 @@
       "cluster_id": 145,
       "headline": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
       "first_seen": "2026-12-12T09:16:45.386Z",
-      "last_update": "2026-12-12T09:16:45.388Z",
+      "last_update": "2026-12-12T09:49:21.809Z",
       "claim_count": 2,
       "events": [
         {
@@ -5405,12 +5497,107 @@
     },
     "economy-153": {
       "cluster_id": 153,
-      "headline": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রে প্রথম ইউনিটের বিদ্যুৎ উৎপাদন প্রক্রিয়া শুরুর অনুমোদন",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+      "first_seen": "2026-12-12T09:49:21.823Z",
+      "last_update": "2026-12-12T09:49:21.825Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T13:21:47.000Z",
+          "kind": "evidence",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPWnJ5N2YxTnF3QjNWRTh3RUo2anB2QVY2aS1ianZFU3JPVmRoY2FyajlDODQ0Sl8yaHF1aURlMGxWeUI2UjlhRjdVUlVCczFGZVowbmxRSlhtVlBJWDA4QVRqUlZKQkpNSW5ueFpiZlUxa2FVNDhFWjVsX2o4Rl9IVDdOUE5FaTJ1UzNhMGk4SVBOR3YzNnppZzR4TE1Rd0dCX2ZUNnNzejZCa1Vnb3FHQnIwTnZndVJEazF0Rm9DZnVEU2dZeDJKUmtod3NYaHdVNmdnNTNNYjBONHhhemxBMTdYdDJzYjVXNjhBQnJzR3ZaR3g5SjdZSEx1X3hFRUdfdkZxWmNRVzdnYmtYNm9LZDA4UXhiQmZiaHViZTYxMGtnbXRUcXJDNFpmeDczWDJpMlVJY1ZBOUVpTm0tS2ZqemdPSGx4SnpZQ1VsREtJeWNKOWVvd2l1VXF1NEp6NHFTX1hhQ0x6YUZhcm1rTzM2eHFoalFUeG1EaWtYSC1SSXJYeFVSajFZYWtUT29qZkpaZURpWXNVNGFFck9WSzItbFFlckYtZGlDNXlSSkloTU92SzFIZ085Nmo4YXJMTVd2eWxUSHV0N25vM0ZDUXh3bnkta2o1aFRFYXA1R1JJT3FSWVRfaXVTOFZQRW0zblJhNklZQjBJN2h2T3JNWkNUZm9saXNqakZBVmxpVl9yMkVWR3BveDRBMkpSRExRMlp6MGFzTGR1R1R5UmUtMXF5UXo2ZTNzTmY4YU9WcS1rYlEwQXdteVh3cGh1M3lER0FLaWhqVUJoY2JnWWxmWjJxTEZVUm1scy0zbE5PV09nUy1IWGZLSXF5d2Z3T1BLMTJ4cmtaSzdIbnZUUlNDUy1reg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T13:21:47.000Z",
+          "kind": "evidence",
+          "claim_id": 6030,
+          "claim_text": "সীমান্তে উত্তেজনা বরদাশত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPWnJ5N2YxTnF3QjNWRTh3RUo2anB2QVY2aS1ianZFU3JPVmRoY2FyajlDODQ0Sl8yaHF1aURlMGxWeUI2UjlhRjdVUlVCczFGZVowbmxRSlhtVlBJWDA4QVRqUlZKQkpNSW5ueFpiZlUxa2FVNDhFWjVsX2o4Rl9IVDdOUE5FaTJ1UzNhMGk4SVBOR3YzNnppZzR4TE1Rd0dCX2ZUNnNzejZCa1Vnb3FHQnIwTnZndVJEazF0Rm9DZnVEU2dZeDJKUmtod3NYaHdVNmdnNTNNYjBONHhhemxBMTdYdDJzYjVXNjhBQnJzR3ZaR3g5SjdZSEx1X3hFRUdfdkZxWmNRVzdnYmtYNm9LZDA4UXhiQmZiaHViZTYxMGtnbXRUcXJDNFpmeDczWDJpMlVJY1ZBOUVpTm0tS2ZqemdPSGx4SnpZQ1VsREtJeWNKOWVvd2l1VXF1NEp6NHFTX1hhQ0x6YUZhcm1rTzM2eHFoalFUeG1EaWtYSC1SSXJYeFVSajFZYWtUT29qZkpaZURpWXNVNGFFck9WSzItbFFlckYtZGlDNXlSSkloTU92SzFIZ085Nmo4YXJMTVd2eWxUSHV0N25vM0ZDUXh3bnkta2o1aFRFYXA1R1JJT3FSWVRfaXVTOFZQRW0zblJhNklZQjBJN2h2T3JNWkNUZm9saXNqakZBVmxpVl9yMkVWR3BveDRBMkpSRExRMlp6MGFzTGR1R1R5UmUtMXF5UXo2ZTNzTmY4YU9WcS1rYlEwQXdteVh3cGh1M3lER0FLaWhqVUJoY2JnWWxmWjJxTEZVUm1scy0zbE5PV09nUy1IWGZLSXF5d2Z3T1BLMTJ4cmtaSzdIbnZUUlNDUy1reg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T16:07:50.000Z",
+          "kind": "evidence",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwajNLaXVfcHJnWkdaSkEweU1pcmg2OEhONWxFQ1MtRExjakxCVGJDY004YmtLTmdqcXctTHRhcjc1STl5TnQxcXBLRFluZWZFS0dIWGpR?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.151Z",
+          "kind": "claim",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.154Z",
+          "kind": "claim",
+          "claim_id": 6030,
+          "claim_text": "সীমান্তে উত্তেজনা বরদাশত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6030,
+          "claim_text": "সীমান্তে উত্তেজনা বরদাশত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 42,
+          "slug": "national-42",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "মোটরসাইকেলে এসে প্রাইভেটকারে গুলি, স্বেচ্ছাসেবক দল নেতা নিহত"
+        },
+        {
+          "cluster_id": 35,
+          "slug": "national-35",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বান্দরবানে শহীদ সেনাসদস্য ফিরোজের পরিবারের পাশে সেনাবাহিনী"
+        },
+        {
+          "cluster_id": 8,
+          "slug": "national-8",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
+        }
+      ]
     },
     "economy-1530": {
       "cluster_id": 1530,
@@ -5459,11 +5646,41 @@
     },
     "economy-155": {
       "cluster_id": 155,
-      "headline": "কোম্পানিগুলো নিজে থেকে আইপিওতে না এলে আইন প্রয়োগ করা হবে: বিএসইসি চেয়ারম্যান",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+      "first_seen": "2026-12-12T09:49:22.469Z",
+      "last_update": "2026-12-12T09:49:22.472Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:27:31.000Z",
+          "kind": "evidence",
+          "claim_id": 6033,
+          "claim_text": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/district/x0khgdnj2i"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.165Z",
+          "kind": "claim",
+          "claim_id": 6033,
+          "claim_text": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6033,
+          "claim_text": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "economy-1555": {
@@ -5486,11 +5703,41 @@
     },
     "economy-156": {
       "cluster_id": 156,
-      "headline": "১১ খাতে অনলাইন ভ্যাট রিটার্ন বাধ্যতামূলক করলো এনবিআর",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+      "first_seen": "2026-12-12T09:49:22.474Z",
+      "last_update": "2026-12-12T09:49:22.476Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:23:59.000Z",
+          "kind": "evidence",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/jc47gbmwbp"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.167Z",
+          "kind": "claim",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "economy-1569": {
@@ -9541,7 +9788,7 @@
       "cluster_id": 56,
       "headline": "সেন্ট মার্টিনে পর্যটক কম, ভোগান্তি বেশি",
       "first_seen": "2026-12-12T02:52:38.689Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.818Z",
       "claim_count": 2,
       "events": [
         {
@@ -9692,7 +9939,7 @@
       "cluster_id": 57,
       "headline": "কেন সবার পছন্দের হয়ে উঠছে সুপার সেল কার বাজার?",
       "first_seen": "2026-12-12T02:52:38.694Z",
-      "last_update": "2026-12-12T09:16:45.396Z",
+      "last_update": "2026-12-12T09:49:21.822Z",
       "claim_count": 2,
       "events": [
         {
@@ -10052,7 +10299,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.837Z",
       "claim_count": 2,
       "events": [
         {
@@ -10721,7 +10968,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -11160,7 +11407,7 @@
       "cluster_id": 91,
       "headline": "যুবলীগ নেতার জামিনদার হয়ে কপাল পুড়ল বিএনপি নেতার",
       "first_seen": "2026-12-12T05:05:34.435Z",
-      "last_update": "2026-12-12T09:16:45.392Z",
+      "last_update": "2026-12-12T09:49:21.813Z",
       "claim_count": 2,
       "events": [
         {
@@ -11819,7 +12066,7 @@
       "cluster_id": 106,
       "headline": "‘ফিরোজা’য় ফিরলেন খালেদা জিয়া",
       "first_seen": "2026-12-12T05:48:55.670Z",
-      "last_update": "2026-12-12T09:16:45.402Z",
+      "last_update": "2026-12-12T09:49:21.842Z",
       "claim_count": 2,
       "events": [
         {
@@ -12254,6 +12501,14 @@
           "source_links": 0,
           "claim_count": 1,
           "headline": "চাঁদপুর জেলা কারাগারে মায়ের সঙ্গে থাকা তিন বছরের শিশুর মৃত্যু"
+        },
+        {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -12782,7 +13037,7 @@
       "cluster_id": 131,
       "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত",
       "first_seen": "2026-12-12T07:55:39.769Z",
-      "last_update": "2026-12-12T09:16:45.389Z",
+      "last_update": "2026-12-12T09:49:21.810Z",
       "claim_count": 4,
       "events": [
         {
@@ -13035,7 +13290,7 @@
       "cluster_id": 133,
       "headline": "বেগম রোকেয়া পদক পেলেন খালেদা জিয়াসহ যে ৫ নারী",
       "first_seen": "2026-12-12T07:55:39.792Z",
-      "last_update": "2026-12-12T09:16:45.401Z",
+      "last_update": "2026-12-12T09:49:21.839Z",
       "claim_count": 2,
       "events": [
         {
@@ -13516,7 +13771,7 @@
       "cluster_id": 146,
       "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
       "first_seen": "2026-12-12T09:16:45.389Z",
-      "last_update": "2026-12-12T09:16:45.390Z",
+      "last_update": "2026-12-12T09:49:21.811Z",
       "claim_count": 2,
       "events": [
         {
@@ -13888,11 +14143,41 @@
     },
     "entertainment-158": {
       "cluster_id": 158,
-      "headline": "কাজ হারানোর ভয়ে বিনা পারিশ্রমিকেও অভিনয়",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+      "first_seen": "2026-12-12T09:49:22.481Z",
+      "last_update": "2026-12-12T09:49:22.483Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:13:05.000Z",
+          "kind": "evidence",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/fsz1pqgvvh"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.173Z",
+          "kind": "claim",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-1584": {
@@ -13915,11 +14200,41 @@
     },
     "entertainment-159": {
       "cluster_id": 159,
-      "headline": "কাকফাঁকা এক সকালে!",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+      "first_seen": "2026-12-12T09:49:22.485Z",
+      "last_update": "2026-12-12T09:49:22.486Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:09:15.000Z",
+          "kind": "evidence",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/ganges-treaty-international-media/"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.176Z",
+          "kind": "claim",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-1592": {
@@ -18033,7 +18348,7 @@
       "cluster_id": 53,
       "headline": "সার্ক মানবাধিকার ফাউন্ডেশন চট্টগ্রাম মহানগরের র্যালি",
       "first_seen": "2026-12-12T02:52:38.675Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.815Z",
       "claim_count": 3,
       "events": [
         {
@@ -18278,7 +18593,7 @@
       "cluster_id": 56,
       "headline": "সেন্ট মার্টিনে পর্যটক কম, ভোগান্তি বেশি",
       "first_seen": "2026-12-12T02:52:38.689Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.818Z",
       "claim_count": 2,
       "events": [
         {
@@ -18537,7 +18852,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.837Z",
       "claim_count": 2,
       "events": [
         {
@@ -19203,7 +19518,7 @@
       "cluster_id": 81,
       "headline": "এবিজি মিডিয়া কাপের সেমিফাইনালে কে কার মুখোমুখি",
       "first_seen": "2026-12-12T04:25:30.310Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.819Z",
       "claim_count": 2,
       "events": [
         {
@@ -19345,7 +19660,7 @@
       "cluster_id": 84,
       "headline": "আজ শহীদ নূর হোসেন দিবস",
       "first_seen": "2026-12-12T04:25:30.349Z",
-      "last_update": "2026-12-12T09:16:45.402Z",
+      "last_update": "2026-12-12T09:49:21.841Z",
       "claim_count": 2,
       "events": [
         {
@@ -19929,7 +20244,7 @@
       "cluster_id": 94,
       "headline": "এক সপ্তাহের ব্যবধানে রূপপুর পারমাণবিকে দুই রুশ প্রকৌশলীর মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.465Z",
-      "last_update": "2026-12-12T09:16:45.401Z",
+      "last_update": "2026-12-12T09:49:21.840Z",
       "claim_count": 2,
       "events": [
         {
@@ -20114,8 +20429,8 @@
       "cluster_id": 1,
       "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
       "first_seen": "2026-12-12T02:06:40.424Z",
-      "last_update": "2026-12-12T09:16:45.386Z",
-      "claim_count": 47,
+      "last_update": "2026-12-12T09:49:21.807Z",
+      "claim_count": 49,
       "events": [
         {
           "ts": "2026-12-07T05:35:13.000Z",
@@ -23581,6 +23896,28 @@
           }
         },
         {
+          "ts": "2026-12-12T09:19:24.000Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/new-era-cyber-insecurity-bangladesh/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:19:24.000Z",
+          "kind": "evidence",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/new-era-cyber-insecurity-bangladesh/"
+          }
+        },
+        {
           "ts": "2026-12-12T09:37:29.941Z",
           "kind": "evidence",
           "claim_id": 2041,
@@ -23631,6 +23968,76 @@
             "sources": "[\"c2041\",\"c2042\"]",
             "resolution": "unresolved"
           }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.229Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91171"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.296Z",
+          "kind": "claim",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ"
+        },
+        {
+          "ts": "2026-12-12T10:22:14.297Z",
+          "kind": "evidence",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91171"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.335Z",
+          "kind": "claim",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:19.331Z",
+          "kind": "conflict",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "conflict_type": "polarity",
+            "field": "সমর্থন",
+            "sources": "[\"c2041\",\"c2042\"]",
+            "resolution": "unresolved"
+          }
         }
       ],
       "related": [
@@ -23643,6 +24050,14 @@
           "headline": "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে আনন্দঘন সময় কাটালেন প্রধানমন্ত্রী"
         },
         {
+          "cluster_id": 66,
+          "slug": "politics-66",
+          "actor_links": 1,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১"
+        },
+        {
           "cluster_id": 141,
           "slug": "sports-141",
           "actor_links": 1,
@@ -23651,18 +24066,10 @@
           "headline": "ক্ষমতাসীন দলকে ‘ওন’ করেন, এমন ব্যক্তিদের সরকারি প্রতিষ্ঠানে দায়িত্ব দেওয়া উচিত: শাহে আলম"
         },
         {
-          "cluster_id": 66,
-          "slug": "politics-66",
-          "actor_links": 1,
-          "source_links": 0,
-          "claim_count": 1,
-          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১"
-        },
-        {
           "cluster_id": 132,
           "slug": "national-132",
           "actor_links": 0,
-          "source_links": 2,
+          "source_links": 3,
           "claim_count": 3,
           "headline": "কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু, এখন পর্যন্ত যা জানা যাচ্ছে"
         },
@@ -23675,12 +24082,12 @@
           "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
         },
         {
-          "cluster_id": 122,
-          "slug": "national-122",
+          "cluster_id": 129,
+          "slug": "sports-129",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
-          "headline": "রাশিয়ার ভয়াবহ হামলায় রক্তাক্ত ইউক্রেন, এক দিনেই নিহত ২৯"
+          "claim_count": 3,
+          "headline": "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি হয়েছে: সামরিক উপদেষ্টা"
         }
       ]
     },
@@ -24326,7 +24733,7 @@
       "cluster_id": 105,
       "headline": "একটি এলএনজি টার্মিনাল বন্ধ থাকবে আজ, গ্যাস সরবরাহ কমবে",
       "first_seen": "2026-12-12T05:48:55.666Z",
-      "last_update": "2026-12-12T09:16:45.399Z",
+      "last_update": "2026-12-12T09:49:21.835Z",
       "claim_count": 3,
       "events": [
         {
@@ -24539,7 +24946,7 @@
       "cluster_id": 106,
       "headline": "‘ফিরোজা’য় ফিরলেন খালেদা জিয়া",
       "first_seen": "2026-12-12T05:48:55.670Z",
-      "last_update": "2026-12-12T09:16:45.402Z",
+      "last_update": "2026-12-12T09:49:21.842Z",
       "claim_count": 2,
       "events": [
         {
@@ -25548,6 +25955,14 @@
           "source_links": 0,
           "claim_count": 1,
           "headline": "চাঁদপুর জেলা কারাগারে মায়ের সঙ্গে থাকা তিন বছরের শিশুর মৃত্যু"
+        },
+        {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -26087,7 +26502,7 @@
       "cluster_id": 123,
       "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে",
       "first_seen": "2026-12-12T07:14:06.810Z",
-      "last_update": "2026-12-12T09:16:45.396Z",
+      "last_update": "2026-12-12T09:49:21.821Z",
       "claim_count": 2,
       "events": [
         {
@@ -27570,7 +27985,7 @@
       "cluster_id": 145,
       "headline": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
       "first_seen": "2026-12-12T09:16:45.386Z",
-      "last_update": "2026-12-12T09:16:45.388Z",
+      "last_update": "2026-12-12T09:49:21.809Z",
       "claim_count": 2,
       "events": [
         {
@@ -27703,7 +28118,7 @@
       "cluster_id": 146,
       "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
       "first_seen": "2026-12-12T09:16:45.389Z",
-      "last_update": "2026-12-12T09:16:45.390Z",
+      "last_update": "2026-12-12T09:49:21.811Z",
       "claim_count": 2,
       "events": [
         {
@@ -28459,11 +28874,41 @@
     },
     "international-156": {
       "cluster_id": 156,
-      "headline": "চীনে পাচার হয়েছে এনভিডিয়ার এআই চিপ, সেনেটে স্বীকারোক্তি জেনসেন হুয়াংয়ের",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+      "first_seen": "2026-12-12T09:49:22.474Z",
+      "last_update": "2026-12-12T09:49:22.476Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:23:59.000Z",
+          "kind": "evidence",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/jc47gbmwbp"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.167Z",
+          "kind": "claim",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1561": {
@@ -34731,7 +35176,7 @@
       "cluster_id": 3,
       "headline": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ১৪ ডিসেম্বর",
       "first_seen": "2026-12-12T02:06:40.451Z",
-      "last_update": "2026-12-12T09:16:45.394Z",
+      "last_update": "2026-12-12T09:49:21.816Z",
       "claim_count": 5,
       "events": [
         {
@@ -36185,7 +36630,7 @@
       "cluster_id": 35,
       "headline": "বান্দরবানে শহীদ সেনাসদস্য ফিরোজের পরিবারের পাশে সেনাবাহিনী",
       "first_seen": "2026-12-12T02:06:40.587Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.836Z",
       "claim_count": 2,
       "events": [
         {
@@ -36259,6 +36704,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 153,
+          "slug": "national-153",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
         {
           "cluster_id": 42,
           "slug": "national-42",
@@ -41737,7 +42190,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.837Z",
       "claim_count": 2,
       "events": [
         {
@@ -42442,7 +42895,7 @@
       "cluster_id": 66,
       "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
       "first_seen": "2026-12-12T03:43:03.411Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -42517,20 +42970,20 @@
       ],
       "related": [
         {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 1,
+          "source_links": 2,
+          "claim_count": 13,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
+        },
+        {
           "cluster_id": 49,
           "slug": "national-49",
           "actor_links": 1,
           "source_links": 0,
           "claim_count": 1,
           "headline": "যুক্তরাষ্ট্রে মসজিদে গুলিতে নিহত ২"
-        },
-        {
-          "cluster_id": 1,
-          "slug": "national-1",
-          "actor_links": 1,
-          "source_links": 0,
-          "claim_count": 3,
-          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -42754,7 +43207,7 @@
       "cluster_id": 7,
       "headline": "কেএনএফ এর হাতে থাকা জিম্মিদের বিষয়ে স্বরাষ্ট্রমন্ত্রীর স্পষ্ট বার্তা",
       "first_seen": "2026-12-12T02:06:40.472Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.838Z",
       "claim_count": 3,
       "events": [
         {
@@ -43898,7 +44351,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -44483,7 +44936,7 @@
       "cluster_id": 81,
       "headline": "এবিজি মিডিয়া কাপের সেমিফাইনালে কে কার মুখোমুখি",
       "first_seen": "2026-12-12T04:25:30.310Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.819Z",
       "claim_count": 2,
       "events": [
         {
@@ -45306,7 +45759,7 @@
       "cluster_id": 91,
       "headline": "যুবলীগ নেতার জামিনদার হয়ে কপাল পুড়ল বিএনপি নেতার",
       "first_seen": "2026-12-12T05:05:34.435Z",
-      "last_update": "2026-12-12T09:16:45.392Z",
+      "last_update": "2026-12-12T09:49:21.813Z",
       "claim_count": 2,
       "events": [
         {
@@ -45596,7 +46049,7 @@
       "cluster_id": 95,
       "headline": "সৌদিতে সড়ক দুর্ঘটনায় একই পরিবারের ৬ জনের মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.471Z",
-      "last_update": "2026-12-12T09:16:45.403Z",
+      "last_update": "2026-12-12T09:49:21.843Z",
       "claim_count": 2,
       "events": [
         {
@@ -45987,7 +46440,7 @@
       "cluster_id": 105,
       "headline": "একটি এলএনজি টার্মিনাল বন্ধ থাকবে আজ, গ্যাস সরবরাহ কমবে",
       "first_seen": "2026-12-12T05:48:55.666Z",
-      "last_update": "2026-12-12T09:16:45.399Z",
+      "last_update": "2026-12-12T09:49:21.835Z",
       "claim_count": 3,
       "events": [
         {
@@ -46971,8 +47424,8 @@
       "cluster_id": 1,
       "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
       "first_seen": "2026-12-12T02:06:40.424Z",
-      "last_update": "2026-12-12T09:16:45.386Z",
-      "claim_count": 47,
+      "last_update": "2026-12-12T09:49:21.807Z",
+      "claim_count": 49,
       "events": [
         {
           "ts": "2026-12-07T05:35:13.000Z",
@@ -50438,6 +50891,28 @@
           }
         },
         {
+          "ts": "2026-12-12T09:19:24.000Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/new-era-cyber-insecurity-bangladesh/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:19:24.000Z",
+          "kind": "evidence",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/new-era-cyber-insecurity-bangladesh/"
+          }
+        },
+        {
           "ts": "2026-12-12T09:37:29.941Z",
           "kind": "evidence",
           "claim_id": 2041,
@@ -50488,6 +50963,76 @@
             "sources": "[\"c2041\",\"c2042\"]",
             "resolution": "unresolved"
           }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.229Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91171"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.296Z",
+          "kind": "claim",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ"
+        },
+        {
+          "ts": "2026-12-12T10:22:14.297Z",
+          "kind": "evidence",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91171"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:14.335Z",
+          "kind": "claim",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 5718,
+          "claim_text": "উরুগুয়েকে ১৪-২ গোলে হারাল বাংলাদেশ",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 5739,
+          "claim_text": "সাইবার নিরাপত্তায় নতুন শঙ্কার যুগ: বাংলাদেশের করণীয়",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:19.331Z",
+          "kind": "conflict",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "conflict_type": "polarity",
+            "field": "সমর্থন",
+            "sources": "[\"c2041\",\"c2042\"]",
+            "resolution": "unresolved"
+          }
         }
       ],
       "related": [
@@ -50500,6 +51045,14 @@
           "headline": "জুমার নামাজ শেষে শিশু-কিশোরদের সঙ্গে আনন্দঘন সময় কাটালেন প্রধানমন্ত্রী"
         },
         {
+          "cluster_id": 66,
+          "slug": "politics-66",
+          "actor_links": 1,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১"
+        },
+        {
           "cluster_id": 141,
           "slug": "sports-141",
           "actor_links": 1,
@@ -50508,18 +51061,10 @@
           "headline": "ক্ষমতাসীন দলকে ‘ওন’ করেন, এমন ব্যক্তিদের সরকারি প্রতিষ্ঠানে দায়িত্ব দেওয়া উচিত: শাহে আলম"
         },
         {
-          "cluster_id": 66,
-          "slug": "politics-66",
-          "actor_links": 1,
-          "source_links": 0,
-          "claim_count": 1,
-          "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১"
-        },
-        {
           "cluster_id": 132,
           "slug": "national-132",
           "actor_links": 0,
-          "source_links": 2,
+          "source_links": 3,
           "claim_count": 3,
           "headline": "কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু, এখন পর্যন্ত যা জানা যাচ্ছে"
         },
@@ -50532,12 +51077,12 @@
           "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
         },
         {
-          "cluster_id": 122,
-          "slug": "national-122",
+          "cluster_id": 129,
+          "slug": "sports-129",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
-          "headline": "রাশিয়ার ভয়াবহ হামলায় রক্তাক্ত ইউক্রেন, এক দিনেই নিহত ২৯"
+          "claim_count": 3,
+          "headline": "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি হয়েছে: সামরিক উপদেষ্টা"
         }
       ]
     },
@@ -51722,7 +52267,7 @@
       "cluster_id": 105,
       "headline": "একটি এলএনজি টার্মিনাল বন্ধ থাকবে আজ, গ্যাস সরবরাহ কমবে",
       "first_seen": "2026-12-12T05:48:55.666Z",
-      "last_update": "2026-12-12T09:16:45.399Z",
+      "last_update": "2026-12-12T09:49:21.835Z",
       "claim_count": 3,
       "events": [
         {
@@ -51980,7 +52525,7 @@
       "cluster_id": 106,
       "headline": "‘ফিরোজা’য় ফিরলেন খালেদা জিয়া",
       "first_seen": "2026-12-12T05:48:55.670Z",
-      "last_update": "2026-12-12T09:16:45.402Z",
+      "last_update": "2026-12-12T09:49:21.842Z",
       "claim_count": 2,
       "events": [
         {
@@ -54069,6 +54614,14 @@
           "source_links": 0,
           "claim_count": 1,
           "headline": "চাঁদপুর জেলা কারাগারে মায়ের সঙ্গে থাকা তিন বছরের শিশুর মৃত্যু"
+        },
+        {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -55108,7 +55661,7 @@
       "cluster_id": 123,
       "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে",
       "first_seen": "2026-12-12T07:14:06.810Z",
-      "last_update": "2026-12-12T09:16:45.396Z",
+      "last_update": "2026-12-12T09:49:21.821Z",
       "claim_count": 2,
       "events": [
         {
@@ -56575,7 +57128,7 @@
       "cluster_id": 131,
       "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত",
       "first_seen": "2026-12-12T07:55:39.769Z",
-      "last_update": "2026-12-12T09:16:45.389Z",
+      "last_update": "2026-12-12T09:49:21.810Z",
       "claim_count": 4,
       "events": [
         {
@@ -57044,6 +57597,14 @@
           "headline": "চাঁদপুর জেলা কারাগারে মায়ের সঙ্গে থাকা তিন বছরের শিশুর মৃত্যু"
         },
         {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 0,
+          "source_links": 3,
+          "claim_count": 7,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
+        },
+        {
           "cluster_id": 121,
           "slug": "national-121",
           "actor_links": 0,
@@ -57066,14 +57627,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল প্রশাসন"
-        },
-        {
-          "cluster_id": 1,
-          "slug": "national-1",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 6,
-          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -57171,7 +57724,7 @@
       "cluster_id": 133,
       "headline": "বেগম রোকেয়া পদক পেলেন খালেদা জিয়াসহ যে ৫ নারী",
       "first_seen": "2026-12-12T07:55:39.792Z",
-      "last_update": "2026-12-12T09:16:45.401Z",
+      "last_update": "2026-12-12T09:49:21.839Z",
       "claim_count": 2,
       "events": [
         {
@@ -57985,7 +58538,7 @@
       "cluster_id": 139,
       "headline": "চাঁপাইনবাবগঞ্জে বিদ্যুৎস্পৃষ্টে মা-মেয়ের মৃত্যু",
       "first_seen": "2026-12-12T08:34:32.088Z",
-      "last_update": "2026-12-12T09:16:45.398Z",
+      "last_update": "2026-12-12T09:49:21.832Z",
       "claim_count": 2,
       "events": [
         {
@@ -58945,7 +59498,7 @@
       "cluster_id": 145,
       "headline": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
       "first_seen": "2026-12-12T09:16:45.386Z",
-      "last_update": "2026-12-12T09:16:45.388Z",
+      "last_update": "2026-12-12T09:49:21.809Z",
       "claim_count": 2,
       "events": [
         {
@@ -59114,7 +59667,7 @@
       "cluster_id": 146,
       "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
       "first_seen": "2026-12-12T09:16:45.389Z",
-      "last_update": "2026-12-12T09:16:45.390Z",
+      "last_update": "2026-12-12T09:49:21.811Z",
       "claim_count": 2,
       "events": [
         {
@@ -59332,7 +59885,7 @@
       "cluster_id": 147,
       "headline": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
       "first_seen": "2026-12-12T09:16:45.391Z",
-      "last_update": "2026-12-12T09:16:45.392Z",
+      "last_update": "2026-12-12T09:49:21.812Z",
       "claim_count": 2,
       "events": [
         {
@@ -60312,12 +60865,107 @@
     },
     "national-153": {
       "cluster_id": 153,
-      "headline": "বাবা হলে মস্তিষ্কের আকার কমে, কমে টেস্টোস্টেরনও; নতুন গবেষণা",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+      "first_seen": "2026-12-12T09:49:21.823Z",
+      "last_update": "2026-12-12T09:49:21.825Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T13:21:47.000Z",
+          "kind": "evidence",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPWnJ5N2YxTnF3QjNWRTh3RUo2anB2QVY2aS1ianZFU3JPVmRoY2FyajlDODQ0Sl8yaHF1aURlMGxWeUI2UjlhRjdVUlVCczFGZVowbmxRSlhtVlBJWDA4QVRqUlZKQkpNSW5ueFpiZlUxa2FVNDhFWjVsX2o4Rl9IVDdOUE5FaTJ1UzNhMGk4SVBOR3YzNnppZzR4TE1Rd0dCX2ZUNnNzejZCa1Vnb3FHQnIwTnZndVJEazF0Rm9DZnVEU2dZeDJKUmtod3NYaHdVNmdnNTNNYjBONHhhemxBMTdYdDJzYjVXNjhBQnJzR3ZaR3g5SjdZSEx1X3hFRUdfdkZxWmNRVzdnYmtYNm9LZDA4UXhiQmZiaHViZTYxMGtnbXRUcXJDNFpmeDczWDJpMlVJY1ZBOUVpTm0tS2ZqemdPSGx4SnpZQ1VsREtJeWNKOWVvd2l1VXF1NEp6NHFTX1hhQ0x6YUZhcm1rTzM2eHFoalFUeG1EaWtYSC1SSXJYeFVSajFZYWtUT29qZkpaZURpWXNVNGFFck9WSzItbFFlckYtZGlDNXlSSkloTU92SzFIZ085Nmo4YXJMTVd2eWxUSHV0N25vM0ZDUXh3bnkta2o1aFRFYXA1R1JJT3FSWVRfaXVTOFZQRW0zblJhNklZQjBJN2h2T3JNWkNUZm9saXNqakZBVmxpVl9yMkVWR3BveDRBMkpSRExRMlp6MGFzTGR1R1R5UmUtMXF5UXo2ZTNzTmY4YU9WcS1rYlEwQXdteVh3cGh1M3lER0FLaWhqVUJoY2JnWWxmWjJxTEZVUm1scy0zbE5PV09nUy1IWGZLSXF5d2Z3T1BLMTJ4cmtaSzdIbnZUUlNDUy1reg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T13:21:47.000Z",
+          "kind": "evidence",
+          "claim_id": 6030,
+          "claim_text": "সীমান্তে উত্তেজনা বরদাশত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "source_id": "samakal",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxPWnJ5N2YxTnF3QjNWRTh3RUo2anB2QVY2aS1ianZFU3JPVmRoY2FyajlDODQ0Sl8yaHF1aURlMGxWeUI2UjlhRjdVUlVCczFGZVowbmxRSlhtVlBJWDA4QVRqUlZKQkpNSW5ueFpiZlUxa2FVNDhFWjVsX2o4Rl9IVDdOUE5FaTJ1UzNhMGk4SVBOR3YzNnppZzR4TE1Rd0dCX2ZUNnNzejZCa1Vnb3FHQnIwTnZndVJEazF0Rm9DZnVEU2dZeDJKUmtod3NYaHdVNmdnNTNNYjBONHhhemxBMTdYdDJzYjVXNjhBQnJzR3ZaR3g5SjdZSEx1X3hFRUdfdkZxWmNRVzdnYmtYNm9LZDA4UXhiQmZiaHViZTYxMGtnbXRUcXJDNFpmeDczWDJpMlVJY1ZBOUVpTm0tS2ZqemdPSGx4SnpZQ1VsREtJeWNKOWVvd2l1VXF1NEp6NHFTX1hhQ0x6YUZhcm1rTzM2eHFoalFUeG1EaWtYSC1SSXJYeFVSajFZYWtUT29qZkpaZURpWXNVNGFFck9WSzItbFFlckYtZGlDNXlSSkloTU92SzFIZ085Nmo4YXJMTVd2eWxUSHV0N25vM0ZDUXh3bnkta2o1aFRFYXA1R1JJT3FSWVRfaXVTOFZQRW0zblJhNklZQjBJN2h2T3JNWkNUZm9saXNqakZBVmxpVl9yMkVWR3BveDRBMkpSRExRMlp6MGFzTGR1R1R5UmUtMXF5UXo2ZTNzTmY4YU9WcS1rYlEwQXdteVh3cGh1M3lER0FLaWhqVUJoY2JnWWxmWjJxTEZVUm1scy0zbE5PV09nUy1IWGZLSXF5d2Z3T1BLMTJ4cmtaSzdIbnZUUlNDUy1reg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T16:07:50.000Z",
+          "kind": "evidence",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwajNLaXVfcHJnWkdaSkEweU1pcmg2OEhONWxFQ1MtRExjakxCVGJDY004YmtLTmdqcXctTHRhcjc1STl5TnQxcXBLRFluZWZFS0dIWGpR?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.151Z",
+          "kind": "claim",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.154Z",
+          "kind": "claim",
+          "claim_id": 6030,
+          "claim_text": "সীমান্তে উত্তেজনা বরদাশত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6029,
+          "claim_text": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6030,
+          "claim_text": "সীমান্তে উত্তেজনা বরদাশত করা হবে না: প্রতিমন্ত্রী অমিত",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 42,
+          "slug": "national-42",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "মোটরসাইকেলে এসে প্রাইভেটকারে গুলি, স্বেচ্ছাসেবক দল নেতা নিহত"
+        },
+        {
+          "cluster_id": 35,
+          "slug": "national-35",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বান্দরবানে শহীদ সেনাসদস্য ফিরোজের পরিবারের পাশে সেনাবাহিনী"
+        },
+        {
+          "cluster_id": 8,
+          "slug": "national-8",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
+        }
+      ]
     },
     "national-1530": {
       "cluster_id": 1530,
@@ -60411,11 +61059,81 @@
     },
     "national-154": {
       "cluster_id": 154,
-      "headline": "থানচি থেকে রুমা: চাঁদের আলোয় পাহাড়ি রাত, চোখের জলে বিদায়",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ভারতীয় পণ্য বর্জনের আহ্বানে ব্রাহ্মণবাড়িয়ায় প্রতিবাদ সমাবেশ",
+      "first_seen": "2026-12-12T09:49:21.826Z",
+      "last_update": "2026-12-12T09:49:21.829Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-08T12:53:00.000Z",
+          "kind": "evidence",
+          "claim_id": 6031,
+          "claim_text": "ভারতীয় পণ্য বর্জনের আহ্বানে ব্রাহ্মণবাড়িয়ায় প্রতিবাদ সমাবেশ",
+          "detail": {
+            "source_id": "daily-observer",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SZzZ3RWQ4NE9GNTVIenlvLVBxaUlNX3NKN2hOV1hwYjdSSFhnTUlaelpabkRKN1JnMkpCTjVFUzlsV2VkVXNJNGM3eHlWUQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T14:12:17.000Z",
+          "kind": "evidence",
+          "claim_id": 6031,
+          "claim_text": "ভারতীয় পণ্য বর্জনের আহ্বানে ব্রাহ্মণবাড়িয়ায় প্রতিবাদ সমাবেশ",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yTDdWZl9sWW1wWmJHS0Nqc25TYlhDUXNDZDZtYi1KaElqdUlhNDlkVzdXQ1dUZkg0OFRJbDZZdlFMTUFIU3hVTEpaZ2thdHlCeDIxdQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T14:12:17.000Z",
+          "kind": "evidence",
+          "claim_id": 6032,
+          "claim_text": "দল-মত নির্বিশেষে ভারতীয় পণ্য বর্জনের ডাক মো. তারেকের",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yTDdWZl9sWW1wWmJHS0Nqc25TYlhDUXNDZDZtYi1KaElqdUlhNDlkVzdXQ1dUZkg0OFRJbDZZdlFMTUFIU3hVTEpaZ2thdHlCeDIxdQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.157Z",
+          "kind": "claim",
+          "claim_id": 6031,
+          "claim_text": "ভারতীয় পণ্য বর্জনের আহ্বানে ব্রাহ্মণবাড়িয়ায় প্রতিবাদ সমাবেশ"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.160Z",
+          "kind": "claim",
+          "claim_id": 6032,
+          "claim_text": "দল-মত নির্বিশেষে ভারতীয় পণ্য বর্জনের ডাক মো. তারেকের"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6031,
+          "claim_text": "ভারতীয় পণ্য বর্জনের আহ্বানে ব্রাহ্মণবাড়িয়ায় প্রতিবাদ সমাবেশ",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6032,
+          "claim_text": "দল-মত নির্বিশেষে ভারতীয় পণ্য বর্জনের ডাক মো. তারেকের",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1540": {
@@ -60501,11 +61219,41 @@
     },
     "national-155": {
       "cluster_id": 155,
-      "headline": "শীত এলে ব্যাডমিন্টন, কেন সতর্কতা জরুরি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+      "first_seen": "2026-12-12T09:49:22.469Z",
+      "last_update": "2026-12-12T09:49:22.472Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:27:31.000Z",
+          "kind": "evidence",
+          "claim_id": 6033,
+          "claim_text": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/district/x0khgdnj2i"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.165Z",
+          "kind": "claim",
+          "claim_id": 6033,
+          "claim_text": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6033,
+          "claim_text": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1550": {
@@ -60600,11 +61348,41 @@
     },
     "national-156": {
       "cluster_id": 156,
-      "headline": "ঢাকা কর অঞ্চল–১৫ তে ৪২ পদে চাকরির সুযোগ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+      "first_seen": "2026-12-12T09:49:22.474Z",
+      "last_update": "2026-12-12T09:49:22.476Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:23:59.000Z",
+          "kind": "evidence",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/jc47gbmwbp"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.167Z",
+          "kind": "claim",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6034,
+          "claim_text": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1560": {
@@ -60699,11 +61477,41 @@
     },
     "national-157": {
       "cluster_id": 157,
-      "headline": "মেহেরপুরে মাদ্রাসার সেই দুই শিক্ষকের বিরুদ্ধে মামলা, চাকরির আশ্বাস দিয়ে ধর্ষণের অভিযোগ",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "নতুন পরিকল্পনা নিয়ে সৈয়দপুর বন্ধুসভার সাধারণ সভা",
+      "first_seen": "2026-12-12T09:49:22.477Z",
+      "last_update": "2026-12-12T09:49:22.479Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:18:12.000Z",
+          "kind": "evidence",
+          "claim_id": 6035,
+          "claim_text": "নতুন পরিকল্পনা নিয়ে সৈয়দপুর বন্ধুসভার সাধারণ সভা",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.bondhushava.com/activities/0wdya4ls4o"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.170Z",
+          "kind": "claim",
+          "claim_id": 6035,
+          "claim_text": "নতুন পরিকল্পনা নিয়ে সৈয়দপুর বন্ধুসভার সাধারণ সভা"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6035,
+          "claim_text": "নতুন পরিকল্পনা নিয়ে সৈয়দপুর বন্ধুসভার সাধারণ সভা",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1570": {
@@ -60798,11 +61606,41 @@
     },
     "national-158": {
       "cluster_id": 158,
-      "headline": "মানুষ কি মাংস খাওয়ার জন্যই তৈরি, নাকি নিরামিষেই সুস্থ থাকা সম্ভব",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+      "first_seen": "2026-12-12T09:49:22.481Z",
+      "last_update": "2026-12-12T09:49:22.483Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:13:05.000Z",
+          "kind": "evidence",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/fsz1pqgvvh"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.173Z",
+          "kind": "claim",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1580": {
@@ -60897,11 +61735,41 @@
     },
     "national-159": {
       "cluster_id": 159,
-      "headline": "সিলেটের আল-হামরা শপিং সিটিতে আগুন, নিয়ন্ত্রণে কাজ করছে ৯ ইউনিট",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+      "first_seen": "2026-12-12T09:49:22.485Z",
+      "last_update": "2026-12-12T09:49:22.486Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:09:15.000Z",
+          "kind": "evidence",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/ganges-treaty-international-media/"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.176Z",
+          "kind": "claim",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1590": {
@@ -60998,7 +61866,7 @@
       "cluster_id": 16,
       "headline": "স্বেচ্ছাসেবক দল নেতা আজাদ হত্যা: ‘২৩ সেকেন্ডে’ ১৬ গুলি, ফেইসবুকে ভিডিও",
       "first_seen": "2026-12-12T02:06:40.515Z",
-      "last_update": "2026-12-12T09:16:45.397Z",
+      "last_update": "2026-12-12T09:49:21.830Z",
       "claim_count": 0,
       "events": [],
       "related": []
@@ -61997,7 +62865,7 @@
       "cluster_id": 17,
       "headline": "নদী-খাল জাগিয়ে কৃষি ও অর্থনীতিতে নতুন জোয়ার আনতে চায় সরকার : মীর শাহে আলম",
       "first_seen": "2026-12-12T02:06:40.518Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.820Z",
       "claim_count": 6,
       "events": [
         {
@@ -66493,7 +67361,7 @@
       "cluster_id": 147,
       "headline": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
       "first_seen": "2026-12-12T09:16:45.391Z",
-      "last_update": "2026-12-12T09:16:45.392Z",
+      "last_update": "2026-12-12T09:49:21.812Z",
       "claim_count": 2,
       "events": [
         {
@@ -67319,7 +68187,7 @@
       "cluster_id": 21,
       "headline": "নারী-পুরুষের সমান দায়বদ্ধতা নিয়ে আইন প্রণয়ন বিবেচনা করতে পারেন আইনসভা: হাইকোর্ট",
       "first_seen": "2026-12-12T02:06:40.539Z",
-      "last_update": "2026-12-12T09:16:45.397Z",
+      "last_update": "2026-12-12T09:49:21.831Z",
       "claim_count": 2,
       "events": [
         {
@@ -77201,7 +78069,7 @@
       "cluster_id": 3,
       "headline": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ১৪ ডিসেম্বর",
       "first_seen": "2026-12-12T02:06:40.451Z",
-      "last_update": "2026-12-12T09:16:45.394Z",
+      "last_update": "2026-12-12T09:49:21.816Z",
       "claim_count": 5,
       "events": [
         {
@@ -77494,7 +78362,7 @@
       "cluster_id": 30,
       "headline": "৩১ ডিসেম্বর এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ",
       "first_seen": "2026-12-12T02:06:40.567Z",
-      "last_update": "2026-12-12T09:16:45.399Z",
+      "last_update": "2026-12-12T09:49:21.834Z",
       "claim_count": 2,
       "events": [
         {
@@ -82830,7 +83698,7 @@
       "cluster_id": 35,
       "headline": "বান্দরবানে শহীদ সেনাসদস্য ফিরোজের পরিবারের পাশে সেনাবাহিনী",
       "first_seen": "2026-12-12T02:06:40.587Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.836Z",
       "claim_count": 2,
       "events": [
         {
@@ -82904,6 +83772,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 153,
+          "slug": "national-153",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
         {
           "cluster_id": 42,
           "slug": "national-42",
@@ -88045,7 +88921,7 @@
       "cluster_id": 4,
       "headline": "‘গাজার কসাই’ আখ্যা দিয়ে নেতানিয়াহুর পরাজয়কে স্বাগত জানালো ইরান",
       "first_seen": "2026-12-12T02:06:40.456Z",
-      "last_update": "2026-12-12T09:16:45.398Z",
+      "last_update": "2026-12-12T09:49:21.833Z",
       "claim_count": 3,
       "events": [
         {
@@ -90388,6 +91264,14 @@
       ],
       "related": [
         {
+          "cluster_id": 153,
+          "slug": "national-153",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "সীমান্তে কোনো ধরনের উত্তেজনা বরদাস্ত করা হবে না: প্রতিমন্ত্রী অমিত"
+        },
+        {
           "cluster_id": 40,
           "slug": "national-40",
           "actor_links": 0,
@@ -90426,14 +91310,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "জিআই পণ্যের স্বীকৃতি পেলো সাতক্ষীরার মাটির টালি"
-        },
-        {
-          "cluster_id": 26,
-          "slug": "national-26",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "দেশ কোনো পরাশক্তি দখল করতে পারবে না, স্কুলে সামরিক প্রশিক্ষণ দেবো: স্পিকার"
         }
       ]
     },
@@ -100354,7 +101230,7 @@
       "cluster_id": 53,
       "headline": "সার্ক মানবাধিকার ফাউন্ডেশন চট্টগ্রাম মহানগরের র্যালি",
       "first_seen": "2026-12-12T02:52:38.675Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.815Z",
       "claim_count": 3,
       "events": [
         {
@@ -102230,7 +103106,7 @@
       "cluster_id": 55,
       "headline": "‘বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজে ক্লাসরুম, সুইমিংপুল, খেলার মাঠসহ সবই আছে’",
       "first_seen": "2026-12-12T02:52:38.686Z",
-      "last_update": "2026-12-12T09:16:45.394Z",
+      "last_update": "2026-12-12T09:49:21.817Z",
       "claim_count": 2,
       "events": [
         {
@@ -103101,7 +103977,7 @@
       "cluster_id": 56,
       "headline": "সেন্ট মার্টিনে পর্যটক কম, ভোগান্তি বেশি",
       "first_seen": "2026-12-12T02:52:38.689Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.818Z",
       "claim_count": 2,
       "events": [
         {
@@ -103945,7 +104821,7 @@
       "cluster_id": 57,
       "headline": "কেন সবার পছন্দের হয়ে উঠছে সুপার সেল কার বাজার?",
       "first_seen": "2026-12-12T02:52:38.694Z",
-      "last_update": "2026-12-12T09:16:45.396Z",
+      "last_update": "2026-12-12T09:49:21.822Z",
       "claim_count": 2,
       "events": [
         {
@@ -106629,7 +107505,7 @@
       "cluster_id": 6,
       "headline": "জামালগঞ্জে নৌকাডুবি : এক শ্রমিকের মরদেহ উদ্ধার, নিখোঁজ ১",
       "first_seen": "2026-12-12T02:06:40.465Z",
-      "last_update": "2026-12-12T09:16:45.398Z",
+      "last_update": "2026-12-12T09:49:21.832Z",
       "claim_count": 6,
       "events": [
         {
@@ -107056,7 +107932,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.837Z",
       "claim_count": 2,
       "events": [
         {
@@ -109642,7 +110518,7 @@
       "cluster_id": 66,
       "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
       "first_seen": "2026-12-12T03:43:03.411Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -109717,20 +110593,20 @@
       ],
       "related": [
         {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 1,
+          "source_links": 2,
+          "claim_count": 13,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
+        },
+        {
           "cluster_id": 49,
           "slug": "national-49",
           "actor_links": 1,
           "source_links": 0,
           "claim_count": 1,
           "headline": "যুক্তরাষ্ট্রে মসজিদে গুলিতে নিহত ২"
-        },
-        {
-          "cluster_id": 1,
-          "slug": "national-1",
-          "actor_links": 1,
-          "source_links": 0,
-          "claim_count": 3,
-          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -110491,7 +111367,7 @@
       "cluster_id": 7,
       "headline": "কেএনএফ এর হাতে থাকা জিম্মিদের বিষয়ে স্বরাষ্ট্রমন্ত্রীর স্পষ্ট বার্তা",
       "first_seen": "2026-12-12T02:06:40.472Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.838Z",
       "claim_count": 3,
       "events": [
         {
@@ -112333,7 +113209,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -113008,7 +113884,7 @@
       "cluster_id": 81,
       "headline": "এবিজি মিডিয়া কাপের সেমিফাইনালে কে কার মুখোমুখি",
       "first_seen": "2026-12-12T04:25:30.310Z",
-      "last_update": "2026-12-12T09:16:45.395Z",
+      "last_update": "2026-12-12T09:49:21.819Z",
       "claim_count": 2,
       "events": [
         {
@@ -113693,7 +114569,7 @@
       "cluster_id": 84,
       "headline": "আজ শহীদ নূর হোসেন দিবস",
       "first_seen": "2026-12-12T04:25:30.349Z",
-      "last_update": "2026-12-12T09:16:45.402Z",
+      "last_update": "2026-12-12T09:49:21.841Z",
       "claim_count": 2,
       "events": [
         {
@@ -113862,7 +114738,7 @@
       "cluster_id": 85,
       "headline": "তোমাদের আঁকা",
       "first_seen": "2026-12-12T04:25:30.353Z",
-      "last_update": "2026-12-12T09:16:45.402Z",
+      "last_update": "2026-12-12T09:49:21.841Z",
       "claim_count": 2,
       "events": [
         {
@@ -114804,7 +115680,7 @@
       "cluster_id": 91,
       "headline": "যুবলীগ নেতার জামিনদার হয়ে কপাল পুড়ল বিএনপি নেতার",
       "first_seen": "2026-12-12T05:05:34.435Z",
-      "last_update": "2026-12-12T09:16:45.392Z",
+      "last_update": "2026-12-12T09:49:21.813Z",
       "claim_count": 2,
       "events": [
         {
@@ -115458,7 +116334,7 @@
       "cluster_id": 94,
       "headline": "এক সপ্তাহের ব্যবধানে রূপপুর পারমাণবিকে দুই রুশ প্রকৌশলীর মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.465Z",
-      "last_update": "2026-12-12T09:16:45.401Z",
+      "last_update": "2026-12-12T09:49:21.840Z",
       "claim_count": 2,
       "events": [
         {
@@ -115652,7 +116528,7 @@
       "cluster_id": 95,
       "headline": "সৌদিতে সড়ক দুর্ঘটনায় একই পরিবারের ৬ জনের মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.471Z",
-      "last_update": "2026-12-12T09:16:45.403Z",
+      "last_update": "2026-12-12T09:49:21.843Z",
       "claim_count": 2,
       "events": [
         {
@@ -118178,7 +119054,7 @@
       "cluster_id": 57,
       "headline": "কেন সবার পছন্দের হয়ে উঠছে সুপার সেল কার বাজার?",
       "first_seen": "2026-12-12T02:52:38.694Z",
-      "last_update": "2026-12-12T09:16:45.396Z",
+      "last_update": "2026-12-12T09:49:21.822Z",
       "claim_count": 2,
       "events": [
         {
@@ -118275,7 +119151,7 @@
       "cluster_id": 30,
       "headline": "৩১ ডিসেম্বর এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ",
       "first_seen": "2026-12-12T02:06:40.567Z",
-      "last_update": "2026-12-12T09:16:45.399Z",
+      "last_update": "2026-12-12T09:49:21.834Z",
       "claim_count": 2,
       "events": [
         {
@@ -118836,7 +119712,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -120622,6 +121498,45 @@
       "last_update": null,
       "claim_count": 0,
       "events": [],
+      "related": []
+    },
+    "opinion-159": {
+      "cluster_id": 159,
+      "headline": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+      "first_seen": "2026-12-12T09:49:22.485Z",
+      "last_update": "2026-12-12T09:49:22.486Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:09:15.000Z",
+          "kind": "evidence",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/ganges-treaty-international-media/"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.176Z",
+          "kind": "claim",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6037,
+          "claim_text": "গঙ্গা চুক্তি নিয়ে আন্তর্জাতিক মিডিয়ায় কী বলা হচ্ছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "opinion-1599": {
@@ -124115,7 +125030,7 @@
       "cluster_id": 147,
       "headline": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
       "first_seen": "2026-12-12T09:16:45.391Z",
-      "last_update": "2026-12-12T09:16:45.392Z",
+      "last_update": "2026-12-12T09:49:21.812Z",
       "claim_count": 2,
       "events": [
         {
@@ -124339,11 +125254,41 @@
     },
     "politics-158": {
       "cluster_id": 158,
-      "headline": "কিশোরগঞ্জ-৩ আসনে উপনির্বাচন: বিএনপির প্রার্থী সাবেক এমপির ছেলে সাইফুল ইসলাম",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+      "first_seen": "2026-12-12T09:49:22.481Z",
+      "last_update": "2026-12-12T09:49:22.483Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:13:05.000Z",
+          "kind": "evidence",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/fsz1pqgvvh"
+          }
+        },
+        {
+          "ts": "2026-12-12T10:22:15.173Z",
+          "kind": "claim",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ"
+        },
+        {
+          "ts": "2026-12-12T10:22:15.290Z",
+          "kind": "verify",
+          "claim_id": 6036,
+          "claim_text": "অচল নিরাপত্তা পরিষদ, সচল সাধারণ পরিষদ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1608": {
@@ -129408,7 +130353,7 @@
       "cluster_id": 66,
       "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
       "first_seen": "2026-12-12T03:43:03.411Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -129483,20 +130428,20 @@
       ],
       "related": [
         {
+          "cluster_id": 1,
+          "slug": "national-1",
+          "actor_links": 1,
+          "source_links": 2,
+          "claim_count": 13,
+          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
+        },
+        {
           "cluster_id": 49,
           "slug": "national-49",
           "actor_links": 1,
           "source_links": 0,
           "claim_count": 1,
           "headline": "যুক্তরাষ্ট্রে মসজিদে গুলিতে নিহত ২"
-        },
-        {
-          "cluster_id": 1,
-          "slug": "national-1",
-          "actor_links": 1,
-          "source_links": 0,
-          "claim_count": 3,
-          "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়"
         }
       ]
     },
@@ -129805,7 +130750,7 @@
       "cluster_id": 7,
       "headline": "কেএনএফ এর হাতে থাকা জিম্মিদের বিষয়ে স্বরাষ্ট্রমন্ত্রীর স্পষ্ট বার্তা",
       "first_seen": "2026-12-12T02:06:40.472Z",
-      "last_update": "2026-12-12T09:16:45.400Z",
+      "last_update": "2026-12-12T09:49:21.838Z",
       "claim_count": 3,
       "events": [
         {
@@ -132293,7 +133238,7 @@
       "cluster_id": 133,
       "headline": "বেগম রোকেয়া পদক পেলেন খালেদা জিয়াসহ যে ৫ নারী",
       "first_seen": "2026-12-12T07:55:39.792Z",
-      "last_update": "2026-12-12T09:16:45.401Z",
+      "last_update": "2026-12-12T09:49:21.839Z",
       "claim_count": 2,
       "events": [
         {
@@ -133989,7 +134934,7 @@
       "cluster_id": 3,
       "headline": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ১৪ ডিসেম্বর",
       "first_seen": "2026-12-12T02:06:40.451Z",
-      "last_update": "2026-12-12T09:16:45.394Z",
+      "last_update": "2026-12-12T09:49:21.816Z",
       "claim_count": 5,
       "events": [
         {
@@ -136489,7 +137434,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T09:16:45.393Z",
+      "last_update": "2026-12-12T09:49:21.814Z",
       "claim_count": 2,
       "events": [
         {
@@ -136787,7 +137732,7 @@
       "cluster_id": 94,
       "headline": "এক সপ্তাহের ব্যবধানে রূপপুর পারমাণবিকে দুই রুশ প্রকৌশলীর মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.465Z",
-      "last_update": "2026-12-12T09:16:45.401Z",
+      "last_update": "2026-12-12T09:49:21.840Z",
       "claim_count": 2,
       "events": [
         {
