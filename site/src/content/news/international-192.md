@@ -1,10 +1,12 @@
 ---
 title: "হামলার আগে অভিবাসীদের নিয়ে বিদ্বেষপূর্ণ চিঠি লিখেছিলেন শ্বেতাঙ্গ তরুণ"
+thumbnail: "/images/international-192.webp"
+thumbnailAlt: "হামলার আগে অভিবাসীদের নিয়ে বিদ্বেষপূর্ণ চিঠি লিখেছিলেন শ্বেতাঙ্গ তরুণ — ছবি: প্রথম আলো"
 seoTitle: "হামলার আগে অভিবাসীদের নিয়ে বিদ্বেষপূর্ণ চিঠি লিখেছিলেন শ্বেতাঙ্গ তরুণ"
 excerpt: "যুক্তরাষ্ট্রের উইসকনসিন অঙ্গরাজ্যের মিলওয়াকি শহরের একটি মসজিদের কাছে গুলি চালানোর আগে সন্দেহভাজন হামলাকারী অনলাইনে ১২ পাতার একটি চিঠি লিখেছিলেন। ’ গতকাল শুক্রবার মিলওয়াকি শহরের ন"
 seoDescription: "যুক্তরাষ্ট্রের উইসকনসিন অঙ্গরাজ্যের মিলওয়াকি শহরের একটি মসজিদের কাছে গুলি চালানোর আগে সন্দেহভাজন হামলাকারী অনলাইনে ১২ পাতার একটি চিঠি লিখেছিলেন। ’ গতকাল …"
 date: 2026-12-12T11:32:04.000Z
-publishedAt: 2026-12-12T12:36:07.320Z
+publishedAt: 2026-12-12T12:30:56.789Z
 developing: true
 category: "international"
 tags: ["world"]
@@ -27,7 +29,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-12T12:36:07.043Z"
+  evaluatedAt: "2026-12-12T12:30:56.544Z"
   clusterId: 192
   claimIds:
     - 8404
@@ -42,7 +44,7 @@ publication:
   slug: "international-192"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-12T12:36:07.043Z"
+  checkedAt: "2026-12-12T12:30:56.544Z"
   clusterId: 192
   claimIds:
     - 8404

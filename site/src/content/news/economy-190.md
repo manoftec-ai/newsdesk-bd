@@ -1,10 +1,12 @@
 ---
 title: "আদার বিস্কুটে ভবন বানিয়ে লন্ডনে ব্যবসা গড়েছেন এমিলি"
+thumbnail: "/images/economy-190.webp"
+thumbnailAlt: "আদার বিস্কুটে ভবন বানিয়ে লন্ডনে ব্যবসা গড়েছেন এমিলি — ছবি: চ্যানেল আই"
 seoTitle: "আদার বিস্কুটে ভবন বানিয়ে লন্ডনে ব্যবসা গড়েছেন এমিলি"
 excerpt: "বিজনেস ইনসাইডারে শুক্রবার (১১ ডিসেম্বর) প্রকাশিত সাক্ষাৎকারভিত্তিক প্রতিবেদনে ৪৩ বছর বয়সী গারল্যান্ড বলেছেন, কাজের দাম ঠিক করার পদ্ধতি বদলেছে প্রতিটি ধাপে কত সময় লাগে তা লিখে রাখ"
 seoDescription: "বিজনেস ইনসাইডারে শুক্রবার (১১ ডিসেম্বর) প্রকাশিত সাক্ষাৎকারভিত্তিক প্রতিবেদনে ৪৩ বছর বয়সী গারল্যান্ড বলেছেন, কাজের দাম ঠিক করার পদ্ধতি বদলেছে প্রতিটি ধাপ…"
 date: 2026-12-12T11:37:53.000Z
-publishedAt: 2026-12-12T12:36:07.304Z
+publishedAt: 2026-12-12T12:30:56.775Z
 developing: true
 category: "economy"
 tags: ["education"]
@@ -28,7 +30,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: true
   status: "passed"
-  evaluatedAt: "2026-12-12T12:36:07.043Z"
+  evaluatedAt: "2026-12-12T12:30:56.544Z"
   clusterId: 190
   claimIds:
     - 8402
@@ -43,7 +45,7 @@ publication:
   slug: "economy-190"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-12T12:36:07.043Z"
+  checkedAt: "2026-12-12T12:30:56.544Z"
   clusterId: 190
   claimIds:
     - 8402
