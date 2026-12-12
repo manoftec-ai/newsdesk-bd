@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "generatedBy": "tools/event_graph.mjs",
-    "storyCount": 10914,
+    "storyCount": 10915,
     "kinds": [
       "claim",
       "evidence",
@@ -15,8 +15,8 @@
       "cluster_id": 1,
       "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
       "first_seen": "2026-12-12T02:06:40.424Z",
-      "last_update": "2026-12-12T08:34:32.071Z",
-      "claim_count": 46,
+      "last_update": "2026-12-12T09:16:45.386Z",
+      "claim_count": 47,
       "events": [
         {
           "ts": "2026-12-07T05:35:13.000Z",
@@ -3480,6 +3480,58 @@
             "sources": "[\"c2041\",\"c2042\"]",
             "resolution": "unresolved"
           }
+        },
+        {
+          "ts": "2026-12-12T09:37:29.941Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91169"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:29.968Z",
+          "kind": "claim",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই"
+        },
+        {
+          "ts": "2026-12-12T09:37:29.969Z",
+          "kind": "evidence",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91169"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:32.810Z",
+          "kind": "conflict",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "conflict_type": "polarity",
+            "field": "সমর্থন",
+            "sources": "[\"c2041\",\"c2042\"]",
+            "resolution": "unresolved"
+          }
         }
       ],
       "related": [
@@ -3516,20 +3568,20 @@
           "headline": "কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু, এখন পর্যন্ত যা জানা যাচ্ছে"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 122,
           "slug": "national-122",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "রাশিয়ার ভয়াবহ হামলায় রক্তাক্ত ইউক্রেন, এক দিনেই নিহত ২৯"
-        },
-        {
-          "cluster_id": 121,
-          "slug": "national-121",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হচ্ছে শনিবার, নবায়ন নিয়ে অনিশ্চয়তা"
         }
       ]
     },
@@ -3657,6 +3709,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -3695,14 +3755,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -4753,7 +4805,7 @@
       "cluster_id": 139,
       "headline": "চাঁপাইনবাবগঞ্জে বিদ্যুৎস্পৃষ্টে মা-মেয়ের মৃত্যু",
       "first_seen": "2026-12-12T08:34:32.088Z",
-      "last_update": "2026-12-12T08:34:32.090Z",
+      "last_update": "2026-12-12T09:16:45.398Z",
       "claim_count": 2,
       "events": [
         {
@@ -5118,11 +5170,81 @@
     },
     "economy-145": {
       "cluster_id": 145,
-      "headline": "দেশে গ্যাসভিত্তিক বিদ্যুৎ উৎপাদন সক্ষমতা ১২ হাজার মেগাওয়াট",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+      "first_seen": "2026-12-12T09:16:45.386Z",
+      "last_update": "2026-12-12T09:16:45.388Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T13:56:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816190"
+          }
+        },
+        {
+          "ts": "2026-12-11T13:56:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816190"
+          }
+        },
+        {
+          "ts": "2026-12-12T08:37:04.000Z",
+          "kind": "evidence",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xU3VtcHowMGN0TTI2MnB3eHowV1N1SFdKMFZJYXdsaEpramd1Y2liUlV2UzJ6M0NjbVdYNnVCaEEtUERwUWxQellKMUZFRzg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.352Z",
+          "kind": "claim",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.353Z",
+          "kind": "claim",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "economy-1452": {
@@ -5172,11 +5294,41 @@
     },
     "economy-149": {
       "cluster_id": 149,
-      "headline": "এবার ২ লাখ টাকার নিচে নামল স্বর্ণের ভরি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+      "first_seen": "2026-12-12T09:16:45.865Z",
+      "last_update": "2026-12-12T09:16:45.866Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:03:44.000Z",
+          "kind": "evidence",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/northern-side-300-foot-road-closed-international-marathon/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.361Z",
+          "kind": "claim",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "economy-1491": {
@@ -9389,7 +9541,7 @@
       "cluster_id": 56,
       "headline": "সেন্ট মার্টিনে পর্যটক কম, ভোগান্তি বেশি",
       "first_seen": "2026-12-12T02:52:38.689Z",
-      "last_update": "2026-12-12T08:34:32.082Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 2,
       "events": [
         {
@@ -9540,7 +9692,7 @@
       "cluster_id": 57,
       "headline": "কেন সবার পছন্দের হয়ে উঠছে সুপার সেল কার বাজার?",
       "first_seen": "2026-12-12T02:52:38.694Z",
-      "last_update": "2026-12-12T08:34:32.085Z",
+      "last_update": "2026-12-12T09:16:45.396Z",
       "claim_count": 2,
       "events": [
         {
@@ -9900,7 +10052,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T08:34:32.096Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 2,
       "events": [
         {
@@ -10569,7 +10721,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -11008,7 +11160,7 @@
       "cluster_id": 91,
       "headline": "যুবলীগ নেতার জামিনদার হয়ে কপাল পুড়ল বিএনপি নেতার",
       "first_seen": "2026-12-12T05:05:34.435Z",
-      "last_update": "2026-12-12T08:34:32.077Z",
+      "last_update": "2026-12-12T09:16:45.392Z",
       "claim_count": 2,
       "events": [
         {
@@ -11667,7 +11819,7 @@
       "cluster_id": 106,
       "headline": "‘ফিরোজা’য় ফিরলেন খালেদা জিয়া",
       "first_seen": "2026-12-12T05:48:55.670Z",
-      "last_update": "2026-12-12T05:48:55.671Z",
+      "last_update": "2026-12-12T09:16:45.402Z",
       "claim_count": 2,
       "events": [
         {
@@ -12630,8 +12782,8 @@
       "cluster_id": 131,
       "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত",
       "first_seen": "2026-12-12T07:55:39.769Z",
-      "last_update": "2026-12-12T08:34:32.075Z",
-      "claim_count": 3,
+      "last_update": "2026-12-12T09:16:45.389Z",
+      "claim_count": 4,
       "events": [
         {
           "ts": "2026-12-10T11:59:59.000Z",
@@ -12725,6 +12877,28 @@
           }
         },
         {
+          "ts": "2026-12-12T08:35:20.000Z",
+          "kind": "evidence",
+          "claim_id": 4039,
+          "claim_text": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816245"
+          }
+        },
+        {
+          "ts": "2026-12-12T08:35:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5326,
+          "claim_text": "দেশের বিভিন্ন অঞ্চলে বজ্রসহ বৃষ্টির আভাস",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816245"
+          }
+        },
+        {
           "ts": "2026-12-12T09:05:14.806Z",
           "kind": "claim",
           "claim_id": 4675,
@@ -12741,9 +12915,43 @@
             "confidence": 33,
             "reason": "verify"
           }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.328Z",
+          "kind": "claim",
+          "claim_id": 5326,
+          "claim_text": "দেশের বিভিন্ন অঞ্চলে বজ্রসহ বৃষ্টির আভাস"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5326,
+          "claim_text": "দেশের বিভিন্ন অঞ্চলে বজ্রসহ বৃষ্টির আভাস",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
         }
       ],
       "related": [
+        {
+          "cluster_id": 20,
+          "slug": "national-north-korea-prepares",
+          "actor_links": 0,
+          "source_links": 3,
+          "claim_count": 3,
+          "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
+        },
+        {
+          "cluster_id": 129,
+          "slug": "sports-129",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি হয়েছে: সামরিক উপদেষ্টা"
+        },
         {
           "cluster_id": 121,
           "slug": "national-121",
@@ -12775,22 +12983,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "রজব মাসের চাঁদ দেখা গেছে, ৫ জানুয়ারি পবিত্র শবে মেরাজ"
-        },
-        {
-          "cluster_id": 27,
-          "slug": "politics-27",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বন্দুকের মুখে বাংলাদেশি তরুণীকে ধর্ষণ করেন ভারতীয় পুলিশ সদস্য"
-        },
-        {
-          "cluster_id": 20,
-          "slug": "national-north-korea-prepares",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         }
       ]
     },
@@ -12843,7 +13035,7 @@
       "cluster_id": 133,
       "headline": "বেগম রোকেয়া পদক পেলেন খালেদা জিয়াসহ যে ৫ নারী",
       "first_seen": "2026-12-12T07:55:39.792Z",
-      "last_update": "2026-12-12T08:34:32.098Z",
+      "last_update": "2026-12-12T09:16:45.401Z",
       "claim_count": 2,
       "events": [
         {
@@ -13322,12 +13514,131 @@
     },
     "entertainment-146": {
       "cluster_id": 146,
-      "headline": "‘আমি মিস ক্যালকাটা ১৯৭৬...’ কত পরিচয় অপর্ণার",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+      "first_seen": "2026-12-12T09:16:45.389Z",
+      "last_update": "2026-12-12T09:16:45.390Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-12T06:18:22.000Z",
+          "kind": "evidence",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTFlGdHpPV2NnZjBRSGNrcUVCZ0xSaWlFZTRrdzdFTHAyUTRoTTF5R250bVRKaU9TeHV5TmJIaG8tUHhnMmNVZkhqZFJ0UlZuLVpjNE9oVWlza280VVdYYnJCRVlzYzR6VUtRRXZtRQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T07:45:33.000Z",
+          "kind": "evidence",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sZXBvZjBmMFNTbDNrN2hYUHJwd01wWFU0Unh4YVNiVEhHMi1xVlhwSUYzdmUyVVlIcHNKU3ZxUnBla2F1bnB5YS1yaWhET3k3?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T07:45:33.000Z",
+          "kind": "evidence",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sZXBvZjBmMFNTbDNrN2hYUHJwd01wWFU0Unh4YVNiVEhHMi1xVlhwSUYzdmUyVVlIcHNKU3ZxUnBla2F1bnB5YS1yaWhET3k3?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.354Z",
+          "kind": "claim",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.356Z",
+          "kind": "claim",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 123,
+          "slug": "national-123",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে"
+        },
+        {
+          "cluster_id": 102,
+          "slug": "sports-102",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বীর মুক্তিযোদ্ধা ও সাবেক এমপি মহিউদ্দিন মারা গেছেন"
+        },
+        {
+          "cluster_id": 101,
+          "slug": "politics-101",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আইজেনকটের প্রধানমন্ত্রীত্বের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০"
+        },
+        {
+          "cluster_id": 93,
+          "slug": "national-93",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বৃষ্টি নিয়ে বড় দুঃসংবাদ দিল আবহাওয়া অধিদপ্তর"
+        },
+        {
+          "cluster_id": 92,
+          "slug": "national-92",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
+        },
+        {
+          "cluster_id": 70,
+          "slug": "politics-70",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
+        }
+      ]
     },
     "entertainment-1462": {
       "cluster_id": 1462,
@@ -13403,11 +13714,41 @@
     },
     "entertainment-151": {
       "cluster_id": 151,
-      "headline": "কালো আনারকলিতে বেবি বাম্প নিয়ে নজর কাড়লেন সামান্থা রুথ প্রভু",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+      "first_seen": "2026-12-12T09:16:45.868Z",
+      "last_update": "2026-12-12T09:16:45.869Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T08:58:41.000Z",
+          "kind": "evidence",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/iea-global-oil-surplus-forecast-december/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.364Z",
+          "kind": "claim",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-1510": {
@@ -17692,7 +18033,7 @@
       "cluster_id": 53,
       "headline": "সার্ক মানবাধিকার ফাউন্ডেশন চট্টগ্রাম মহানগরের র্যালি",
       "first_seen": "2026-12-12T02:52:38.675Z",
-      "last_update": "2026-12-12T08:34:32.079Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 3,
       "events": [
         {
@@ -17937,7 +18278,7 @@
       "cluster_id": 56,
       "headline": "সেন্ট মার্টিনে পর্যটক কম, ভোগান্তি বেশি",
       "first_seen": "2026-12-12T02:52:38.689Z",
-      "last_update": "2026-12-12T08:34:32.082Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 2,
       "events": [
         {
@@ -18196,7 +18537,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T08:34:32.096Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 2,
       "events": [
         {
@@ -18862,7 +19203,7 @@
       "cluster_id": 81,
       "headline": "এবিজি মিডিয়া কাপের সেমিফাইনালে কে কার মুখোমুখি",
       "first_seen": "2026-12-12T04:25:30.310Z",
-      "last_update": "2026-12-12T08:34:32.083Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 2,
       "events": [
         {
@@ -19004,7 +19345,7 @@
       "cluster_id": 84,
       "headline": "আজ শহীদ নূর হোসেন দিবস",
       "first_seen": "2026-12-12T04:25:30.349Z",
-      "last_update": "2026-12-12T08:34:32.099Z",
+      "last_update": "2026-12-12T09:16:45.402Z",
       "claim_count": 2,
       "events": [
         {
@@ -19362,6 +19703,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -19400,14 +19749,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -19508,6 +19849,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -19546,14 +19895,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -19588,7 +19929,7 @@
       "cluster_id": 94,
       "headline": "এক সপ্তাহের ব্যবধানে রূপপুর পারমাণবিকে দুই রুশ প্রকৌশলীর মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.465Z",
-      "last_update": "2026-12-12T08:34:32.098Z",
+      "last_update": "2026-12-12T09:16:45.401Z",
       "claim_count": 2,
       "events": [
         {
@@ -19773,8 +20114,8 @@
       "cluster_id": 1,
       "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
       "first_seen": "2026-12-12T02:06:40.424Z",
-      "last_update": "2026-12-12T08:34:32.071Z",
-      "claim_count": 46,
+      "last_update": "2026-12-12T09:16:45.386Z",
+      "claim_count": 47,
       "events": [
         {
           "ts": "2026-12-07T05:35:13.000Z",
@@ -23238,6 +23579,58 @@
             "sources": "[\"c2041\",\"c2042\"]",
             "resolution": "unresolved"
           }
+        },
+        {
+          "ts": "2026-12-12T09:37:29.941Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91169"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:29.968Z",
+          "kind": "claim",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই"
+        },
+        {
+          "ts": "2026-12-12T09:37:29.969Z",
+          "kind": "evidence",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91169"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:32.810Z",
+          "kind": "conflict",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "conflict_type": "polarity",
+            "field": "সমর্থন",
+            "sources": "[\"c2041\",\"c2042\"]",
+            "resolution": "unresolved"
+          }
         }
       ],
       "related": [
@@ -23274,20 +23667,20 @@
           "headline": "কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু, এখন পর্যন্ত যা জানা যাচ্ছে"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 122,
           "slug": "national-122",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "রাশিয়ার ভয়াবহ হামলায় রক্তাক্ত ইউক্রেন, এক দিনেই নিহত ২৯"
-        },
-        {
-          "cluster_id": 121,
-          "slug": "national-121",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হচ্ছে শনিবার, নবায়ন নিয়ে অনিশ্চয়তা"
         }
       ]
     },
@@ -23418,6 +23811,14 @@
           "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 112,
           "slug": "national-112",
           "actor_links": 0,
@@ -23448,14 +23849,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আ.লীগের নৈরাজ্যের প্রতিবাদে কোনাবাড়ীতে বিএনপির বিক্ষোভ"
-        },
-        {
-          "cluster_id": 71,
-          "slug": "sports-71",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত"
         }
       ]
     },
@@ -23933,7 +24326,7 @@
       "cluster_id": 105,
       "headline": "একটি এলএনজি টার্মিনাল বন্ধ থাকবে আজ, গ্যাস সরবরাহ কমবে",
       "first_seen": "2026-12-12T05:48:55.666Z",
-      "last_update": "2026-12-12T08:34:32.094Z",
+      "last_update": "2026-12-12T09:16:45.399Z",
       "claim_count": 3,
       "events": [
         {
@@ -24146,7 +24539,7 @@
       "cluster_id": 106,
       "headline": "‘ফিরোজা’য় ফিরলেন খালেদা জিয়া",
       "first_seen": "2026-12-12T05:48:55.670Z",
-      "last_update": "2026-12-12T05:48:55.671Z",
+      "last_update": "2026-12-12T09:16:45.402Z",
       "claim_count": 2,
       "events": [
         {
@@ -25694,7 +26087,7 @@
       "cluster_id": 123,
       "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে",
       "first_seen": "2026-12-12T07:14:06.810Z",
-      "last_update": "2026-12-12T08:34:32.084Z",
+      "last_update": "2026-12-12T09:16:45.396Z",
       "claim_count": 2,
       "events": [
         {
@@ -25769,6 +26162,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 102,
           "slug": "sports-102",
           "actor_links": 0,
@@ -25807,14 +26208,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -27175,11 +27568,81 @@
     },
     "international-145": {
       "cluster_id": 145,
-      "headline": "ইসলামাবাদে পিটিআইয়ের সমাবেশের আগেই গ্রেপ্তার করা হলো ইমরান খানের বোনকে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+      "first_seen": "2026-12-12T09:16:45.386Z",
+      "last_update": "2026-12-12T09:16:45.388Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T13:56:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816190"
+          }
+        },
+        {
+          "ts": "2026-12-11T13:56:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816190"
+          }
+        },
+        {
+          "ts": "2026-12-12T08:37:04.000Z",
+          "kind": "evidence",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xU3VtcHowMGN0TTI2MnB3eHowV1N1SFdKMFZJYXdsaEpramd1Y2liUlV2UzJ6M0NjbVdYNnVCaEEtUERwUWxQellKMUZFRzg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.352Z",
+          "kind": "claim",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.353Z",
+          "kind": "claim",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1451": {
@@ -27238,12 +27701,131 @@
     },
     "international-146": {
       "cluster_id": 146,
-      "headline": "তিন ঘণ্টার ব্যবধানে দুটি ব্যালিস্টিক ক্ষেপণাস্ত্র ছুড়ল উত্তর কোরিয়া",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+      "first_seen": "2026-12-12T09:16:45.389Z",
+      "last_update": "2026-12-12T09:16:45.390Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-12T06:18:22.000Z",
+          "kind": "evidence",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTFlGdHpPV2NnZjBRSGNrcUVCZ0xSaWlFZTRrdzdFTHAyUTRoTTF5R250bVRKaU9TeHV5TmJIaG8tUHhnMmNVZkhqZFJ0UlZuLVpjNE9oVWlza280VVdYYnJCRVlzYzR6VUtRRXZtRQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T07:45:33.000Z",
+          "kind": "evidence",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sZXBvZjBmMFNTbDNrN2hYUHJwd01wWFU0Unh4YVNiVEhHMi1xVlhwSUYzdmUyVVlIcHNKU3ZxUnBla2F1bnB5YS1yaWhET3k3?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T07:45:33.000Z",
+          "kind": "evidence",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sZXBvZjBmMFNTbDNrN2hYUHJwd01wWFU0Unh4YVNiVEhHMi1xVlhwSUYzdmUyVVlIcHNKU3ZxUnBla2F1bnB5YS1yaWhET3k3?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.354Z",
+          "kind": "claim",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.356Z",
+          "kind": "claim",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 123,
+          "slug": "national-123",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে"
+        },
+        {
+          "cluster_id": 102,
+          "slug": "sports-102",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বীর মুক্তিযোদ্ধা ও সাবেক এমপি মহিউদ্দিন মারা গেছেন"
+        },
+        {
+          "cluster_id": 101,
+          "slug": "politics-101",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আইজেনকটের প্রধানমন্ত্রীত্বের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০"
+        },
+        {
+          "cluster_id": 93,
+          "slug": "national-93",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বৃষ্টি নিয়ে বড় দুঃসংবাদ দিল আবহাওয়া অধিদপ্তর"
+        },
+        {
+          "cluster_id": 92,
+          "slug": "national-92",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
+        },
+        {
+          "cluster_id": 70,
+          "slug": "politics-70",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
+        }
+      ]
     },
     "international-1461": {
       "cluster_id": 1461,
@@ -27364,11 +27946,41 @@
     },
     "international-148": {
       "cluster_id": 148,
-      "headline": "যুদ্ধের আগুনে পুড়ছে ইরান, এবার ঘরে ঘরে বিদ্যুতের সংকট",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+      "first_seen": "2026-12-12T09:16:45.862Z",
+      "last_update": "2026-12-12T09:16:45.864Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:04:32.000Z",
+          "kind": "evidence",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/kuwait-airport-transit-flights-resumption/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.360Z",
+          "kind": "claim",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1480": {
@@ -27490,11 +28102,41 @@
     },
     "international-151": {
       "cluster_id": 151,
-      "headline": "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা বের করছে সৌদি আরব",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+      "first_seen": "2026-12-12T09:16:45.868Z",
+      "last_update": "2026-12-12T09:16:45.869Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T08:58:41.000Z",
+          "kind": "evidence",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/iea-global-oil-surplus-forecast-december/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.364Z",
+          "kind": "claim",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1510": {
@@ -27562,11 +28204,41 @@
     },
     "international-152": {
       "cluster_id": 152,
-      "headline": "সিজেপির নেতা–কর্মীদের মোদি সরকারের এমন ধরপাকড়ের পেছনের কারণ কী",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক",
+      "first_seen": "2026-12-12T09:16:45.870Z",
+      "last_update": "2026-12-12T09:16:45.871Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T08:57:44.000Z",
+          "kind": "evidence",
+          "claim_id": 5354,
+          "claim_text": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/1450-myanmar-nationals-sent-back-from-malaysia-have/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.366Z",
+          "kind": "claim",
+          "claim_id": 5354,
+          "claim_text": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5354,
+          "claim_text": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1520": {
@@ -29118,12 +29790,12 @@
           "headline": "জামালগঞ্জে নৌকাডুবি : এক শ্রমিকের মরদেহ উদ্ধার, নিখোঁজ ১"
         },
         {
-          "cluster_id": 130,
-          "slug": "opinion-130",
+          "cluster_id": 131,
+          "slug": "national-131",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
-          "headline": "৩০ ডিসেম্বর দেশব্যাপী ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড"
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
         }
       ]
     },
@@ -34059,7 +34731,7 @@
       "cluster_id": 3,
       "headline": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ১৪ ডিসেম্বর",
       "first_seen": "2026-12-12T02:06:40.451Z",
-      "last_update": "2026-12-12T08:34:32.080Z",
+      "last_update": "2026-12-12T09:16:45.394Z",
       "claim_count": 5,
       "events": [
         {
@@ -35513,7 +36185,7 @@
       "cluster_id": 35,
       "headline": "বান্দরবানে শহীদ সেনাসদস্য ফিরোজের পরিবারের পাশে সেনাবাহিনী",
       "first_seen": "2026-12-12T02:06:40.587Z",
-      "last_update": "2026-12-12T08:34:32.095Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 2,
       "events": [
         {
@@ -41065,7 +41737,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T08:34:32.096Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 2,
       "events": [
         {
@@ -41770,7 +42442,7 @@
       "cluster_id": 66,
       "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
       "first_seen": "2026-12-12T03:43:03.411Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -42082,7 +42754,7 @@
       "cluster_id": 7,
       "headline": "কেএনএফ এর হাতে থাকা জিম্মিদের বিষয়ে স্বরাষ্ট্রমন্ত্রীর স্পষ্ট বার্তা",
       "first_seen": "2026-12-12T02:06:40.472Z",
-      "last_update": "2026-12-12T08:34:32.097Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 3,
       "events": [
         {
@@ -42230,6 +42902,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
         {
           "cluster_id": 22,
           "slug": "national-22",
@@ -43218,7 +43898,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -43803,7 +44483,7 @@
       "cluster_id": 81,
       "headline": "এবিজি মিডিয়া কাপের সেমিফাইনালে কে কার মুখোমুখি",
       "first_seen": "2026-12-12T04:25:30.310Z",
-      "last_update": "2026-12-12T08:34:32.083Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 2,
       "events": [
         {
@@ -44626,7 +45306,7 @@
       "cluster_id": 91,
       "headline": "যুবলীগ নেতার জামিনদার হয়ে কপাল পুড়ল বিএনপি নেতার",
       "first_seen": "2026-12-12T05:05:34.435Z",
-      "last_update": "2026-12-12T08:34:32.077Z",
+      "last_update": "2026-12-12T09:16:45.392Z",
       "claim_count": 2,
       "events": [
         {
@@ -44916,7 +45596,7 @@
       "cluster_id": 95,
       "headline": "সৌদিতে সড়ক দুর্ঘটনায় একই পরিবারের ৬ জনের মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.471Z",
-      "last_update": "2026-12-12T08:34:32.101Z",
+      "last_update": "2026-12-12T09:16:45.403Z",
       "claim_count": 2,
       "events": [
         {
@@ -45307,7 +45987,7 @@
       "cluster_id": 105,
       "headline": "একটি এলএনজি টার্মিনাল বন্ধ থাকবে আজ, গ্যাস সরবরাহ কমবে",
       "first_seen": "2026-12-12T05:48:55.666Z",
-      "last_update": "2026-12-12T08:34:32.094Z",
+      "last_update": "2026-12-12T09:16:45.399Z",
       "claim_count": 3,
       "events": [
         {
@@ -46291,8 +46971,8 @@
       "cluster_id": 1,
       "headline": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
       "first_seen": "2026-12-12T02:06:40.424Z",
-      "last_update": "2026-12-12T08:34:32.071Z",
-      "claim_count": 46,
+      "last_update": "2026-12-12T09:16:45.386Z",
+      "claim_count": 47,
       "events": [
         {
           "ts": "2026-12-07T05:35:13.000Z",
@@ -49756,6 +50436,58 @@
             "sources": "[\"c2041\",\"c2042\"]",
             "resolution": "unresolved"
           }
+        },
+        {
+          "ts": "2026-12-12T09:37:29.941Z",
+          "kind": "evidence",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91169"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:29.968Z",
+          "kind": "claim",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই"
+        },
+        {
+          "ts": "2026-12-12T09:37:29.969Z",
+          "kind": "evidence",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই",
+          "detail": {
+            "source_id": "dainikbangla",
+            "relation": "supports",
+            "url": "https://www.dainikbangla.com.bd/sports/91169"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5045,
+          "claim_text": "ভারতীয় কোচ গৌতম গম্ভীরকে সতর্ক করল বিসিসিআই",
+          "detail": {
+            "status": "CONFLICTING",
+            "from": null,
+            "confidence": 13,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:32.810Z",
+          "kind": "conflict",
+          "claim_id": 2041,
+          "claim_text": "রিজার্ভ চুরি মামলা: খসড়া চার্জশিট নিয়ে কর্মকর্তাদের বরাতে দেওয়া তথ্য সিআইডির নয়",
+          "detail": {
+            "conflict_type": "polarity",
+            "field": "সমর্থন",
+            "sources": "[\"c2041\",\"c2042\"]",
+            "resolution": "unresolved"
+          }
         }
       ],
       "related": [
@@ -49792,20 +50524,20 @@
           "headline": "কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু, এখন পর্যন্ত যা জানা যাচ্ছে"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 122,
           "slug": "national-122",
           "actor_links": 0,
           "source_links": 2,
           "claim_count": 2,
           "headline": "রাশিয়ার ভয়াবহ হামলায় রক্তাক্ত ইউক্রেন, এক দিনেই নিহত ২৯"
-        },
-        {
-          "cluster_id": 121,
-          "slug": "national-121",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হচ্ছে শনিবার, নবায়ন নিয়ে অনিশ্চয়তা"
         }
       ]
     },
@@ -49936,6 +50668,14 @@
           "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 112,
           "slug": "national-112",
           "actor_links": 0,
@@ -49966,14 +50706,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আ.লীগের নৈরাজ্যের প্রতিবাদে কোনাবাড়ীতে বিএনপির বিক্ষোভ"
-        },
-        {
-          "cluster_id": 71,
-          "slug": "sports-71",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত"
         }
       ]
     },
@@ -50233,6 +50965,14 @@
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
         },
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -50263,14 +51003,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "বৃষ্টি নিয়ে বড় দুঃসংবাদ দিল আবহাওয়া অধিদপ্তর"
-        },
-        {
-          "cluster_id": 92,
-          "slug": "national-92",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
         }
       ]
     },
@@ -50443,6 +51175,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -50481,14 +51221,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -50990,7 +51722,7 @@
       "cluster_id": 105,
       "headline": "একটি এলএনজি টার্মিনাল বন্ধ থাকবে আজ, গ্যাস সরবরাহ কমবে",
       "first_seen": "2026-12-12T05:48:55.666Z",
-      "last_update": "2026-12-12T08:34:32.094Z",
+      "last_update": "2026-12-12T09:16:45.399Z",
       "claim_count": 3,
       "events": [
         {
@@ -51248,7 +51980,7 @@
       "cluster_id": 106,
       "headline": "‘ফিরোজা’য় ফিরলেন খালেদা জিয়া",
       "first_seen": "2026-12-12T05:48:55.670Z",
-      "last_update": "2026-12-12T05:48:55.671Z",
+      "last_update": "2026-12-12T09:16:45.402Z",
       "claim_count": 2,
       "events": [
         {
@@ -54376,7 +55108,7 @@
       "cluster_id": 123,
       "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে",
       "first_seen": "2026-12-12T07:14:06.810Z",
-      "last_update": "2026-12-12T08:34:32.084Z",
+      "last_update": "2026-12-12T09:16:45.396Z",
       "claim_count": 2,
       "events": [
         {
@@ -54451,6 +55183,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 102,
           "slug": "sports-102",
           "actor_links": 0,
@@ -54489,14 +55229,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -55394,6 +56126,14 @@
       ],
       "related": [
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 121,
           "slug": "national-121",
           "actor_links": 0,
@@ -55432,14 +56172,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ফটিকছড়িতে খাল থেকে ইলেকট্রিক মিস্ত্রির মরদেহ উদ্ধার, শরীরে জখমের চিহ্ন"
-        },
-        {
-          "cluster_id": 20,
-          "slug": "national-north-korea-prepares",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         }
       ]
     },
@@ -55843,8 +56575,8 @@
       "cluster_id": 131,
       "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত",
       "first_seen": "2026-12-12T07:55:39.769Z",
-      "last_update": "2026-12-12T08:34:32.075Z",
-      "claim_count": 3,
+      "last_update": "2026-12-12T09:16:45.389Z",
+      "claim_count": 4,
       "events": [
         {
           "ts": "2026-12-10T11:59:59.000Z",
@@ -55938,6 +56670,28 @@
           }
         },
         {
+          "ts": "2026-12-12T08:35:20.000Z",
+          "kind": "evidence",
+          "claim_id": 4039,
+          "claim_text": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816245"
+          }
+        },
+        {
+          "ts": "2026-12-12T08:35:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5326,
+          "claim_text": "দেশের বিভিন্ন অঞ্চলে বজ্রসহ বৃষ্টির আভাস",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816245"
+          }
+        },
+        {
           "ts": "2026-12-12T09:05:14.806Z",
           "kind": "claim",
           "claim_id": 4675,
@@ -55954,9 +56708,43 @@
             "confidence": 33,
             "reason": "verify"
           }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.328Z",
+          "kind": "claim",
+          "claim_id": 5326,
+          "claim_text": "দেশের বিভিন্ন অঞ্চলে বজ্রসহ বৃষ্টির আভাস"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5326,
+          "claim_text": "দেশের বিভিন্ন অঞ্চলে বজ্রসহ বৃষ্টির আভাস",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
         }
       ],
       "related": [
+        {
+          "cluster_id": 20,
+          "slug": "national-north-korea-prepares",
+          "actor_links": 0,
+          "source_links": 3,
+          "claim_count": 3,
+          "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
+        },
+        {
+          "cluster_id": 129,
+          "slug": "sports-129",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "কেএনএফের হাতে জিম্মিদের উদ্ধারে আলোচনায় গুরুত্বপূর্ণ অগ্রগতি হয়েছে: সামরিক উপদেষ্টা"
+        },
         {
           "cluster_id": 121,
           "slug": "national-121",
@@ -55988,22 +56776,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "রজব মাসের চাঁদ দেখা গেছে, ৫ জানুয়ারি পবিত্র শবে মেরাজ"
-        },
-        {
-          "cluster_id": 27,
-          "slug": "politics-27",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বন্দুকের মুখে বাংলাদেশি তরুণীকে ধর্ষণ করেন ভারতীয় পুলিশ সদস্য"
-        },
-        {
-          "cluster_id": 20,
-          "slug": "national-north-korea-prepares",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         }
       ]
     },
@@ -56399,7 +57171,7 @@
       "cluster_id": 133,
       "headline": "বেগম রোকেয়া পদক পেলেন খালেদা জিয়াসহ যে ৫ নারী",
       "first_seen": "2026-12-12T07:55:39.792Z",
-      "last_update": "2026-12-12T08:34:32.098Z",
+      "last_update": "2026-12-12T09:16:45.401Z",
       "claim_count": 2,
       "events": [
         {
@@ -57213,7 +57985,7 @@
       "cluster_id": 139,
       "headline": "চাঁপাইনবাবগঞ্জে বিদ্যুৎস্পৃষ্টে মা-মেয়ের মৃত্যু",
       "first_seen": "2026-12-12T08:34:32.088Z",
-      "last_update": "2026-12-12T08:34:32.090Z",
+      "last_update": "2026-12-12T09:16:45.398Z",
       "claim_count": 2,
       "events": [
         {
@@ -58171,11 +58943,81 @@
     },
     "national-145": {
       "cluster_id": 145,
-      "headline": "তনু হত্যা মামলায় সাবেক সেনা সদস্য শাহিন আলম কুয়েতে গ্রেপ্তার",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+      "first_seen": "2026-12-12T09:16:45.386Z",
+      "last_update": "2026-12-12T09:16:45.388Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T13:56:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816190"
+          }
+        },
+        {
+          "ts": "2026-12-11T13:56:20.000Z",
+          "kind": "evidence",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://www.bd24live.com/bangla/816190"
+          }
+        },
+        {
+          "ts": "2026-12-12T08:37:04.000Z",
+          "kind": "evidence",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "source_id": "bd24live",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xU3VtcHowMGN0TTI2MnB3eHowV1N1SFdKMFZJYXdsaEpramd1Y2liUlV2UzJ6M0NjbVdYNnVCaEEtUERwUWxQellKMUZFRzg?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.352Z",
+          "kind": "claim",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.353Z",
+          "kind": "claim",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5344,
+          "claim_text": "ভারতীয় আধিপত্যবাদের বিরুদ্ধে গৌরীপুরে বিক্ষোভ মিছিল ও মানববন্ধন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5345,
+          "claim_text": "শ্রীবরদীতে ভারতীয় পণ্য বয়কট ও আধিপত্যবাদের বিরুদ্ধে মানববন্ধন",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1450": {
@@ -58270,12 +59112,131 @@
     },
     "national-146": {
       "cluster_id": 146,
-      "headline": "আমির হামজার পদত্যাগের বিষয়ে যা জানাল জামায়াত",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+      "first_seen": "2026-12-12T09:16:45.389Z",
+      "last_update": "2026-12-12T09:16:45.390Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-12T06:18:22.000Z",
+          "kind": "evidence",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "source_id": "kalerkantho",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTFlGdHpPV2NnZjBRSGNrcUVCZ0xSaWlFZTRrdzdFTHAyUTRoTTF5R250bVRKaU9TeHV5TmJIaG8tUHhnMmNVZkhqZFJ0UlZuLVpjNE9oVWlza280VVdYYnJCRVlzYzR6VUtRRXZtRQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T07:45:33.000Z",
+          "kind": "evidence",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sZXBvZjBmMFNTbDNrN2hYUHJwd01wWFU0Unh4YVNiVEhHMi1xVlhwSUYzdmUyVVlIcHNKU3ZxUnBla2F1bnB5YS1yaWhET3k3?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T07:45:33.000Z",
+          "kind": "evidence",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sZXBvZjBmMFNTbDNrN2hYUHJwd01wWFU0Unh4YVNiVEhHMi1xVlhwSUYzdmUyVVlIcHNKU3ZxUnBla2F1bnB5YS1yaWhET3k3?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.354Z",
+          "kind": "claim",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.356Z",
+          "kind": "claim",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5346,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5347,
+          "claim_text": "এমপিওভুক্ত শিক্ষকদের পে স্কেলের গেজেট নিয়ে যা জানা যাচ্ছে",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 123,
+          "slug": "national-123",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বঙ্গোপসাগরে লঘুচাপ, শনিবার যেসব এলাকায় বৃষ্টি হবে"
+        },
+        {
+          "cluster_id": 102,
+          "slug": "sports-102",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বীর মুক্তিযোদ্ধা ও সাবেক এমপি মহিউদ্দিন মারা গেছেন"
+        },
+        {
+          "cluster_id": 101,
+          "slug": "politics-101",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আইজেনকটের প্রধানমন্ত্রীত্বের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০"
+        },
+        {
+          "cluster_id": 93,
+          "slug": "national-93",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "বৃষ্টি নিয়ে বড় দুঃসংবাদ দিল আবহাওয়া অধিদপ্তর"
+        },
+        {
+          "cluster_id": 92,
+          "slug": "national-92",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
+        },
+        {
+          "cluster_id": 70,
+          "slug": "politics-70",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
+        }
+      ]
     },
     "national-1460": {
       "cluster_id": 1460,
@@ -58369,11 +59330,81 @@
     },
     "national-147": {
       "cluster_id": 147,
-      "headline": "পিলখানায় বিডিআর হত্যাকাণ্ডের বিচারের দাবিতে মানববন্ধন অনুষ্ঠিত",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+      "first_seen": "2026-12-12T09:16:45.391Z",
+      "last_update": "2026-12-12T09:16:45.392Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T10:09:43.000Z",
+          "kind": "evidence",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRWdZMERBQ1hKenVDdFcwOTdVUDBUWVhmMFFudDl5Vjl5cEx3a2Z0S0Nrc19IUlp4MFdreXRxZnVLWVN1a1NXak5lVGN6UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T10:09:43.000Z",
+          "kind": "evidence",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRWdZMERBQ1hKenVDdFcwOTdVUDBUWVhmMFFudDl5Vjl5cEx3a2Z0S0Nrc19IUlp4MFdreXRxZnVLWVN1a1NXak5lVGN6UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T05:54:42.000Z",
+          "kind": "evidence",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OHdrZ1l3dkMtSE9qV09hR0Y2WXFGRG95VDJqWTBuVUhrOWEwdll6QmwxN01pLWJjczN6NWI2S0lBcUZDVDlJNUxpREZ5UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.357Z",
+          "kind": "claim",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.358Z",
+          "kind": "claim",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1470": {
@@ -58468,11 +59499,41 @@
     },
     "national-148": {
       "cluster_id": 148,
-      "headline": "মেরিন ফিশারিজ একাডেমিকে আন্তর্জাতিক মানের প্রতিষ্ঠানে উন্নীত করছে সরকার",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+      "first_seen": "2026-12-12T09:16:45.862Z",
+      "last_update": "2026-12-12T09:16:45.864Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:04:32.000Z",
+          "kind": "evidence",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/kuwait-airport-transit-flights-resumption/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.360Z",
+          "kind": "claim",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1480": {
@@ -58567,11 +59628,41 @@
     },
     "national-149": {
       "cluster_id": 149,
-      "headline": "কারা অধিদপ্তরে রদবদল, তিন ডিআইজি প্রিজনকে বদলি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+      "first_seen": "2026-12-12T09:16:45.865Z",
+      "last_update": "2026-12-12T09:16:45.866Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:03:44.000Z",
+          "kind": "evidence",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/northern-side-300-foot-road-closed-international-marathon/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.361Z",
+          "kind": "claim",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1490": {
@@ -58834,11 +59925,41 @@
     },
     "national-150": {
       "cluster_id": 150,
-      "headline": "চট্টগ্রাম বিমানবন্দরে ১ কোটি ৭১ লাখ টাকার স্বর্ণের পেস্ট উদ্ধার",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ",
+      "first_seen": "2026-12-12T09:16:45.867Z",
+      "last_update": "2026-12-12T09:16:45.868Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:02:58.000Z",
+          "kind": "evidence",
+          "claim_id": 5352,
+          "claim_text": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/karman-data-center-cooling-investment/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.363Z",
+          "kind": "claim",
+          "claim_id": 5352,
+          "claim_text": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5352,
+          "claim_text": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1500": {
@@ -58933,11 +60054,41 @@
     },
     "national-151": {
       "cluster_id": 151,
-      "headline": "পর্তুগাল সমর্থকদের শান্ত থাকার অনুরোধ ফেলিক্সের",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+      "first_seen": "2026-12-12T09:16:45.868Z",
+      "last_update": "2026-12-12T09:16:45.869Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T08:58:41.000Z",
+          "kind": "evidence",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/iea-global-oil-surplus-forecast-december/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.364Z",
+          "kind": "claim",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1510": {
@@ -59032,11 +60183,41 @@
     },
     "national-152": {
       "cluster_id": 152,
-      "headline": "এবার ডিসেম্বরেই প্রাথমিক ও মাধ্যমিকের শিক্ষার্থীদের নতুন বই দেওয়ার সিদ্ধান্ত",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক",
+      "first_seen": "2026-12-12T09:16:45.870Z",
+      "last_update": "2026-12-12T09:16:45.871Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T08:57:44.000Z",
+          "kind": "evidence",
+          "claim_id": 5354,
+          "claim_text": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/1450-myanmar-nationals-sent-back-from-malaysia-have/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.366Z",
+          "kind": "claim",
+          "claim_id": 5354,
+          "claim_text": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5354,
+          "claim_text": "ইয়াঙ্গুনে পৌঁছেছেন মালয়েশিয়া থেকে ফেরত পাঠানো ১৪৫০ মিয়ানমারের নাগরিক",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1520": {
@@ -59817,7 +60998,7 @@
       "cluster_id": 16,
       "headline": "স্বেচ্ছাসেবক দল নেতা আজাদ হত্যা: ‘২৩ সেকেন্ডে’ ১৬ গুলি, ফেইসবুকে ভিডিও",
       "first_seen": "2026-12-12T02:06:40.515Z",
-      "last_update": "2026-12-12T08:34:32.086Z",
+      "last_update": "2026-12-12T09:16:45.397Z",
       "claim_count": 0,
       "events": [],
       "related": []
@@ -60816,7 +61997,7 @@
       "cluster_id": 17,
       "headline": "নদী-খাল জাগিয়ে কৃষি ও অর্থনীতিতে নতুন জোয়ার আনতে চায় সরকার : মীর শাহে আলম",
       "first_seen": "2026-12-12T02:06:40.518Z",
-      "last_update": "2026-12-12T08:34:32.083Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 6,
       "events": [
         {
@@ -62240,12 +63421,12 @@
           "headline": "জামালগঞ্জে নৌকাডুবি : এক শ্রমিকের মরদেহ উদ্ধার, নিখোঁজ ১"
         },
         {
-          "cluster_id": 130,
-          "slug": "opinion-130",
+          "cluster_id": 131,
+          "slug": "national-131",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
-          "headline": "৩০ ডিসেম্বর দেশব্যাপী ভিটামিন ‘এ’ প্লাস ক্যাম্পেইনের দ্বিতীয় রাউন্ড"
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
         }
       ]
     },
@@ -63406,6 +64587,14 @@
           "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 129,
           "slug": "sports-129",
           "actor_links": 0,
@@ -63436,14 +64625,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আইজেনকটের প্রধানমন্ত্রীত্বের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০"
-        },
-        {
-          "cluster_id": 83,
-          "slug": "national-83",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "ইনফ্লুয়েঞ্জা সংক্রমণ ও জ্বালানি সাশ্রয়ে ইরানে সরকারি কার্যক্রম বন্ধ ঘোষণা"
         }
       ]
     },
@@ -64997,6 +66178,14 @@
           "headline": "রজব মাসের চাঁদ দেখা গেছে, ৫ জানুয়ারি পবিত্র শবে মেরাজ"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 3,
+          "claim_count": 4,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 83,
           "slug": "national-83",
           "actor_links": 0,
@@ -65027,14 +66216,6 @@
           "source_links": 3,
           "claim_count": 4,
           "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
-        },
-        {
-          "cluster_id": 2,
-          "slug": "national-israel-election-results",
-          "actor_links": 0,
-          "source_links": 3,
-          "claim_count": 3,
-          "headline": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল প্রশাসন"
         }
       ]
     },
@@ -65310,11 +66491,81 @@
     },
     "national-2026-10-30": {
       "cluster_id": 147,
-      "headline": "পত্রিকা 2026-10-30",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+      "first_seen": "2026-12-12T09:16:45.391Z",
+      "last_update": "2026-12-12T09:16:45.392Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T10:09:43.000Z",
+          "kind": "evidence",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRWdZMERBQ1hKenVDdFcwOTdVUDBUWVhmMFFudDl5Vjl5cEx3a2Z0S0Nrc19IUlp4MFdreXRxZnVLWVN1a1NXak5lVGN6UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T10:09:43.000Z",
+          "kind": "evidence",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRWdZMERBQ1hKenVDdFcwOTdVUDBUWVhmMFFudDl5Vjl5cEx3a2Z0S0Nrc19IUlp4MFdreXRxZnVLWVN1a1NXak5lVGN6UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T05:54:42.000Z",
+          "kind": "evidence",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OHdrZ1l3dkMtSE9qV09hR0Y2WXFGRG95VDJqWTBuVUhrOWEwdll6QmwxN01pLWJjczN6NWI2S0lBcUZDVDlJNUxpREZ5UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.357Z",
+          "kind": "claim",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.358Z",
+          "kind": "claim",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-2026-11-13": {
@@ -66068,7 +67319,7 @@
       "cluster_id": 21,
       "headline": "নারী-পুরুষের সমান দায়বদ্ধতা নিয়ে আইন প্রণয়ন বিবেচনা করতে পারেন আইনসভা: হাইকোর্ট",
       "first_seen": "2026-12-12T02:06:40.539Z",
-      "last_update": "2026-12-12T08:34:32.087Z",
+      "last_update": "2026-12-12T09:16:45.397Z",
       "claim_count": 2,
       "events": [
         {
@@ -67251,6 +68502,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
         {
           "cluster_id": 20,
           "slug": "national-north-korea-prepares",
@@ -69448,6 +70707,14 @@
       ],
       "related": [
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 129,
           "slug": "sports-129",
           "actor_links": 0,
@@ -69486,14 +70753,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "শেখ হাসিনার বিচারের মাধ্যমে গুম-খুনের রাজনীতির অবসান হবে : আইনমন্ত্রী"
-        },
-        {
-          "cluster_id": 8,
-          "slug": "national-8",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
         }
       ]
     },
@@ -70539,6 +71798,14 @@
       ],
       "related": [
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 129,
           "slug": "sports-129",
           "actor_links": 0,
@@ -70577,14 +71844,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "শেখ হাসিনার বিচারের মাধ্যমে গুম-খুনের রাজনীতির অবসান হবে : আইনমন্ত্রী"
-        },
-        {
-          "cluster_id": 8,
-          "slug": "national-8",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
         }
       ]
     },
@@ -75942,7 +77201,7 @@
       "cluster_id": 3,
       "headline": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ১৪ ডিসেম্বর",
       "first_seen": "2026-12-12T02:06:40.451Z",
-      "last_update": "2026-12-12T08:34:32.080Z",
+      "last_update": "2026-12-12T09:16:45.394Z",
       "claim_count": 5,
       "events": [
         {
@@ -76235,7 +77494,7 @@
       "cluster_id": 30,
       "headline": "৩১ ডিসেম্বর এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ",
       "first_seen": "2026-12-12T02:06:40.567Z",
-      "last_update": "2026-12-12T08:34:32.093Z",
+      "last_update": "2026-12-12T09:16:45.399Z",
       "claim_count": 2,
       "events": [
         {
@@ -81571,7 +82830,7 @@
       "cluster_id": 35,
       "headline": "বান্দরবানে শহীদ সেনাসদস্য ফিরোজের পরিবারের পাশে সেনাবাহিনী",
       "first_seen": "2026-12-12T02:06:40.587Z",
-      "last_update": "2026-12-12T08:34:32.095Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 2,
       "events": [
         {
@@ -86786,7 +88045,7 @@
       "cluster_id": 4,
       "headline": "‘গাজার কসাই’ আখ্যা দিয়ে নেতানিয়াহুর পরাজয়কে স্বাগত জানালো ইরান",
       "first_seen": "2026-12-12T02:06:40.456Z",
-      "last_update": "2026-12-12T08:34:32.092Z",
+      "last_update": "2026-12-12T09:16:45.398Z",
       "claim_count": 3,
       "events": [
         {
@@ -99095,7 +100354,7 @@
       "cluster_id": 53,
       "headline": "সার্ক মানবাধিকার ফাউন্ডেশন চট্টগ্রাম মহানগরের র্যালি",
       "first_seen": "2026-12-12T02:52:38.675Z",
-      "last_update": "2026-12-12T08:34:32.079Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 3,
       "events": [
         {
@@ -100971,7 +102230,7 @@
       "cluster_id": 55,
       "headline": "‘বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজে ক্লাসরুম, সুইমিংপুল, খেলার মাঠসহ সবই আছে’",
       "first_seen": "2026-12-12T02:52:38.686Z",
-      "last_update": "2026-12-12T08:34:32.081Z",
+      "last_update": "2026-12-12T09:16:45.394Z",
       "claim_count": 2,
       "events": [
         {
@@ -101842,7 +103101,7 @@
       "cluster_id": 56,
       "headline": "সেন্ট মার্টিনে পর্যটক কম, ভোগান্তি বেশি",
       "first_seen": "2026-12-12T02:52:38.689Z",
-      "last_update": "2026-12-12T08:34:32.082Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 2,
       "events": [
         {
@@ -102686,7 +103945,7 @@
       "cluster_id": 57,
       "headline": "কেন সবার পছন্দের হয়ে উঠছে সুপার সেল কার বাজার?",
       "first_seen": "2026-12-12T02:52:38.694Z",
-      "last_update": "2026-12-12T08:34:32.085Z",
+      "last_update": "2026-12-12T09:16:45.396Z",
       "claim_count": 2,
       "events": [
         {
@@ -105370,7 +106629,7 @@
       "cluster_id": 6,
       "headline": "জামালগঞ্জে নৌকাডুবি : এক শ্রমিকের মরদেহ উদ্ধার, নিখোঁজ ১",
       "first_seen": "2026-12-12T02:06:40.465Z",
-      "last_update": "2026-12-12T08:34:32.091Z",
+      "last_update": "2026-12-12T09:16:45.398Z",
       "claim_count": 6,
       "events": [
         {
@@ -105784,12 +107043,12 @@
           "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
         },
         {
-          "cluster_id": 101,
-          "slug": "politics-101",
+          "cluster_id": 131,
+          "slug": "national-131",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 2,
-          "headline": "আইজেনকটের প্রধানমন্ত্রীত্বের প্রথম দিনেই গাজায় ইসরায়েলি হামলায় নিহত ১০"
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
         }
       ]
     },
@@ -105797,7 +107056,7 @@
       "cluster_id": 60,
       "headline": "ভারত সফরে এসে শিবপূজা দিলেন নেইমার",
       "first_seen": "2026-12-12T02:52:38.716Z",
-      "last_update": "2026-12-12T08:34:32.096Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 2,
       "events": [
         {
@@ -108383,7 +109642,7 @@
       "cluster_id": 66,
       "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
       "first_seen": "2026-12-12T03:43:03.411Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -109080,6 +110339,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -109118,14 +110385,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
-        },
-        {
-          "cluster_id": 70,
-          "slug": "politics-70",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
         }
       ]
     },
@@ -109232,7 +110491,7 @@
       "cluster_id": 7,
       "headline": "কেএনএফ এর হাতে থাকা জিম্মিদের বিষয়ে স্বরাষ্ট্রমন্ত্রীর স্পষ্ট বার্তা",
       "first_seen": "2026-12-12T02:06:40.472Z",
-      "last_update": "2026-12-12T08:34:32.097Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 3,
       "events": [
         {
@@ -109380,6 +110639,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
         {
           "cluster_id": 22,
           "slug": "national-22",
@@ -111066,7 +112333,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -111741,7 +113008,7 @@
       "cluster_id": 81,
       "headline": "এবিজি মিডিয়া কাপের সেমিফাইনালে কে কার মুখোমুখি",
       "first_seen": "2026-12-12T04:25:30.310Z",
-      "last_update": "2026-12-12T08:34:32.083Z",
+      "last_update": "2026-12-12T09:16:45.395Z",
       "claim_count": 2,
       "events": [
         {
@@ -112426,7 +113693,7 @@
       "cluster_id": 84,
       "headline": "আজ শহীদ নূর হোসেন দিবস",
       "first_seen": "2026-12-12T04:25:30.349Z",
-      "last_update": "2026-12-12T08:34:32.099Z",
+      "last_update": "2026-12-12T09:16:45.402Z",
       "claim_count": 2,
       "events": [
         {
@@ -112595,7 +113862,7 @@
       "cluster_id": 85,
       "headline": "তোমাদের আঁকা",
       "first_seen": "2026-12-12T04:25:30.353Z",
-      "last_update": "2026-12-12T08:34:32.100Z",
+      "last_update": "2026-12-12T09:16:45.402Z",
       "claim_count": 2,
       "events": [
         {
@@ -113537,7 +114804,7 @@
       "cluster_id": 91,
       "headline": "যুবলীগ নেতার জামিনদার হয়ে কপাল পুড়ল বিএনপি নেতার",
       "first_seen": "2026-12-12T05:05:34.435Z",
-      "last_update": "2026-12-12T08:34:32.077Z",
+      "last_update": "2026-12-12T09:16:45.392Z",
       "claim_count": 2,
       "events": [
         {
@@ -113830,6 +115097,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -113868,14 +115143,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -114048,6 +115315,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -114086,14 +115361,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -114191,7 +115458,7 @@
       "cluster_id": 94,
       "headline": "এক সপ্তাহের ব্যবধানে রূপপুর পারমাণবিকে দুই রুশ প্রকৌশলীর মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.465Z",
-      "last_update": "2026-12-12T08:34:32.098Z",
+      "last_update": "2026-12-12T09:16:45.401Z",
       "claim_count": 2,
       "events": [
         {
@@ -114385,7 +115652,7 @@
       "cluster_id": 95,
       "headline": "সৌদিতে সড়ক দুর্ঘটনায় একই পরিবারের ৬ জনের মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.471Z",
-      "last_update": "2026-12-12T08:34:32.101Z",
+      "last_update": "2026-12-12T09:16:45.403Z",
       "claim_count": 2,
       "events": [
         {
@@ -116048,6 +117315,14 @@
           "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 112,
           "slug": "national-112",
           "actor_links": 0,
@@ -116078,14 +117353,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আ.লীগের নৈরাজ্যের প্রতিবাদে কোনাবাড়ীতে বিএনপির বিক্ষোভ"
-        },
-        {
-          "cluster_id": 71,
-          "slug": "sports-71",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "গাজীপুরে পৃথক সড়ক দুর্ঘটনায় মা-মেয়েসহ ৪ জন নিহত"
         }
       ]
     },
@@ -116258,6 +117525,14 @@
       ],
       "related": [
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 129,
           "slug": "sports-129",
           "actor_links": 0,
@@ -116296,14 +117571,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "শেখ হাসিনার বিচারের মাধ্যমে গুম-খুনের রাজনীতির অবসান হবে : আইনমন্ত্রী"
-        },
-        {
-          "cluster_id": 8,
-          "slug": "national-8",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
         }
       ]
     },
@@ -116911,7 +118178,7 @@
       "cluster_id": 57,
       "headline": "কেন সবার পছন্দের হয়ে উঠছে সুপার সেল কার বাজার?",
       "first_seen": "2026-12-12T02:52:38.694Z",
-      "last_update": "2026-12-12T08:34:32.085Z",
+      "last_update": "2026-12-12T09:16:45.396Z",
       "claim_count": 2,
       "events": [
         {
@@ -117008,7 +118275,7 @@
       "cluster_id": 30,
       "headline": "৩১ ডিসেম্বর এইচএসসির সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ",
       "first_seen": "2026-12-12T02:06:40.567Z",
-      "last_update": "2026-12-12T08:34:32.093Z",
+      "last_update": "2026-12-12T09:16:45.399Z",
       "claim_count": 2,
       "events": [
         {
@@ -117443,6 +118710,14 @@
           "headline": "রজব মাসের চাঁদ দেখা গেছে, ৫ জানুয়ারি পবিত্র শবে মেরাজ"
         },
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 3,
+          "claim_count": 4,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 83,
           "slug": "national-83",
           "actor_links": 0,
@@ -117473,14 +118748,6 @@
           "source_links": 3,
           "claim_count": 4,
           "headline": "সৌদি আরবের কিংডম সেন্টার টাওয়ারে হুতিদের ক্ষেপণাস্ত্র হামলা"
-        },
-        {
-          "cluster_id": 2,
-          "slug": "national-israel-election-results",
-          "actor_links": 0,
-          "source_links": 3,
-          "claim_count": 3,
-          "headline": "বান্দরবানের চার উপজেলার পর্যটনকেন্দ্রে ভ্রমণে নিরুৎসাহিত করল প্রশাসন"
         }
       ]
     },
@@ -117569,7 +118836,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -118466,6 +119733,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -118504,14 +119779,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
-        },
-        {
-          "cluster_id": 70,
-          "slug": "politics-70",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
         }
       ]
     },
@@ -119257,11 +120524,41 @@
     },
     "opinion-151": {
       "cluster_id": 151,
-      "headline": "এআইয়ের সাফল্য, নাকি প্রত্যাশার নতুন ফানুস",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+      "first_seen": "2026-12-12T09:16:45.868Z",
+      "last_update": "2026-12-12T09:16:45.869Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T08:58:41.000Z",
+          "kind": "evidence",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/iea-global-oil-surplus-forecast-december/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.364Z",
+          "kind": "claim",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5353,
+          "claim_text": "বিশ্বে তেলের সম্ভাব্য উদ্বৃত্ত ১৩ লাখ ব্যারেল কমাল আইইএ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "opinion-1547": {
@@ -121431,6 +122728,14 @@
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
         },
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -121461,14 +122766,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "বৃষ্টি নিয়ে বড় দুঃসংবাদ দিল আবহাওয়া অধিদপ্তর"
-        },
-        {
-          "cluster_id": 92,
-          "slug": "national-92",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
         }
       ]
     },
@@ -121560,6 +122857,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -121598,14 +122903,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -122816,11 +124113,81 @@
     },
     "politics-147": {
       "cluster_id": 147,
-      "headline": "আদালতের রায়ে মেয়র হওয়া শাহাদাত এবার চট্টগ্রাম সিটির প্রশাসক",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+      "first_seen": "2026-12-12T09:16:45.391Z",
+      "last_update": "2026-12-12T09:16:45.392Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-11T10:09:43.000Z",
+          "kind": "evidence",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRWdZMERBQ1hKenVDdFcwOTdVUDBUWVhmMFFudDl5Vjl5cEx3a2Z0S0Nrc19IUlp4MFdreXRxZnVLWVN1a1NXak5lVGN6UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-11T10:09:43.000Z",
+          "kind": "evidence",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRWdZMERBQ1hKenVDdFcwOTdVUDBUWVhmMFFudDl5Vjl5cEx3a2Z0S0Nrc19IUlp4MFdreXRxZnVLWVN1a1NXak5lVGN6UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T05:54:42.000Z",
+          "kind": "evidence",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "source_id": "jamuna",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OHdrZ1l3dkMtSE9qV09hR0Y2WXFGRG95VDJqWTBuVUhrOWEwdll6QmwxN01pLWJjczN6NWI2S0lBcUZDVDlJNUxpREZ5UQ?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.357Z",
+          "kind": "claim",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.358Z",
+          "kind": "claim",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5348,
+          "claim_text": "দেশের স্বাধীনতা ও সার্বভৌমত্বে কাউকে হস্তক্ষেপ করতে দেওয়া হবে না: আইনমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5349,
+          "claim_text": "দেশের সার্বভৌমত্বের দিকে নজর দিলে দাঁতভাঙা জবাব দেওয়া হবে: আইনমন্ত্রী",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1470": {
@@ -122843,11 +124210,41 @@
     },
     "politics-148": {
       "cluster_id": 148,
-      "headline": "‘জামায়াত পতিত ফ্যাসিস্টের সঙ্গে হাত মেলাচ্ছে বলে ন্যারেটিভ তৈরি করছে সরকার’",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+      "first_seen": "2026-12-12T09:16:45.862Z",
+      "last_update": "2026-12-12T09:16:45.864Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:04:32.000Z",
+          "kind": "evidence",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/kuwait-airport-transit-flights-resumption/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.360Z",
+          "kind": "claim",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5350,
+          "claim_text": "কুয়েত বিমানবন্দরে ১৪ ডিসেম্বর থেকে ট্রানজিট ফের চালু",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1507": {
@@ -128011,7 +129408,7 @@
       "cluster_id": 66,
       "headline": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
       "first_seen": "2026-12-12T03:43:03.411Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -128337,6 +129734,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -128375,14 +129780,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "আওয়ামী লীগকে সহিংসতা বন্ধ ও নতুন নেতৃত্ব তৈরির পরামর্শ আইসিজির"
-        },
-        {
-          "cluster_id": 70,
-          "slug": "politics-70",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
         }
       ]
     },
@@ -128408,7 +129805,7 @@
       "cluster_id": 7,
       "headline": "কেএনএফ এর হাতে থাকা জিম্মিদের বিষয়ে স্বরাষ্ট্রমন্ত্রীর স্পষ্ট বার্তা",
       "first_seen": "2026-12-12T02:06:40.472Z",
-      "last_update": "2026-12-12T08:34:32.097Z",
+      "last_update": "2026-12-12T09:16:45.400Z",
       "claim_count": 3,
       "events": [
         {
@@ -128556,6 +129953,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
         {
           "cluster_id": 22,
           "slug": "national-22",
@@ -129859,6 +131264,14 @@
       ],
       "related": [
         {
+          "cluster_id": 146,
+          "slug": "national-146",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "এমপিওভুক্ত শিক্ষকদের পে-স্কেলের গেজেট হতে পারে আগামী সপ্তাহে"
+        },
+        {
           "cluster_id": 123,
           "slug": "national-123",
           "actor_links": 0,
@@ -129897,14 +131310,6 @@
           "source_links": 2,
           "claim_count": 3,
           "headline": "আত্মসমর্পণ করেই মুক্তিযোদ্ধা, দায় চাপানো হয়েছে জামায়াতের ওপর: জামায়াত আমির"
-        },
-        {
-          "cluster_id": 69,
-          "slug": "politics-69",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "২৬ ডিসেম্বর শিক্ষকদের অবসরভাতা ও ৩০ ডিসেম্বর শিক্ষার্থীদের উপবৃত্তি দেওয়া হবে: শিক্ষামন্ত্রী"
         }
       ]
     },
@@ -130790,6 +132195,14 @@
       ],
       "related": [
         {
+          "cluster_id": 131,
+          "slug": "national-131",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "ঢাকাসহ পাঁচ বিভাগে বৃষ্টির আভাস, বাড়তে পারে শীত"
+        },
+        {
           "cluster_id": 121,
           "slug": "national-121",
           "actor_links": 0,
@@ -130828,14 +132241,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "ফটিকছড়িতে খাল থেকে ইলেকট্রিক মিস্ত্রির মরদেহ উদ্ধার, শরীরে জখমের চিহ্ন"
-        },
-        {
-          "cluster_id": 20,
-          "slug": "national-north-korea-prepares",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "নেতানিয়াহু যুগের অবসান, ইসরায়েলের নতুন প্রধানমন্ত্রী আইজেনকোট"
         }
       ]
     },
@@ -130888,7 +132293,7 @@
       "cluster_id": 133,
       "headline": "বেগম রোকেয়া পদক পেলেন খালেদা জিয়াসহ যে ৫ নারী",
       "first_seen": "2026-12-12T07:55:39.792Z",
-      "last_update": "2026-12-12T08:34:32.098Z",
+      "last_update": "2026-12-12T09:16:45.401Z",
       "claim_count": 2,
       "events": [
         {
@@ -131184,11 +132589,41 @@
     },
     "sports-149": {
       "cluster_id": 149,
-      "headline": "বিসিবির সভায় ক্রিকেটারদের ম্যাচ ফি বাড়লো, এলো আরও যেসব সিদ্ধান্ত",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+      "first_seen": "2026-12-12T09:16:45.865Z",
+      "last_update": "2026-12-12T09:16:45.866Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:03:44.000Z",
+          "kind": "evidence",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/northern-side-300-foot-road-closed-international-marathon/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.361Z",
+          "kind": "claim",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5351,
+          "claim_text": "ঢাকা আন্তর্জাতিক ম্যারাথন উপলক্ষে ৩০০ ফিটের উত্তর পাশ বন্ধ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "sports-1495": {
@@ -132554,7 +133989,7 @@
       "cluster_id": 3,
       "headline": "ন্যাশনাল ব্যাংকে নিয়োগ বিজ্ঞপ্তি, আবেদন শেষ ১৪ ডিসেম্বর",
       "first_seen": "2026-12-12T02:06:40.451Z",
-      "last_update": "2026-12-12T08:34:32.080Z",
+      "last_update": "2026-12-12T09:16:45.394Z",
       "claim_count": 5,
       "events": [
         {
@@ -135054,7 +136489,7 @@
       "cluster_id": 79,
       "headline": "পিসিওএস (PCOS) কেন হয়, এর লক্ষণ ও চিকিৎসা কী | পর্ব–১১ | নুভিস্তা ফার্মা",
       "first_seen": "2026-12-12T04:25:30.293Z",
-      "last_update": "2026-12-12T08:34:32.078Z",
+      "last_update": "2026-12-12T09:16:45.393Z",
       "claim_count": 2,
       "events": [
         {
@@ -135352,7 +136787,7 @@
       "cluster_id": 94,
       "headline": "এক সপ্তাহের ব্যবধানে রূপপুর পারমাণবিকে দুই রুশ প্রকৌশলীর মৃত্যু",
       "first_seen": "2026-12-12T05:05:34.465Z",
-      "last_update": "2026-12-12T08:34:32.098Z",
+      "last_update": "2026-12-12T09:16:45.401Z",
       "claim_count": 2,
       "events": [
         {
@@ -135966,6 +137401,45 @@
       "last_update": null,
       "claim_count": 0,
       "events": [],
+      "related": []
+    },
+    "tech-150": {
+      "cluster_id": 150,
+      "headline": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ",
+      "first_seen": "2026-12-12T09:16:45.867Z",
+      "last_update": "2026-12-12T09:16:45.868Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-12T09:02:58.000Z",
+          "kind": "evidence",
+          "claim_id": 5352,
+          "claim_text": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/karman-data-center-cooling-investment/"
+          }
+        },
+        {
+          "ts": "2026-12-12T09:37:30.363Z",
+          "kind": "claim",
+          "claim_id": 5352,
+          "claim_text": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ"
+        },
+        {
+          "ts": "2026-12-12T09:37:30.443Z",
+          "kind": "verify",
+          "claim_id": 5352,
+          "claim_text": "ডেটা সেন্টার ঠান্ডা রাখার যন্ত্রে ৩২ কোটি ডলার বিনিয়োগ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "tech-1502": {
