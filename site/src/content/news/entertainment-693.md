@@ -1,10 +1,12 @@
 ---
 title: "‘এই তো প্রেম’ থেকে ‘প্রেমিক’, মাঝে কেটে গেল ১২টি বছর"
+thumbnail: "/images/entertainment-693.webp"
+thumbnailAlt: "‘এই তো প্রেম’ থেকে ‘প্রেমিক’, মাঝে কেটে গেল ১২টি বছর — ছবি: চ্যানেল আই"
 seoTitle: "‘এই তো প্রেম’ থেকে ‘প্রেমিক’, মাঝে কেটে গেল ১২টি বছর"
 excerpt: "সোমবার (১৪ ডিসেম্বর) সন্ধ্যায় রাজধানীর বাংলাদেশ চলচ্চিত্র উন্নয়ন করপোরেশনের (বিএফডিসি) ৭ নম্বর ফ্লোরে অনুষ্ঠিত হয় সিনেমাটির মহরত। ’ আগামী ২০ ডিসেম্বর থেকে শুরু হবে ‘প্রেমিক’ সিনেমা"
 seoDescription: "সোমবার (১৪ ডিসেম্বর) সন্ধ্যায় রাজধানীর বাংলাদেশ চলচ্চিত্র উন্নয়ন করপোরেশনের (বিএফডিসি) ৭ নম্বর ফ্লোরে অনুষ্ঠিত হয় সিনেমাটির মহরত। ’ আগামী ২০ ডিসেম্বর থেকে…"
 date: 2026-12-14T16:41:38.000Z
-publishedAt: 2026-12-14T22:43:29.287Z
+publishedAt: 2026-12-14T22:38:27.251Z
 developing: false
 category: "entertainment"
 tags: ["dhaka"]
@@ -29,7 +31,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-14T22:43:29.054Z"
+  evaluatedAt: "2026-12-14T22:38:27.034Z"
   clusterId: 693
   claimIds:
     - 123117
@@ -47,7 +49,7 @@ publication:
   slug: "entertainment-693"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-14T22:43:29.054Z"
+  checkedAt: "2026-12-14T22:38:27.034Z"
   clusterId: 693
   claimIds:
     - 123117

@@ -1,10 +1,12 @@
 ---
 title: "শিক্ষা ও প্রশিক্ষণ খাতে সহযোগিতায় বাংলাদেশ-মালদ্বীপের মধ্যে সমঝোতা স্মারক স্বাক্ষরিত"
+thumbnail: "/images/national-695.webp"
+thumbnailAlt: "শিক্ষা ও প্রশিক্ষণ খাতে সহযোগিতায় বাংলাদেশ-মালদ্বীপের মধ্যে সমঝোতা স্মারক স্বাক্ষরিত — ছবি: প্রথম আলো"
 seoTitle: "শিক্ষা ও প্রশিক্ষণ খাতে সহযোগিতায় বাংলাদেশ-মালদ্বীপের মধ্যে সমঝোতা…"
 excerpt: "বাংলাদেশ ও মালদ্বীপের মধ্যে পুলিশি সহযোগিতায় দুটি সমঝোতা স্মারক স্বাক্ষর আগামী ৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধানমন্ত্রীর দুপুরে হঠাৎ অন্ধক"
 seoDescription: "বাংলাদেশ ও মালদ্বীপের মধ্যে পুলিশি সহযোগিতায় দুটি সমঝোতা স্মারক স্বাক্ষর আগামী ৫ বছরে বাংলাদেশ-মালদ্বীপের বাণিজ্য ৫ কোটি ডলারে উন্নীত করার প্রস্তাব প্রধান…"
 date: 2026-12-14T10:58:22.000Z
-publishedAt: 2026-12-14T22:43:29.313Z
+publishedAt: 2026-12-14T22:38:27.274Z
 developing: false
 category: "national"
 tags: ["education", "economy", "dhaka"]
@@ -34,7 +36,7 @@ verification:
   # badge alone reads as stronger corroboration than one source can support.
   uncorroborated: false
   status: "passed"
-  evaluatedAt: "2026-12-14T22:43:29.054Z"
+  evaluatedAt: "2026-12-14T22:38:27.034Z"
   clusterId: 695
   claimIds:
     - 123121
@@ -58,7 +60,7 @@ publication:
   slug: "national-695"
   gate: "passed"
   gateVersion: "1.0.0"
-  checkedAt: "2026-12-14T22:43:29.054Z"
+  checkedAt: "2026-12-14T22:38:27.034Z"
   clusterId: 695
   claimIds:
     - 123121
