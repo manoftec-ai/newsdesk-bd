@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "generatedBy": "tools/event_graph.mjs",
-    "storyCount": 11066,
+    "storyCount": 11071,
     "kinds": [
       "claim",
       "evidence",
@@ -4048,6 +4048,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 817,
           "slug": "national-817",
           "actor_links": 1,
@@ -4153,20 +4161,169 @@
     },
     "economy-1016": {
       "cluster_id": 1016,
-      "headline": "নারীদের জন্য হোম লোন: নিজের বাড়ি, নিজের সিদ্ধান্ত",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+      "first_seen": "2026-12-16T07:46:09.654Z",
+      "last_update": "2026-12-16T07:46:09.656Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:24:46.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/pat-cummins-steven-smith-new-zealand-australia-lead/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.595Z",
+          "kind": "claim",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.597Z",
+          "kind": "claim",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 972,
+          "slug": "national-972",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+        },
+        {
+          "cluster_id": 959,
+          "slug": "sports-959",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "মেট্রো চেম্বারের পর্যালোচনা রপ্তানি-প্রবাসী আয়ে স্বস্তি, বিনিয়োগে গতি নেই"
+        },
+        {
+          "cluster_id": 823,
+          "slug": "national-823",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "বান্দরবানে ফের কেএনএফর হামলা, আহত বিজিবির ল্যান্স নায়েক সিএমএইচে ভর্তি"
+        },
+        {
+          "cluster_id": 771,
+          "slug": "national-771",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "গভীর রাতে সারজিসের বাড়িতে অগ্নিসংযোগ, পেট্রোল বোমা নিক্ষেপ"
+        },
+        {
+          "cluster_id": 552,
+          "slug": "politics-552",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
+        },
+        {
+          "cluster_id": 299,
+          "slug": "tech-299",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "পত্রিকা: 'গ্রেফতার এড়িয়ে সীমান্তে সংগঠিত হচ্ছেন আ.লীগ নেতারা, অনলাইনে সক্রিয় - মাঠে অদৃশ্য'"
+        }
+      ]
     },
     "economy-1018": {
       "cluster_id": 1018,
-      "headline": "দেশের স্বর্ণের দামে বড় পতন",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+      "first_seen": "2026-12-16T07:46:10.134Z",
+      "last_update": "2026-12-16T07:46:10.137Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:28:12.000Z",
+          "kind": "evidence",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/onnoalo/treatise/xm2nl2tmtz"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.601Z",
+          "kind": "claim",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "economy-102": {
@@ -4299,12 +4456,75 @@
     },
     "economy-1020": {
       "cluster_id": 1020,
-      "headline": "বাংলাদেশে বিনিয়োগে আগ্রহী জাপান",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ",
+      "first_seen": "2026-12-16T07:46:10.140Z",
+      "last_update": "2026-12-16T07:46:10.141Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:11:03.000Z",
+          "kind": "evidence",
+          "claim_id": 253548,
+          "claim_text": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/district/02epckblif"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.604Z",
+          "kind": "claim",
+          "claim_id": 253548,
+          "claim_text": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253548,
+          "claim_text": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1005,
+          "slug": "national-1005",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "পৌষের প্রথম দিনে দেশের সর্বনিম্ন তাপমাত্রা তেঁতুলিয়ায়, বইছে মাঝারি শৈত্যপ্রবাহ"
+        },
+        {
+          "cluster_id": 817,
+          "slug": "national-817",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "ইউপি সদস্যের বাড়ির সামনে গুলি ছুড়ে হুমকি, ‘তোরে পালি একদম মারি ফালাই দিবো’"
+        },
+        {
+          "cluster_id": 363,
+          "slug": "national-363",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "চট্টগ্রামে ডিবি হেফাজতে ফ্রিল্যান্সারের ৩ কোটি টাকা আত্মসাৎ, দোষ চাপানো হচ্ছে সোর্সদের ওপর"
+        },
+        {
+          "cluster_id": 279,
+          "slug": "politics-279",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "ফরিদপুরের ঘটনাকে ‘মর্মান্তিক ও রহস্যময়’ বললেন স্থানীয় এমপি"
+        }
+      ]
     },
     "economy-1025": {
       "cluster_id": 1025,
@@ -22910,6 +23130,14 @@
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -22932,14 +23160,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
-        },
-        {
-          "cluster_id": 917,
-          "slug": "national-917",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
         }
       ]
     },
@@ -23100,6 +23320,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -23138,14 +23366,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -23433,6 +23653,14 @@
           "headline": "জিম্মি উদ্ধারে তৎপরতা: সাড়া দিচ্ছে না কেএনএফ"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -23463,14 +23691,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -25672,6 +25892,14 @@
           "headline": "জাজিরায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বিক্ষোভ, বিএনপির কার্যালয় ভাঙচুর"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -25702,14 +25930,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -29603,6 +29823,14 @@
           "headline": "বিদেশি দলের সঙ্গে পরাজিত দলের অনুষ্ঠান কি স্বাধীনতাবিরোধী চক্রান্ত নয়: রিজভী"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -29633,14 +29861,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -30071,12 +30291,12 @@
           "headline": "সঞ্চয়পত্রের অনলাইন সার্ভার অবশেষে চালু হলো, এবার গ্রাহকের ভোগান্তি কমার পালা"
         },
         {
-          "cluster_id": 972,
-          "slug": "national-972",
+          "cluster_id": 1017,
+          "slug": "tech-1017",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 15,
-          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
         }
       ]
     },
@@ -35082,20 +35302,119 @@
     },
     "entertainment-1018": {
       "cluster_id": 1018,
-      "headline": "দিনে একবার খাবার, জিমে মাত্র ৩০ মিনিট: ৬১ বছরের ফিট শাহরুখের ফিটনেস রুটিন",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+      "first_seen": "2026-12-16T07:46:10.134Z",
+      "last_update": "2026-12-16T07:46:10.137Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:28:12.000Z",
+          "kind": "evidence",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/onnoalo/treatise/xm2nl2tmtz"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.601Z",
+          "kind": "claim",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-1019": {
       "cluster_id": 1019,
-      "headline": "দাওয়াতে গিয়ে মনে হয়, সবাই তাকিয়ে আছে? কাজে লাগতে পারে ‘অদৃশ্য অতিথি’ কৌশল",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+      "first_seen": "2026-12-16T07:46:10.138Z",
+      "last_update": "2026-12-16T07:46:10.139Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:16:36.000Z",
+          "kind": "evidence",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/russia-stops-war-zelesnki-ready-resign/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.603Z",
+          "kind": "claim",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
+    "entertainment-1022": {
+      "cluster_id": 1022,
+      "headline": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+      "first_seen": "2026-12-16T07:46:10.144Z",
+      "last_update": "2026-12-16T07:46:10.145Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/mawswv864n"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.607Z",
+          "kind": "claim",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "entertainment-103": {
@@ -46952,6 +47271,14 @@
           "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 978,
           "slug": "national-978",
           "actor_links": 0,
@@ -46966,14 +47293,6 @@
           "source_links": 2,
           "claim_count": 15,
           "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
-        },
-        {
-          "cluster_id": 963,
-          "slug": "opinion-963",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান কারাগারে থাকা কেএনএফের তিনজনের জামিন ও অন্যান্য খবর"
         }
       ]
     },
@@ -51940,6 +52259,14 @@
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -51962,14 +52289,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
-        },
-        {
-          "cluster_id": 917,
-          "slug": "national-917",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
         }
       ]
     },
@@ -52447,6 +52766,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -52485,14 +52812,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -52963,6 +53282,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -53001,14 +53328,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -53607,6 +53926,14 @@
           "headline": "জিম্মি উদ্ধারে তৎপরতা: সাড়া দিচ্ছে না কেএনএফ"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -53637,14 +53964,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -54172,6 +54491,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -54210,14 +54537,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -56917,6 +57236,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -56955,14 +57282,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -65831,6 +66150,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 817,
           "slug": "national-817",
           "actor_links": 1,
@@ -65899,7 +66226,7 @@
       "cluster_id": 1010,
       "headline": "পিলখানায় স্মৃতিস্মারক উন্মোচন করে শহীদদের স্বরাষ্ট্রমন্ত্রীর শ্রদ্ধা নিবেদন",
       "first_seen": "2026-12-16T07:13:44.440Z",
-      "last_update": "2026-12-16T07:13:44.442Z",
+      "last_update": "2026-12-16T07:46:09.660Z",
       "claim_count": 2,
       "events": [
         {
@@ -66142,11 +66469,80 @@
     },
     "international-1018": {
       "cluster_id": 1018,
-      "headline": "সোমালিয়ার বাইদোয়ায় তীব্র সংঘর্ষ, নিহতের সংখ্যা নিয়ে ভিন্ন তথ্য",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+      "first_seen": "2026-12-16T07:46:10.134Z",
+      "last_update": "2026-12-16T07:46:10.137Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:28:12.000Z",
+          "kind": "evidence",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/onnoalo/treatise/xm2nl2tmtz"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.601Z",
+          "kind": "claim",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
+    "international-1019": {
+      "cluster_id": 1019,
+      "headline": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+      "first_seen": "2026-12-16T07:46:10.138Z",
+      "last_update": "2026-12-16T07:46:10.139Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:16:36.000Z",
+          "kind": "evidence",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/russia-stops-war-zelesnki-ready-resign/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.603Z",
+          "kind": "claim",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "international-1023": {
@@ -88859,6 +89255,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 1005,
           "slug": "national-1005",
           "actor_links": 1,
@@ -94110,6 +94514,14 @@
           "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 978,
           "slug": "national-978",
           "actor_links": 0,
@@ -94124,14 +94536,6 @@
           "source_links": 2,
           "claim_count": 15,
           "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
-        },
-        {
-          "cluster_id": 963,
-          "slug": "opinion-963",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান কারাগারে থাকা কেএনএফের তিনজনের জামিন ও অন্যান্য খবর"
         }
       ]
     },
@@ -100269,6 +100673,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -100307,14 +100719,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -102510,6 +102914,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -102548,14 +102960,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -109369,6 +109773,14 @@
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -109391,14 +109803,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
-        },
-        {
-          "cluster_id": 917,
-          "slug": "national-917",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
         }
       ]
     },
@@ -109634,6 +110038,14 @@
           "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
         },
         {
+          "cluster_id": 1016,
+          "slug": "sports-1016",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
           "cluster_id": 990,
           "slug": "national-990",
           "actor_links": 0,
@@ -109648,14 +110060,6 @@
           "source_links": 2,
           "claim_count": 5,
           "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
-        },
-        {
-          "cluster_id": 954,
-          "slug": "national-954",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আজ মহান বিজয় দিবস: গৌরবময় স্বাধীনতার ৫৫ বছর"
         }
       ]
     },
@@ -109856,6 +110260,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -109894,14 +110306,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -110538,6 +110942,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -110576,14 +110988,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -111890,6 +112294,14 @@
           "headline": "জিম্মি উদ্ধারে তৎপরতা: সাড়া দিচ্ছে না কেএনএফ"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -111920,14 +112332,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -113273,6 +113677,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -113311,14 +113723,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -116118,6 +116522,14 @@
           "headline": "জাজিরায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বিক্ষোভ, বিএনপির কার্যালয় ভাঙচুর"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -116148,14 +116560,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -118441,6 +118845,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -118479,14 +118891,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -120231,6 +120635,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 1005,
           "slug": "national-1005",
           "actor_links": 1,
@@ -121586,6 +121998,14 @@
           "headline": "বিদেশি দলের সঙ্গে পরাজিত দলের অনুষ্ঠান কি স্বাধীনতাবিরোধী চক্রান্ত নয়: রিজভী"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -121616,14 +122036,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -123942,6 +124354,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -123980,14 +124400,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
-        },
-        {
-          "cluster_id": 823,
-          "slug": "national-823",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "বান্দরবানে ফের কেএনএফর হামলা, আহত বিজিবির ল্যান্স নায়েক সিএমএইচে ভর্তি"
         }
       ]
     },
@@ -128409,7 +128821,7 @@
       "cluster_id": 990,
       "headline": "হাসনাত-পাটওয়ারীর নতুন মানচিত্র প্রকাশ সমর্থন করে না এনসিপি, দিতে হবে ব্যাখ্যা",
       "first_seen": "2026-12-16T04:46:41.141Z",
-      "last_update": "2026-12-16T07:13:44.443Z",
+      "last_update": "2026-12-16T07:46:09.661Z",
       "claim_count": 3,
       "events": [
         {
@@ -129577,6 +129989,14 @@
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -129599,14 +130019,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
-        },
-        {
-          "cluster_id": 917,
-          "slug": "national-917",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
         }
       ]
     },
@@ -137025,6 +137437,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 817,
           "slug": "national-817",
           "actor_links": 1,
@@ -137171,7 +137591,7 @@
       "cluster_id": 1009,
       "headline": "অখণ্ড বাংলার মানচিত্র দিয়ে বিজয় দিবসের শুভেচ্ছা জানালেন হাসনাত আবদুল্লাহ ও নাসীরুদ্দীন পাটওয়ারী",
       "first_seen": "2026-12-16T07:13:44.438Z",
-      "last_update": "2026-12-16T07:13:44.440Z",
+      "last_update": "2026-12-16T07:46:09.659Z",
       "claim_count": 3,
       "events": [
         {
@@ -137507,7 +137927,7 @@
       "cluster_id": 1010,
       "headline": "পিলখানায় স্মৃতিস্মারক উন্মোচন করে শহীদদের স্বরাষ্ট্রমন্ত্রীর শ্রদ্ধা নিবেদন",
       "first_seen": "2026-12-16T07:13:44.440Z",
-      "last_update": "2026-12-16T07:13:44.442Z",
+      "last_update": "2026-12-16T07:46:09.660Z",
       "claim_count": 2,
       "events": [
         {
@@ -137837,38 +138257,336 @@
     },
     "national-1016": {
       "cluster_id": 1016,
-      "headline": "যুবলীগ নেতা রবিউল ইসলাম গ্রেপ্তার",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+      "first_seen": "2026-12-16T07:46:09.654Z",
+      "last_update": "2026-12-16T07:46:09.656Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:24:46.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/pat-cummins-steven-smith-new-zealand-australia-lead/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.595Z",
+          "kind": "claim",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.597Z",
+          "kind": "claim",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 972,
+          "slug": "national-972",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+        },
+        {
+          "cluster_id": 959,
+          "slug": "sports-959",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "মেট্রো চেম্বারের পর্যালোচনা রপ্তানি-প্রবাসী আয়ে স্বস্তি, বিনিয়োগে গতি নেই"
+        },
+        {
+          "cluster_id": 823,
+          "slug": "national-823",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "বান্দরবানে ফের কেএনএফর হামলা, আহত বিজিবির ল্যান্স নায়েক সিএমএইচে ভর্তি"
+        },
+        {
+          "cluster_id": 771,
+          "slug": "national-771",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "গভীর রাতে সারজিসের বাড়িতে অগ্নিসংযোগ, পেট্রোল বোমা নিক্ষেপ"
+        },
+        {
+          "cluster_id": 552,
+          "slug": "politics-552",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
+        },
+        {
+          "cluster_id": 299,
+          "slug": "tech-299",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "পত্রিকা: 'গ্রেফতার এড়িয়ে সীমান্তে সংগঠিত হচ্ছেন আ.লীগ নেতারা, অনলাইনে সক্রিয় - মাঠে অদৃশ্য'"
+        }
+      ]
     },
     "national-1017": {
       "cluster_id": 1017,
-      "headline": "ঢাকাসহ যেসব এলাকায় আজ টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+      "first_seen": "2026-12-16T07:46:09.657Z",
+      "last_update": "2026-12-16T07:46:09.658Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-16T06:20:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/technology/ud7p1t35sq"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:08:13.000Z",
+          "kind": "evidence",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/whatsapp-calls-reveal-reason-before-answering/"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:08:13.000Z",
+          "kind": "evidence",
+          "claim_id": 253545,
+          "claim_text": "হোয়াটসঅ্যাপে কল ধরার আগেই জানা যাবে ফোন করার কারণ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/whatsapp-calls-reveal-reason-before-answering/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.598Z",
+          "kind": "claim",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.600Z",
+          "kind": "claim",
+          "claim_id": 253545,
+          "claim_text": "হোয়াটসঅ্যাপে কল ধরার আগেই জানা যাবে ফোন করার কারণ"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253545,
+          "claim_text": "হোয়াটসঅ্যাপে কল ধরার আগেই জানা যাবে ফোন করার কারণ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 972,
+          "slug": "national-972",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 15,
+          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+        },
+        {
+          "cluster_id": 959,
+          "slug": "sports-959",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "মেট্রো চেম্বারের পর্যালোচনা রপ্তানি-প্রবাসী আয়ে স্বস্তি, বিনিয়োগে গতি নেই"
+        },
+        {
+          "cluster_id": 948,
+          "slug": "politics-948",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
+        },
+        {
+          "cluster_id": 917,
+          "slug": "national-917",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
+        },
+        {
+          "cluster_id": 902,
+          "slug": "national-902",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
+        },
+        {
+          "cluster_id": 861,
+          "slug": "national-861",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
+        }
+      ]
     },
     "national-1018": {
       "cluster_id": 1018,
-      "headline": "মজুরি বৃদ্ধির ঘোষণার পরেও পোশাক শ্রমিকদের আন্দোলন থামছে না কেন?",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+      "first_seen": "2026-12-16T07:46:10.134Z",
+      "last_update": "2026-12-16T07:46:10.137Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:28:12.000Z",
+          "kind": "evidence",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/onnoalo/treatise/xm2nl2tmtz"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.601Z",
+          "kind": "claim",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1019": {
       "cluster_id": 1019,
-      "headline": "গঙ্গা চুক্তির উল্লেখ নেই ভারতের মন্ত্রীর চিঠিতে",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+      "first_seen": "2026-12-16T07:46:10.138Z",
+      "last_update": "2026-12-16T07:46:10.139Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:16:36.000Z",
+          "kind": "evidence",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/russia-stops-war-zelesnki-ready-resign/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.603Z",
+          "kind": "claim",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253547,
+          "claim_text": "রাশিয়া যুদ্ধ বন্ধ করলে পদত্যাগে প্রস্তুত জেলেনস্কি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-102": {
@@ -138001,29 +138719,152 @@
     },
     "national-1020": {
       "cluster_id": 1020,
-      "headline": "রাজধানীতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও স্বেচ্ছাসেবক লীগের দুই নেতা গ্রেপ্তার",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ",
+      "first_seen": "2026-12-16T07:46:10.140Z",
+      "last_update": "2026-12-16T07:46:10.141Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:11:03.000Z",
+          "kind": "evidence",
+          "claim_id": 253548,
+          "claim_text": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/bangladesh/district/02epckblif"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.604Z",
+          "kind": "claim",
+          "claim_id": 253548,
+          "claim_text": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253548,
+          "claim_text": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 1005,
+          "slug": "national-1005",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "পৌষের প্রথম দিনে দেশের সর্বনিম্ন তাপমাত্রা তেঁতুলিয়ায়, বইছে মাঝারি শৈত্যপ্রবাহ"
+        },
+        {
+          "cluster_id": 817,
+          "slug": "national-817",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "ইউপি সদস্যের বাড়ির সামনে গুলি ছুড়ে হুমকি, ‘তোরে পালি একদম মারি ফালাই দিবো’"
+        },
+        {
+          "cluster_id": 363,
+          "slug": "national-363",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "চট্টগ্রামে ডিবি হেফাজতে ফ্রিল্যান্সারের ৩ কোটি টাকা আত্মসাৎ, দোষ চাপানো হচ্ছে সোর্সদের ওপর"
+        },
+        {
+          "cluster_id": 279,
+          "slug": "politics-279",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "ফরিদপুরের ঘটনাকে ‘মর্মান্তিক ও রহস্যময়’ বললেন স্থানীয় এমপি"
+        }
+      ]
     },
     "national-1021": {
       "cluster_id": 1021,
-      "headline": "গাইবান্ধায় অটোরিকশা চুরির অভিযোগে পিটুনি, পরদিন আহত যুবকের মৃত্যু",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+      "first_seen": "2026-12-16T07:46:10.142Z",
+      "last_update": "2026-12-16T07:46:10.143Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.kishoralo.com/other/88n9uvevpb"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.605Z",
+          "kind": "claim",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1022": {
       "cluster_id": 1022,
-      "headline": "মাগুরা টেক্সটাইল মিলস চালু করতে প্রাণ-আরএফএলের সঙ্গে চুক্তি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+      "first_seen": "2026-12-16T07:46:10.144Z",
+      "last_update": "2026-12-16T07:46:10.145Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/mawswv864n"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.607Z",
+          "kind": "claim",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "national-1023": {
@@ -167492,6 +168333,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -167530,14 +168379,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -173322,6 +174163,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
         {
           "cluster_id": 1005,
           "slug": "national-1005",
@@ -190316,6 +191165,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 1005,
           "slug": "national-1005",
           "actor_links": 1,
@@ -202465,6 +203322,14 @@
           "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 978,
           "slug": "national-978",
           "actor_links": 0,
@@ -202479,14 +203344,6 @@
           "source_links": 2,
           "claim_count": 15,
           "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
-        },
-        {
-          "cluster_id": 963,
-          "slug": "opinion-963",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "বান্দরবান কারাগারে থাকা কেএনএফের তিনজনের জামিন ও অন্যান্য খবর"
         }
       ]
     },
@@ -207743,6 +208600,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -207781,14 +208646,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -211277,6 +212134,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -211315,14 +212180,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -218175,6 +219032,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -218213,14 +219078,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -222466,6 +223323,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -222504,14 +223369,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -239375,6 +240232,14 @@
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -239397,14 +240262,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
-        },
-        {
-          "cluster_id": 917,
-          "slug": "national-917",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
         }
       ]
     },
@@ -240155,6 +241012,14 @@
           "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
         },
         {
+          "cluster_id": 1016,
+          "slug": "sports-1016",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
           "cluster_id": 990,
           "slug": "national-990",
           "actor_links": 0,
@@ -240169,14 +241034,6 @@
           "source_links": 2,
           "claim_count": 5,
           "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
-        },
-        {
-          "cluster_id": 954,
-          "slug": "national-954",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আজ মহান বিজয় দিবস: গৌরবময় স্বাধীনতার ৫৫ বছর"
         }
       ]
     },
@@ -240673,6 +241530,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -240711,14 +241576,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -241665,6 +242522,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -241703,14 +242568,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -244216,6 +245073,14 @@
           "headline": "জিম্মি উদ্ধারে তৎপরতা: সাড়া দিচ্ছে না কেএনএফ"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -244246,14 +245111,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -246386,6 +247243,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -246424,14 +247289,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -251383,6 +252240,14 @@
           "headline": "জাজিরায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের বিক্ষোভ, বিএনপির কার্যালয় ভাঙচুর"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -251413,14 +252278,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -256954,6 +257811,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -256992,14 +257857,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -257503,6 +258360,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -257541,14 +258406,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -260813,6 +261670,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
+        {
           "cluster_id": 1005,
           "slug": "national-1005",
           "actor_links": 1,
@@ -262924,6 +263789,14 @@
           "headline": "বিদেশি দলের সঙ্গে পরাজিত দলের অনুষ্ঠান কি স্বাধীনতাবিরোধী চক্রান্ত নয়: রিজভী"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -262954,14 +263827,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -265341,12 +266206,12 @@
           "headline": "সঞ্চয়পত্রের অনলাইন সার্ভার অবশেষে চালু হলো, এবার গ্রাহকের ভোগান্তি কমার পালা"
         },
         {
-          "cluster_id": 972,
-          "slug": "national-972",
+          "cluster_id": 1017,
+          "slug": "tech-1017",
           "actor_links": 0,
           "source_links": 2,
-          "claim_count": 15,
-          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
         }
       ]
     },
@@ -268761,6 +269626,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -268799,14 +269672,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
-        },
-        {
-          "cluster_id": 823,
-          "slug": "national-823",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 3,
-          "headline": "বান্দরবানে ফের কেএনএফর হামলা, আহত বিজিবির ল্যান্স নায়েক সিএমএইচে ভর্তি"
         }
       ]
     },
@@ -277864,7 +278729,7 @@
       "cluster_id": 990,
       "headline": "হাসনাত-পাটওয়ারীর নতুন মানচিত্র প্রকাশ সমর্থন করে না এনসিপি, দিতে হবে ব্যাখ্যা",
       "first_seen": "2026-12-16T04:46:41.141Z",
-      "last_update": "2026-12-16T07:13:44.443Z",
+      "last_update": "2026-12-16T07:46:09.661Z",
       "claim_count": 3,
       "events": [
         {
@@ -278991,6 +279856,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -279029,14 +279902,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -279703,6 +280568,14 @@
           "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -279725,14 +280598,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
-        },
-        {
-          "cluster_id": 917,
-          "slug": "national-917",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 4,
-          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
         }
       ]
     },
@@ -288816,6 +289681,45 @@
       ],
       "related": []
     },
+    "opinion-1018": {
+      "cluster_id": 1018,
+      "headline": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+      "first_seen": "2026-12-16T07:46:10.134Z",
+      "last_update": "2026-12-16T07:46:10.137Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:28:12.000Z",
+          "kind": "evidence",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/onnoalo/treatise/xm2nl2tmtz"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.601Z",
+          "kind": "claim",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253546,
+          "claim_text": "১৯৭১: জেনোসাইড কনভেনশনের আলোয়",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": []
+    },
     "opinion-1030": {
       "cluster_id": 1030,
       "headline": "ব্যাংক কোম্পানি আইন সংশোধন: বোর্ড পরিচালনার সংস্কৃতিতেও বদল দরকার",
@@ -296004,6 +296908,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -296042,14 +296954,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -298588,12 +299492,131 @@
     },
     "politics-1016": {
       "cluster_id": 1016,
-      "headline": "ঢাকায় বাধা, রাউজানে সম্প্রীতি: রোটনকে শেষ বিদায়",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
-      "related": []
+      "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+      "first_seen": "2026-12-16T07:46:09.654Z",
+      "last_update": "2026-12-16T07:46:09.656Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:24:46.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/pat-cummins-steven-smith-new-zealand-australia-lead/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.595Z",
+          "kind": "claim",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.597Z",
+          "kind": "claim",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 972,
+          "slug": "national-972",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+        },
+        {
+          "cluster_id": 959,
+          "slug": "sports-959",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "মেট্রো চেম্বারের পর্যালোচনা রপ্তানি-প্রবাসী আয়ে স্বস্তি, বিনিয়োগে গতি নেই"
+        },
+        {
+          "cluster_id": 823,
+          "slug": "national-823",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "বান্দরবানে ফের কেএনএফর হামলা, আহত বিজিবির ল্যান্স নায়েক সিএমএইচে ভর্তি"
+        },
+        {
+          "cluster_id": 771,
+          "slug": "national-771",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "গভীর রাতে সারজিসের বাড়িতে অগ্নিসংযোগ, পেট্রোল বোমা নিক্ষেপ"
+        },
+        {
+          "cluster_id": 552,
+          "slug": "politics-552",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
+        },
+        {
+          "cluster_id": 299,
+          "slug": "tech-299",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "পত্রিকা: 'গ্রেফতার এড়িয়ে সীমান্তে সংগঠিত হচ্ছেন আ.লীগ নেতারা, অনলাইনে সক্রিয় - মাঠে অদৃশ্য'"
+        }
+      ]
     },
     "politics-102": {
       "cluster_id": 102,
@@ -298725,20 +299748,80 @@
     },
     "politics-1021": {
       "cluster_id": 1021,
-      "headline": "একতরফা পানি প্রত্যাহারের কারণে পদ্মা নদীতে প্রবাহ ব্যাহত হচ্ছে: রুহুল কবির রিজভী",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+      "first_seen": "2026-12-16T07:46:10.142Z",
+      "last_update": "2026-12-16T07:46:10.143Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.kishoralo.com/other/88n9uvevpb"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.605Z",
+          "kind": "claim",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1022": {
       "cluster_id": 1022,
-      "headline": "ফেরদৌসী মিষ্টির শূন্য আসনে সংসদ সদস্য নির্বাচিত এলিজা জামান",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+      "first_seen": "2026-12-16T07:46:10.144Z",
+      "last_update": "2026-12-16T07:46:10.145Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/entertainment/bollywood/mawswv864n"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.607Z",
+          "kind": "claim",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253550,
+          "claim_text": "‘অশ্লীল সিনেমা’ নির্মাণে ধর্মীয় নাম ব্যবহারের অভিযোগ, একতা কাপুরের কার্যালয়ে গুলি",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "politics-1024": {
@@ -304073,6 +305156,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -304111,14 +305202,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -305736,6 +306819,14 @@
         }
       ],
       "related": [
+        {
+          "cluster_id": 1020,
+          "slug": "national-1020",
+          "actor_links": 1,
+          "source_links": 0,
+          "claim_count": 1,
+          "headline": "খুলনায় ‘মাদক কারবার’ নিয়ে বিরোধের জেরে তরুণ গুলিবিদ্ধ"
+        },
         {
           "cluster_id": 1005,
           "slug": "national-1005",
@@ -310717,6 +311808,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -310755,14 +311854,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -311230,6 +312321,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -311268,14 +312367,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -319368,6 +320459,14 @@
           "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
         },
         {
+          "cluster_id": 1016,
+          "slug": "sports-1016",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
           "cluster_id": 990,
           "slug": "national-990",
           "actor_links": 0,
@@ -319382,14 +320481,6 @@
           "source_links": 2,
           "claim_count": 5,
           "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
-        },
-        {
-          "cluster_id": 954,
-          "slug": "national-954",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "আজ মহান বিজয় দিবস: গৌরবময় স্বাধীনতার ৫৫ বছর"
         }
       ]
     },
@@ -319768,6 +320859,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -319806,14 +320905,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -323953,6 +325044,14 @@
           "headline": "বিদেশি দলের সঙ্গে পরাজিত দলের অনুষ্ঠান কি স্বাধীনতাবিরোধী চক্রান্ত নয়: রিজভী"
         },
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -323983,14 +325082,6 @@
           "source_links": 2,
           "claim_count": 4,
           "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
-        },
-        {
-          "cluster_id": 902,
-          "slug": "national-902",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
         }
       ]
     },
@@ -327133,6 +328224,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -327171,14 +328270,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -327990,6 +329081,134 @@
       ],
       "related": []
     },
+    "sports-1016": {
+      "cluster_id": 1016,
+      "headline": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+      "first_seen": "2026-12-16T07:46:09.654Z",
+      "last_update": "2026-12-16T07:46:09.656Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T06:28:09.000Z",
+          "kind": "evidence",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "source_id": "jugantor",
+            "relation": "supports",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RVy15R0NBNlhDaURDSmZnNUVGVWtpWkdmZk9tQ19lSURfR3pYOUNkNGZGX1hwVU53UEVHbW9WTmNzeGFNeXN5VE94V2VYTV9P?oc=5"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:24:46.000Z",
+          "kind": "evidence",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/pat-cummins-steven-smith-new-zealand-australia-lead/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.595Z",
+          "kind": "claim",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.597Z",
+          "kind": "claim",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253542,
+          "claim_text": "অ্যাডিলেড টেস্টে ছিটকে গেলেন কামিন্স, অধিনায়ক কে?",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253543,
+          "claim_text": "চোটে অ্যাডিলেড টেস্ট থেকে ছিটকে গেলেন কামিন্স",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 972,
+          "slug": "national-972",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+        },
+        {
+          "cluster_id": 959,
+          "slug": "sports-959",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "মেট্রো চেম্বারের পর্যালোচনা রপ্তানি-প্রবাসী আয়ে স্বস্তি, বিনিয়োগে গতি নেই"
+        },
+        {
+          "cluster_id": 823,
+          "slug": "national-823",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "বান্দরবানে ফের কেএনএফর হামলা, আহত বিজিবির ল্যান্স নায়েক সিএমএইচে ভর্তি"
+        },
+        {
+          "cluster_id": 771,
+          "slug": "national-771",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 3,
+          "headline": "গভীর রাতে সারজিসের বাড়িতে অগ্নিসংযোগ, পেট্রোল বোমা নিক্ষেপ"
+        },
+        {
+          "cluster_id": 552,
+          "slug": "politics-552",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "জাতীয় স্মৃতিসৌধে মালদ্বীপের রাষ্ট্রপতি মোহাম্মদ মুইজ্জুর শ্রদ্ধা নিবেদন"
+        },
+        {
+          "cluster_id": 299,
+          "slug": "tech-299",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 6,
+          "headline": "পত্রিকা: 'গ্রেফতার এড়িয়ে সীমান্তে সংগঠিত হচ্ছেন আ.লীগ নেতারা, অনলাইনে সক্রিয় - মাঠে অদৃশ্য'"
+        }
+      ]
+    },
     "sports-102": {
       "cluster_id": 102,
       "headline": "বীর মুক্তিযোদ্ধা ও সাবেক এমপি মহিউদ্দিন মারা গেছেন",
@@ -328120,11 +329339,41 @@
     },
     "sports-1021": {
       "cluster_id": 1021,
-      "headline": "রানআউটসহ ক্রিকেটের যে সকল নিয়মে পরিবর্তন আনল আইসিসি",
-      "first_seen": null,
-      "last_update": null,
-      "claim_count": 0,
-      "events": [],
+      "headline": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+      "first_seen": "2026-12-16T07:46:10.142Z",
+      "last_update": "2026-12-16T07:46:10.143Z",
+      "claim_count": 1,
+      "events": [
+        {
+          "ts": "2026-12-16T07:00:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.kishoralo.com/other/88n9uvevpb"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.605Z",
+          "kind": "claim",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253549,
+          "claim_text": "আমাদের স্কুলে আছে হাফ এলিয়েন, হাফ হিউম্যান",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
       "related": []
     },
     "sports-1023": {
@@ -339110,6 +340359,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -339148,14 +340405,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -342627,6 +343876,14 @@
       ],
       "related": [
         {
+          "cluster_id": 1017,
+          "slug": "tech-1017",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
           "cluster_id": 972,
           "slug": "national-972",
           "actor_links": 0,
@@ -342665,14 +343922,6 @@
           "source_links": 2,
           "claim_count": 2,
           "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
-        },
-        {
-          "cluster_id": 861,
-          "slug": "national-861",
-          "actor_links": 0,
-          "source_links": 2,
-          "claim_count": 2,
-          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
         }
       ]
     },
@@ -345719,6 +346968,134 @@
         }
       ],
       "related": []
+    },
+    "tech-1017": {
+      "cluster_id": 1017,
+      "headline": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+      "first_seen": "2026-12-16T07:46:09.657Z",
+      "last_update": "2026-12-16T07:46:09.658Z",
+      "claim_count": 2,
+      "events": [
+        {
+          "ts": "2026-12-16T06:20:00.000Z",
+          "kind": "evidence",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+          "detail": {
+            "source_id": "prothomalo",
+            "relation": "supports",
+            "url": "https://www.prothomalo.com/technology/ud7p1t35sq"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:08:13.000Z",
+          "kind": "evidence",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/whatsapp-calls-reveal-reason-before-answering/"
+          }
+        },
+        {
+          "ts": "2026-12-16T07:08:13.000Z",
+          "kind": "evidence",
+          "claim_id": 253545,
+          "claim_text": "হোয়াটসঅ্যাপে কল ধরার আগেই জানা যাবে ফোন করার কারণ",
+          "detail": {
+            "source_id": "channeli",
+            "relation": "supports",
+            "url": "https://www.channelionline.com/whatsapp-calls-reveal-reason-before-answering/"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.598Z",
+          "kind": "claim",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.600Z",
+          "kind": "claim",
+          "claim_id": 253545,
+          "claim_text": "হোয়াটসঅ্যাপে কল ধরার আগেই জানা যাবে ফোন করার কারণ"
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253544,
+          "claim_text": "হোয়াটসঅ্যাপে ফোনকল ধরার আগেই জানা যাবে কলদাতা কেন ফোন করেছেন",
+          "detail": {
+            "status": "VERIFIED",
+            "from": null,
+            "confidence": 67,
+            "reason": "verify"
+          }
+        },
+        {
+          "ts": "2026-12-16T08:08:18.685Z",
+          "kind": "verify",
+          "claim_id": 253545,
+          "claim_text": "হোয়াটসঅ্যাপে কল ধরার আগেই জানা যাবে ফোন করার কারণ",
+          "detail": {
+            "status": "SINGLE_SOURCE",
+            "from": null,
+            "confidence": 33,
+            "reason": "verify"
+          }
+        }
+      ],
+      "related": [
+        {
+          "cluster_id": 972,
+          "slug": "national-972",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 15,
+          "headline": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'"
+        },
+        {
+          "cluster_id": 959,
+          "slug": "sports-959",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 5,
+          "headline": "মেট্রো চেম্বারের পর্যালোচনা রপ্তানি-প্রবাসী আয়ে স্বস্তি, বিনিয়োগে গতি নেই"
+        },
+        {
+          "cluster_id": 948,
+          "slug": "politics-948",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "কতটা নির্লজ্জ হলে যে দেশে পালিয়ে আছে সেই দেশের সামরিক বাহিনীর ভয় দেখায়: তারেক রহমান"
+        },
+        {
+          "cluster_id": 917,
+          "slug": "national-917",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 4,
+          "headline": "রুমায় সেনাবাহিনীর অভিযানে কেএনএফের এক সদস্য নিহত, অস্ত্র উদ্ধার : আইএসপিআর"
+        },
+        {
+          "cluster_id": 902,
+          "slug": "national-902",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল"
+        },
+        {
+          "cluster_id": 861,
+          "slug": "national-861",
+          "actor_links": 0,
+          "source_links": 2,
+          "claim_count": 2,
+          "headline": "মোহাম্মদপুরে জাবির সাবেক ছাত্রদল নেতার অর্ধগলিত মরদেহ উদ্ধার"
+        }
+      ]
     },
     "tech-1039": {
       "cluster_id": 1039,
